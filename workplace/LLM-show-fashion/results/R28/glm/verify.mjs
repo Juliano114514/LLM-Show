@@ -1,0 +1,28 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {ranges,sleevePattern} from './edit.mjs';
+import {validateCompatibilityManifest} from '../../../tools/remake/pose-contracts.mjs';
+const root=fileURLToPath(new URL('../../../',import.meta.url)),out=path.dirname(fileURLToPath(import.meta.url)),w=path.join(root,'ai-workspace/workspace/glm');
+const sha=b=>crypto.createHash('sha256').update(b).digest('hex'),read=async p=>fs.readFile(p,'utf8'),base=JSON.parse(await read(path.join(out,'baseline.json'))),before=JSON.parse(await read(path.join(out,'before/compatibility/manifest.json'))),m=JSON.parse(await read(path.join(w,'compatibility/manifest.json'))),checks=[];
+const add=(id,valid)=>checks.push({id,valid}),pattern=new RegExp(sleevePattern.source+'|^glm-r25-thin-side-drape$');
+function normalized(s){for(const r of ranges(s,pattern).reverse())s=s.slice(0,r.start)+`<g data-component="${r.name}"/>`+s.slice(r.end);return s;}
+const targets=['parts/top.svg','parts/fingers.svg','parts/bottom.svg','character.svg','03-costume.svg','body-under-costume.svg',...Object.keys(m.poses).flatMap(id=>['parts/top.svg','parts/fingers.svg','parts/bottom.svg','full-compatible.svg','top-book-interface.svg'].map(f=>'compatibility/'+id+'/'+f))];
+for(const f of targets){const a=await read(path.join(out,'before',f)),b=await read(path.join(w,f));add(f+'-outside-selected-components-identical',normalized(a)===normalized(b));
+ const aa=ranges(a,sleevePattern),bb=ranges(b,sleevePattern);add(f+'-sleeve-part-count',aa.length===bb.length);
+ for(let i=0;i<aa.length;i++){const x=a.slice(aa[i].start,aa[i].end),y=b.slice(bb[i].start,bb[i].end),outer=s=>s.slice(s.indexOf('</defs>')+7).match(/<path\b[^>]*\/>/)?.[0],d=s=>outer(s)?.match(/d="([^"]*)"/)?.[1];add(f+'-'+i+'-unchanged-sleeve-silhouette',d(x)===d(y));}
+ const defs=[...b.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]),ids=new Set(defs);add(f+'-unique-svg-ids',ids.size===defs.length);add(f+'-resolved-svg-ids',[...b.matchAll(/(?:url\(#|href="#)([^)"\s]+)/g)].every(x=>ids.has(x[1])));
+}
+for(const row of base.files){const selected=/^parts\/(top|fingers|bottom)(?:\.svg|\.png|-3x\.png)$/.test(row.path)||['compatibility/twelve-interfaces.png','compatibility/manifest.json'].includes(row.path)||(/^compatibility\/native-body/.test(row.path)&&/\/(?:parts\/(?:top|bottom)|full-compatible|top-book-interface)(?:\.svg|\.png|-3x\.png)$/.test(row.path));const protectedRow=/^parts\/|^anatomy-parts\/|^mannequin|^compatibility\//.test(row.path)&&!selected;if(protectedRow)add(row.path+'-protected-hash',sha(await fs.readFile(path.join(w,row.path)))===row.sha256);}
+for(const [id,row] of Object.entries(m.poses)){add(id+'-binding',JSON.stringify(row.binding)===JSON.stringify(before.poses[id].binding));add(id+'-geometry',row.targetGeometryHash===before.poses[id].targetGeometryHash&&row.targetSvgSha256===before.poses[id].targetSvgSha256);add(id+'-provenance',JSON.stringify(row.provenance)===JSON.stringify(before.poses[id].provenance));for(const [key,v] of Object.entries(row.hashes)){const f=key.startsWith('anatomy.')?row.anatomy[key.slice(8)]:row.layers[key],b=await fs.readFile(path.join(w,'compatibility',f));add(id+'-'+key+'-hash',sha(b)===v.sha256&&b.length===v.bytes);}}
+for(const k of ['contractVersion','character','nativeHash','contractSha256','nativeRoiRepairVersion','standard','materialSourceAudit','standardArmSources','codeHashes'])add(k+'-contract-preserved',JSON.stringify(m[k])===JSON.stringify(before[k]));
+for(const [f,key] of [['review.json','reportSha256'],['feedback.md','feedbackSha256']])add('R27-'+f+'-signed-unchanged',sha(await fs.readFile(path.join(root,'results/R27/glm',f)))===base[key]);
+add('character-manifest',sha(await fs.readFile(path.join(w,'character.svg')))===m.standardSha256);add('character-analysis',JSON.parse(await read(path.join(w,'analysis.json'))).sha256===m.standardSha256);add('after-export',sha(await fs.readFile(path.join(out,'after.svg')))===m.standardSha256);
+const standard=await read(path.join(w,'character.svg'));
+for(const r of ranges(standard,/^glm-r28-(soft-cotton|wide-continuous)/)){const s=standard.slice(r.start,r.end);add(r.name+'-basic-new-paths',[...s.matchAll(/\bd="([^"]+)"/g)].every(x=>!/[CQASTHV]/i.test(x[1])));add(r.name+'-fixed-new-strokes',[...s.matchAll(/stroke-width="([^"]+)"/g)].every(x=>x[1]==='1'));}
+const validation=validateCompatibilityManifest(m,JSON.parse(await read(path.join(root,'ai-workspace/workspace/pose-contracts/contracts.json'))));add('compatibility-validation',validation.valid);
+const live=JSON.parse(await read(path.join(root,'ai-workspace/runtime/catalog.json'))),role=live.characters.find(x=>x.id==='glm');
+const report={round:'R28',internalRound:88,beforeCharacterSha256:base.characterSha256,afterCharacterSha256:m.standardSha256,changedStandardLayers:['top','fingers','bottom'],checks:checks.length,passed:checks.filter(c=>c.valid).length,failures:checks.filter(c=>!c.valid),compatiblePoses:12,validation,scriptSha256:sha(await fs.readFile(path.join(out,'edit.mjs'))),catalogFileUnchanged:sha(await fs.readFile(path.join(root,'ai-workspace/runtime/catalog.json')))===base.catalogSha256,catalogGlmInputUnchanged:role.inputHash===base.previousInputHash};
+add('author-script-hash',report.scriptSha256===m.authorRevision.sha256);report.checks=checks.length;report.passed=checks.filter(c=>c.valid).length;report.failures=checks.filter(c=>!c.valid);
+await fs.writeFile(path.join(out,'verification.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));if(report.failures.length)process.exitCode=1;

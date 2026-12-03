@@ -1,0 +1,27 @@
+import fs from 'node:fs/promises';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';import {createRequire} from 'node:module';import {replaceComponent} from '../../../tools/fashion-brushwork.mjs';import {assertSvgPathCommands} from '../../../tools/remake/svg-path-commands.mjs';
+const out=path.dirname(fileURLToPath(import.meta.url)),base=path.resolve(out,'../../..'),w=path.join(base,'ai-workspace/workspace/grok'),old=path.join(base,'ai-workspace/runtime/ai/grok/v-49d3351322e5f2c2');const sharp=createRequire(path.join(base,'../LLM-show-classic/tools/.deps/package.json'))('sharp'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const f=(d,c)=>`<path d="${d}" fill="${c}"/>`;
+const bell='<g data-component="grok-r28-left-bell-expanded-mouth">'+
+f('M0-9.2C4-7 8-4.4 12-3.2L12 3.1C8 4.3 3.8 7.8 0 9.3C-2.4 4-2.1-4.8 0-9.2Z','#2c2030')+
+f('M1.1-7.4C4.8-5.4 7.6-3.9 10.7-3.1C7.6-2.9 4.4-4.5 1.1-7.4Z','#604354')+
+f('M.1 7.7C3.9 5.4 6.7 4.6 9.4 3.8C6.3 5.6 3.3 8.1.1 8.8Z','#17131f')+
+f('M.2-8.6C-1.9-4.9-1.9 4.5.2 8.8C3.6 5.1 3.4-4.7.2-8.6Z','#17131f')+
+f('M.8-7.5C2.9-3.9 3 3.9 1 7.8L1.8 6.6C3.5 2.6 3.2-3.3 1.5-6.5Z','#8e7886')+
+'<path d="M.1-8C1.1-6.3 1.6-4.4 1.8-2.9M1.7 3.6C1.4 5.6.9 7 .2 8.2" fill="none" stroke="#af8d62" stroke-width="1" vector-effect="non-scaling-stroke"/>'+
+'</g>';
+const linen='<g data-component="grok-r28-left-broad-returned-linen">'+
+f('M.5-7.9C-.4-8.4-1.7-10.4-3.1-10.3L-6.2-8.7L-5.1-6.6L-6.4-4.9L-3.3-2.8C-2.2-3.9-.9-4.8.7-4.2C1.2-5.6 1-7 .5-7.9Z','#fff2e6')+
+f('M-3.1-10.3L-2.8-7.8L-1.2-6.3L.3-5.8C-1.2-5.3-2.4-5.8-3.5-6.5L-4.1-8.4Z','#c5aebb')+
+f('M-6.2-8.7L-5.1-6.6L-6.4-4.9L-3.3-2.8L-4-5.1L-4.6-6.8Z','#e5d6d8')+
+f('M-3.3-2.8C-2.2-3.9-.9-4.8.7-4.2L.4-5.1C-1.2-5.7-2.6-4.3-3.3-2.8Z','#a88f9f')+
+f('M.5 3.1C-1.3 3.5-2.6 3.1-3.4 2.8L-6.4 5.1L-5.1 7.1L-5.8 9L-2.4 11.4C-.3 10.2.4 8.8.8 7.2C2.1 5.9 1.8 4.3.5 3.1Z','#fff2e6')+
+f('M-3.4 2.8C-2.4 4.5-1.5 6.5-2.6 8.1C-.9 7.3-.4 5.3-1.5 3.4Z','#c4aab8')+
+f('M-6.4 5.1L-5.1 7.1L-5.8 9L-2.4 11.4L-3.2 8.8L-4.3 6.2Z','#e0d0d5')+
+f('M-2.4 11.4C-.3 10.2.4 8.8.8 7.2L-.2 7.8C-.5 9.2-1.2 10.2-2.4 11.4Z','#a990a0')+
+'<path d="M-3.8-8.9L-3.5-7.7M-5.1-5.2L-4.3-4.6M-4.8 5.9L-4.1 7.1M-1.9 4.5L-1.6 5.7" fill="none" stroke="#af98a7" stroke-width="1" vector-effect="non-scaling-stroke"/>'+
+'</g>';
+function redraw(s){const m=s.match(/<g data-component="(grok-wardrobe-(?:pose-\d-left-own-flared-velvet-cuff|r12-native-body5-axis-cuff-cavity))" transform="([^"]+)"[^>]*>/);if(!m)throw Error('No left wrist frame');const trim=m[1].includes('body5')?'grok-wardrobe-r12-native-body5-curved-cuff-lace':m[1].replace('left-own-flared-velvet-cuff','left-gold-lace-cuff');s=replaceComponent(s,m[1],`<g data-component="${m[1]}" transform="${m[2]}">${bell}</g>`);return replaceComponent(s,trim,`<g data-component="${trim}" transform="${m[2]}">${linen}</g>`);}
+if(process.argv.includes('--preview')){for(const rel of ['character.svg','parts/top.svg']){const b=Buffer.from(redraw(await fs.readFile(path.join(w,rel),'utf8')));await fs.writeFile(path.join(out,'candidate-'+rel.replaceAll('/','__')),b);await sharp(b).extract({left:23,top:80,width:29,height:32}).resize(174,192,{kernel:'nearest'}).png().toFile(path.join(out,'candidate-'+(rel.startsWith('parts')?'top':'full')+'-cuff-6x.png'));}console.log('Candidate preview only');process.exit(0);}
+await fs.mkdir(path.join(out,'before'),{recursive:true});const files=['parts/top.svg','character.svg',...Array.from({length:12},(_,i)=>i+1).map(n=>`compatibility/native-body-${n}/parts/top.svg`),'03-costume.svg','body-under-costume.svg',...Array.from({length:12},(_,i)=>i+1).flatMap(n=>[`compatibility/native-body-${n}/full-compatible.svg`,`compatibility/native-body-${n}/top-axe-interface.svg`])],ledger=[];
+for(const rel of files){const before=await fs.readFile(path.join(w,rel));if(rel==='parts/top.svg'||rel==='character.svg'||/\/parts\/top\.svg$/.test(rel))if(sha(before)!==sha(await fs.readFile(path.join(old,rel))))throw Error('Not signed R27 '+rel);const after=Buffer.from(redraw(before.toString()));assertSvgPathCommands(after.toString(),rel);await fs.writeFile(path.join(out,'before',rel.replaceAll('/','__')),before);await fs.writeFile(path.join(w,rel),after);for(const k of [1,3])await sharp(after,{density:72*k}).png().toFile(path.join(w,rel.slice(0,-4)+(k===1?'':'-3x')+'.png'));ledger.push({path:rel,before:sha(before),after:sha(after)});}
+const m=JSON.parse(await fs.readFile(path.join(w,'compatibility/manifest.json')));await fs.writeFile(path.join(out,'before/manifest.json'),JSON.stringify(m,null,2)+'\n');m.standardLayerHashes.top=sha(await fs.readFile(path.join(w,'parts/top.svg')));for(const p of Object.values(m.poses)){const b=await fs.readFile(path.join(w,'compatibility',p.layers.top));p.hashes.top={svgSha256:sha(b),bytes:b.length};}await fs.writeFile(path.join(w,'compatibility/manifest.json'),JSON.stringify(m,null,2)+'\n');await fs.writeFile(path.join(out,'source-diff.json'),JSON.stringify({authorRound:'R28',round:88,baseline:'v-49d3351322e5f2c2',semanticLayer:'top',files:ledger,manifestOnly:['standardLayerHashes.top','poses.*.hashes.top'],preserved:'Every component outside the two left cuff groups; all right cuff art, chest/collar, R27 hip star, anatomy/hands, contacts and target bindings.'},null,2)+'\n');console.log(JSON.stringify({svgs:ledger.length,beforeFullSha:ledger.find(x=>x.path==='character.svg').before,afterFullSha:ledger.find(x=>x.path==='character.svg').after}));

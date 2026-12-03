@@ -1,0 +1,1668 @@
+{
+  "schema": "fashion-regional-review-v1",
+  "rulesVersion": "2026-12-02-regional-v1",
+  "round": 87,
+  "role": "minimax",
+  "inputHash": "d712384c4ca988a2102100c8658ff82b668173ba6ce29f5d7a4c341e4f7bf167",
+  "seed": "b768eb20fffe1ebd9975600bf793c02b2226d355c54bb48d",
+  "planSha256": "844b683f60eedf3aab92b3be9f19b54f679b3bbdb06784162d29f4c9da23f914",
+  "sampleSha256": "5d97c5dcfceaaa609be06d7e0244308e4488c5c772c466bed0b20508b6853de9",
+  "exportSha256": "4a96882d4f45e6b88aca7b79d245e3cd5374068bbba8487ab44fc2cf371b0d6e",
+  "nativeContexts": [
+    {
+      "id": "n1",
+      "pose": "native-body-7",
+      "parts": {
+        "back": "none",
+        "back-hair": "native-back-hair-3",
+        "body": "native-body-7",
+        "shoes": "native-shoes-4",
+        "bottom": "native-bottom-2",
+        "top": "native-top-7",
+        "face": "native-face-2",
+        "features": "native-features-2",
+        "front-hair": "native-front-hair-3",
+        "headwear": "native-headwear-6",
+        "hands": "native-hands-1",
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none"
+      }
+    },
+    {
+      "id": "n2",
+      "pose": "native-body-3",
+      "parts": {
+        "back": "none",
+        "back-hair": "native-back-hair-11",
+        "body": "native-body-3",
+        "shoes": "native-shoes-6",
+        "bottom": "native-bottom-8",
+        "top": "native-top-1",
+        "face": "native-face-4",
+        "features": "native-features-4",
+        "front-hair": "native-front-hair-11",
+        "headwear": "native-headwear-5",
+        "hands": "native-hands-1",
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none"
+      }
+    },
+    {
+      "id": "n3",
+      "pose": "native-body-2",
+      "parts": {
+        "back": "none",
+        "back-hair": "native-back-hair-6",
+        "body": "native-body-2",
+        "shoes": "native-shoes-7",
+        "bottom": "native-bottom-2",
+        "top": "native-top-4",
+        "face": "native-face-15",
+        "features": "native-features-15",
+        "front-hair": "native-front-hair-6",
+        "headwear": "native-headwear-6",
+        "hands": "native-hands-1",
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none"
+      }
+    },
+    {
+      "id": "n4",
+      "pose": "native-body-6",
+      "parts": {
+        "back": "none",
+        "back-hair": "native-back-hair-1",
+        "body": "native-body-6",
+        "shoes": "native-shoes-10",
+        "bottom": "native-bottom-7",
+        "top": "native-top-1",
+        "face": "native-face-1",
+        "features": "native-features-1",
+        "front-hair": "native-front-hair-1",
+        "headwear": "native-headwear-5",
+        "hands": "native-hands-1",
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none"
+      }
+    },
+    {
+      "id": "n5",
+      "pose": "native-body-1",
+      "parts": {
+        "back": "none",
+        "back-hair": "native-back-hair-16",
+        "body": "native-body-1",
+        "shoes": "native-shoes-15",
+        "bottom": "native-bottom-13",
+        "top": "native-top-1",
+        "face": "native-face-3",
+        "features": "native-features-3",
+        "front-hair": "native-front-hair-16",
+        "headwear": "native-headwear-6",
+        "hands": "native-hands-1",
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none"
+      }
+    }
+  ],
+  "page": "http://127.0.0.1:6187/regional-review.html?round=87&character=minimax",
+  "capture": "/root",
+  "boards": [
+    {
+      "id": "overall",
+      "file": "overall.png",
+      "label": "五套原生与本轮全套",
+      "width": 3444,
+      "height": 1002,
+      "sha256": "df5730cfcb4f64748c4b3ca9f4ab32f93f2d1c6296754114b8155393412aca69"
+    },
+    {
+      "id": "hair",
+      "file": "hair.png",
+      "label": "发型单件",
+      "width": 3444,
+      "height": 1002,
+      "sha256": "86614b769df3dbe1440c972076afd30256b5fbfdf571fb0a0da14203999ab8b5"
+    },
+    {
+      "id": "top",
+      "file": "top.png",
+      "label": "上装单件",
+      "width": 3444,
+      "height": 1002,
+      "sha256": "21af8ef80434cae661dfd1433a81a8869c6edabe2085f71b7aade988fef3f9e8"
+    },
+    {
+      "id": "bottom",
+      "file": "bottom.png",
+      "label": "下装单件",
+      "width": 3444,
+      "height": 1002,
+      "sha256": "b190ed13c2ebf1b3fee3f63a78613f3d5296ca98f712a4120d194111e22342fd"
+    },
+    {
+      "id": "head",
+      "file": "head.png",
+      "label": "头部",
+      "width": 2340,
+      "height": 374,
+      "sha256": "b9074a24e5d66800c66605b0f6cd294f640217305d2fdafe187083377fcda39c"
+    },
+    {
+      "id": "shoulder",
+      "file": "shoulder.png",
+      "label": "肩部",
+      "width": 972,
+      "height": 406,
+      "sha256": "f8432c9a9bc47b7007d3076c6c9c07f0aa729a4951a281d0b9db816c8932503e"
+    },
+    {
+      "id": "neck",
+      "file": "neck.png",
+      "label": "颈部",
+      "width": 1212,
+      "height": 258,
+      "sha256": "28f6d2fb147fd9e780a8938f953d68f7b363cf47d49ded885de6535572e21a31"
+    },
+    {
+      "id": "elbow",
+      "file": "elbow.png",
+      "label": "双肘",
+      "width": 1116,
+      "height": 462,
+      "sha256": "b6988c5a0f3682e69e33ae9af43cd007a63e8ff9d1882d26174fdcf67e950ba5"
+    },
+    {
+      "id": "wrist",
+      "file": "wrist.png",
+      "label": "双手腕",
+      "width": 1164,
+      "height": 462,
+      "sha256": "ec181c09d77921f18f9eb08c0b5f5701d8b00dd66bd100d3a30c2d39208dd03f"
+    },
+    {
+      "id": "ankle",
+      "file": "ankle.png",
+      "label": "双脚踝",
+      "width": 1212,
+      "height": 430,
+      "sha256": "0793373075d3fb0c5f1cbbb966b2c66456328ea37e53c87f2e0e4adb24906597"
+    },
+    {
+      "id": "upper",
+      "file": "upper.png",
+      "label": "上半身",
+      "width": 3444,
+      "height": 474,
+      "sha256": "de6a27be3799e75eb098230b4b0b7d1eaff0ddce92a08ed7a0af427672f3a29b"
+    },
+    {
+      "id": "lower",
+      "file": "lower.png",
+      "label": "下半身",
+      "width": 3444,
+      "height": 642,
+      "sha256": "59eb466ac6d4a51484754ba07a1ea5abe6254b68cc353705e28dedd2150c2c81"
+    },
+    {
+      "id": "ref-a-pose",
+      "file": "ref-a-pose.png",
+      "label": "A-Pose 三视图",
+      "width": 1573,
+      "height": 726,
+      "sha256": "5a4478f9fbc834a42e241506bff9f056c93945df7ec2d026105a05a5a4e84a0e"
+    },
+    {
+      "id": "ref-body-standard",
+      "file": "ref-body-standard.png",
+      "label": "标准人体参考",
+      "width": 1573,
+      "height": 726,
+      "sha256": "c23a8bfca49a973533f3c7af55f59d47c8c57b680dc3cebb630cce744e17172b"
+    },
+    {
+      "id": "ref-drawing-study-01-hair",
+      "file": "ref-drawing-study-01-hair.png",
+      "label": "发型分解",
+      "width": 1573,
+      "height": 726,
+      "sha256": "4254367338123c90779eb792d1d8a60b20e3ddda8bdded94802f9c7131be9f9e"
+    },
+    {
+      "id": "ref-drawing-study-02-garment-parts",
+      "file": "ref-drawing-study-02-garment-parts.png",
+      "label": "服装单件与节点",
+      "width": 1866,
+      "height": 726,
+      "sha256": "2aa452694ec1d40db74e4b700408035a228179bc644283c8f514ac44bea907bd"
+    },
+    {
+      "id": "ref-drawing-study-03-dressing-sequence",
+      "file": "ref-drawing-study-03-dressing-sequence.png",
+      "label": "逐层叠穿",
+      "width": 2067,
+      "height": 726,
+      "sha256": "23f25e59b5616c9283086588ad6fc55d0a6ce4bfa16a9f321ffd67c016044b01"
+    },
+    {
+      "id": "ref-drawing-study-04-accessories",
+      "file": "ref-drawing-study-04-accessories.png",
+      "label": "配饰细节",
+      "width": 1866,
+      "height": 726,
+      "sha256": "66ca981b2573ae16d97b772b3da11252937663d28d32a397fe52c9822697933e"
+    },
+    {
+      "id": "ref-standard",
+      "file": "ref-standard.png",
+      "label": "标准立绘",
+      "width": 1280,
+      "height": 726,
+      "sha256": "1615a19587a5e03cb735b680ca6b78340906b11739e3137b5f61584484c071bd"
+    },
+    {
+      "id": "structure",
+      "file": "structure.png",
+      "label": "独立人体对照",
+      "width": 4016,
+      "height": 1002,
+      "sha256": "cf599009f56b5a8e8f6f3c79d32c9be277122056bf78a220227ea2f8867e907a"
+    },
+    {
+      "id": "anatomy-parts",
+      "file": "anatomy-parts.png",
+      "label": "躯干与四肢分层",
+      "width": 1188,
+      "height": 1028,
+      "sha256": "660b534fdee3269aa17e727ab48644364a42b5793ef27c1b4b11a3d0644f47b8"
+    },
+    {
+      "id": "revision",
+      "file": "revision.png",
+      "label": "上一轮与本轮全套",
+      "width": 588,
+      "height": 527,
+      "sha256": "2daef2f5e04413aaa31bc5f43d7dcc5b94dc8a18547737ec7d08d97abf76c753"
+    },
+    {
+      "id": "stage-1x",
+      "file": "stage-1x.png",
+      "label": "五套原生与本轮角色 · 1×",
+      "width": 1008,
+      "height": 1100,
+      "sha256": "2d89975ef98171e2dffcb923d1ab5e4399f23c847527af1fc9f926b7fab2c4c5"
+    },
+    {
+      "id": "avatar-face",
+      "file": "avatar-face.png",
+      "label": "独立换脸",
+      "width": 1212,
+      "height": 1270,
+      "sha256": "8f454722ae837498fbd620743cbda870cac5a95b11960c6d70cd263f229753f5"
+    },
+    {
+      "id": "avatar-features",
+      "file": "avatar-features.png",
+      "label": "独立换表情",
+      "width": 1212,
+      "height": 1270,
+      "sha256": "26a2149f4ef5f3eaa46bc0e15ecd637439076da2bd4369481103d8f8e7cc11fc"
+    },
+    {
+      "id": "clothing-fit",
+      "file": "clothing-fit.png",
+      "label": "同姿态穿脱实装",
+      "width": 1020,
+      "height": 1478,
+      "sha256": "5fbdb3f2a83af9a15e5d3c8661d85098504952df4ebf254651dd3b3c9b34a011"
+    }
+  ],
+  "references": [
+    {
+      "id": "ref-a-pose",
+      "source": "ai-reference/minimax/a-pose.png",
+      "sha256": "3ded2685bca7d8a1246e797d57c6ecfc788e1d5a64933e1ffc251ce4987cd178"
+    },
+    {
+      "id": "ref-body-standard",
+      "source": "ai-reference/minimax/body-standard.png",
+      "sha256": "eba502e5ae7eb788035e521c26fd7a2b19211f9d0378a6d348d0467b3467c8bc"
+    },
+    {
+      "id": "ref-drawing-study-01-hair",
+      "source": "ai-reference/minimax/drawing-study/01-hair.png",
+      "sha256": "0b30187456322a2e2f85963a19f7df1df17483ad28d2ab38e0455016c0182d79"
+    },
+    {
+      "id": "ref-drawing-study-02-garment-parts",
+      "source": "ai-reference/minimax/drawing-study/02-garment-parts.png",
+      "sha256": "76e15c90c7e36b371c88a7447483ab7d59faaf1694608296c7282ffc43ab6121"
+    },
+    {
+      "id": "ref-drawing-study-03-dressing-sequence",
+      "source": "ai-reference/minimax/drawing-study/03-dressing-sequence.png",
+      "sha256": "a7abba28c463ea58e2f9a5f5b5f06ff52003cfd6a33baa9e5934d5846111586d"
+    },
+    {
+      "id": "ref-drawing-study-04-accessories",
+      "source": "ai-reference/minimax/drawing-study/04-accessories.png",
+      "sha256": "3b7e5c893fb1d87022ee8fbcfa88deb837bfc2a067b9ab225d9d0033b658cead"
+    },
+    {
+      "id": "ref-standard",
+      "source": "ai-reference/minimax/standard.jpg",
+      "sha256": "04febfc86453a5668d20cf2f2bc8ec5e80c5baeb4260df52f705a7926f9001a5"
+    }
+  ],
+  "assessmentRules": "2026-12-02-regional-v2",
+  "actualAssembly": {
+    "avatar": {
+      "face": {
+        "nativeContext": "n1",
+        "nativeId": "native-face-2",
+        "registration": "使用同姿态适配层",
+        "states": [
+          {
+            "label": "角色原装",
+            "layers": [
+              {
+                "key": "back",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+                "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+              },
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+                "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+                "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+              },
+              {
+                "key": "shoes",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+                "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+                "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+                "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+                "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+                "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+                "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+                "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+                "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+              },
+              {
+                "key": "prop",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+                "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+              },
+              {
+                "key": "fingers",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+                "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+              },
+              {
+                "key": "effect",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+                "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+              }
+            ]
+          },
+          {
+            "label": "角色换入原生",
+            "layers": [
+              {
+                "key": "back",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+                "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+              },
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+                "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+                "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+              },
+              {
+                "key": "shoes",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+                "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+                "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+                "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/native/face/n2.svg",
+                "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+                "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+                "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+                "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+                "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+              },
+              {
+                "key": "prop",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+                "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+              },
+              {
+                "key": "fingers",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+                "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+              },
+              {
+                "key": "effect",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+                "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+              }
+            ]
+          },
+          {
+            "label": "角色复原",
+            "layers": [
+              {
+                "key": "back",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+                "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+              },
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+                "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+                "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+              },
+              {
+                "key": "shoes",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+                "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+                "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+                "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+                "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+                "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+                "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+                "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+                "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+              },
+              {
+                "key": "prop",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+                "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+              },
+              {
+                "key": "fingers",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+                "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+              },
+              {
+                "key": "effect",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+                "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+              }
+            ]
+          },
+          {
+            "label": "原生原装",
+            "layers": [
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/native/back-hair/n3.svg",
+                "sha256": "a175ae81cf63485a404ea4252533976a3d15f2e420db126a1bd8e266110fb6bf"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/native/body/n7.svg",
+                "sha256": "1e70509944e0d9d1142abe0aa47adb0249a6673234c541f8c5fcf6e286f6acb3"
+              },
+              {
+                "key": "shoes-right",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-415.svg",
+                "sha256": "214d559a01640ec80184caf6c0d6dc4d9292fe11bd9f6eca0b7f4572e8bf5361",
+                "offsets": [
+                  18,
+                  -18,
+                  12
+                ]
+              },
+              {
+                "key": "shoes-left",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-418.svg",
+                "sha256": "0180fdc94ce1bd843c7dcdf4532b14fb59ae5ad96d71a505da4fec3932f8dffc",
+                "offsets": [
+                  -42,
+                  37,
+                  -28
+                ]
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/native/bottom/n2.svg",
+                "sha256": "d3adae7d92d58d30cace29b5d71525c848db24ef1136e822e444f6d5860befef"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/native/top/n7.svg",
+                "sha256": "68e7b520ddd629740318714bee041e296767158c2e68d1b00dc3d9328e8a9639"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/native/face/n2.svg",
+                "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/native/features/n2.svg",
+                "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/native/front-hair/n3.svg",
+                "sha256": "5c19938a5e5190cf46250bcfc4233633bc56550dcd149ae29d2c0fc4be2d8bfc"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/native/headwear/n6.svg",
+                "sha256": "06538391a499d3d6983a5470865db03070a82bebd8fbe8cd0db3085e767d6893"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/native/hands/n1.svg",
+                "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+              }
+            ]
+          },
+          {
+            "label": "原生换入角色",
+            "layers": [
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/native/back-hair/n3.svg",
+                "sha256": "a175ae81cf63485a404ea4252533976a3d15f2e420db126a1bd8e266110fb6bf"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/native/body/n7.svg",
+                "sha256": "1e70509944e0d9d1142abe0aa47adb0249a6673234c541f8c5fcf6e286f6acb3"
+              },
+              {
+                "key": "shoes-right",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-415.svg",
+                "sha256": "214d559a01640ec80184caf6c0d6dc4d9292fe11bd9f6eca0b7f4572e8bf5361",
+                "offsets": [
+                  18,
+                  -18,
+                  12
+                ]
+              },
+              {
+                "key": "shoes-left",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-418.svg",
+                "sha256": "0180fdc94ce1bd843c7dcdf4532b14fb59ae5ad96d71a505da4fec3932f8dffc",
+                "offsets": [
+                  -42,
+                  37,
+                  -28
+                ]
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/native/bottom/n2.svg",
+                "sha256": "d3adae7d92d58d30cace29b5d71525c848db24ef1136e822e444f6d5860befef"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/native/top/n7.svg",
+                "sha256": "68e7b520ddd629740318714bee041e296767158c2e68d1b00dc3d9328e8a9639"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/compatibility/native-body-7/parts/face.svg",
+                "sha256": "c807dff98d27c376222d864c66c81937ba4da5f68019c33e892c621fb3a0fa5b"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/native/features/n2.svg",
+                "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/native/front-hair/n3.svg",
+                "sha256": "5c19938a5e5190cf46250bcfc4233633bc56550dcd149ae29d2c0fc4be2d8bfc"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/native/headwear/n6.svg",
+                "sha256": "06538391a499d3d6983a5470865db03070a82bebd8fbe8cd0db3085e767d6893"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/native/hands/n1.svg",
+                "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+              }
+            ]
+          },
+          {
+            "label": "原生复原",
+            "layers": [
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/native/back-hair/n3.svg",
+                "sha256": "a175ae81cf63485a404ea4252533976a3d15f2e420db126a1bd8e266110fb6bf"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/native/body/n7.svg",
+                "sha256": "1e70509944e0d9d1142abe0aa47adb0249a6673234c541f8c5fcf6e286f6acb3"
+              },
+              {
+                "key": "shoes-right",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-415.svg",
+                "sha256": "214d559a01640ec80184caf6c0d6dc4d9292fe11bd9f6eca0b7f4572e8bf5361",
+                "offsets": [
+                  18,
+                  -18,
+                  12
+                ]
+              },
+              {
+                "key": "shoes-left",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-418.svg",
+                "sha256": "0180fdc94ce1bd843c7dcdf4532b14fb59ae5ad96d71a505da4fec3932f8dffc",
+                "offsets": [
+                  -42,
+                  37,
+                  -28
+                ]
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/native/bottom/n2.svg",
+                "sha256": "d3adae7d92d58d30cace29b5d71525c848db24ef1136e822e444f6d5860befef"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/native/top/n7.svg",
+                "sha256": "68e7b520ddd629740318714bee041e296767158c2e68d1b00dc3d9328e8a9639"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/native/face/n2.svg",
+                "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/native/features/n2.svg",
+                "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/native/front-hair/n3.svg",
+                "sha256": "5c19938a5e5190cf46250bcfc4233633bc56550dcd149ae29d2c0fc4be2d8bfc"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/native/headwear/n6.svg",
+                "sha256": "06538391a499d3d6983a5470865db03070a82bebd8fbe8cd0db3085e767d6893"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/native/hands/n1.svg",
+                "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+              }
+            ]
+          }
+        ]
+      },
+      "features": {
+        "nativeContext": "n1",
+        "nativeId": "native-features-2",
+        "registration": "使用同姿态适配层",
+        "states": [
+          {
+            "label": "角色原装",
+            "layers": [
+              {
+                "key": "back",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+                "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+              },
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+                "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+                "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+              },
+              {
+                "key": "shoes",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+                "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+                "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+                "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+                "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+                "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+                "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+                "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+                "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+              },
+              {
+                "key": "prop",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+                "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+              },
+              {
+                "key": "fingers",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+                "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+              },
+              {
+                "key": "effect",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+                "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+              }
+            ]
+          },
+          {
+            "label": "角色换入原生",
+            "layers": [
+              {
+                "key": "back",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+                "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+              },
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+                "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+                "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+              },
+              {
+                "key": "shoes",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+                "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+                "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+                "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+                "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/native/features/n2.svg",
+                "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+                "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+                "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+                "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+              },
+              {
+                "key": "prop",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+                "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+              },
+              {
+                "key": "fingers",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+                "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+              },
+              {
+                "key": "effect",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+                "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+              }
+            ]
+          },
+          {
+            "label": "角色复原",
+            "layers": [
+              {
+                "key": "back",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+                "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+              },
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+                "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+                "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+              },
+              {
+                "key": "shoes",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+                "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+                "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+                "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+                "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+                "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+                "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+                "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+                "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+              },
+              {
+                "key": "prop",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+                "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+              },
+              {
+                "key": "fingers",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+                "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+              },
+              {
+                "key": "effect",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+                "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+              }
+            ]
+          },
+          {
+            "label": "原生原装",
+            "layers": [
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/native/back-hair/n3.svg",
+                "sha256": "a175ae81cf63485a404ea4252533976a3d15f2e420db126a1bd8e266110fb6bf"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/native/body/n7.svg",
+                "sha256": "1e70509944e0d9d1142abe0aa47adb0249a6673234c541f8c5fcf6e286f6acb3"
+              },
+              {
+                "key": "shoes-right",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-415.svg",
+                "sha256": "214d559a01640ec80184caf6c0d6dc4d9292fe11bd9f6eca0b7f4572e8bf5361",
+                "offsets": [
+                  18,
+                  -18,
+                  12
+                ]
+              },
+              {
+                "key": "shoes-left",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-418.svg",
+                "sha256": "0180fdc94ce1bd843c7dcdf4532b14fb59ae5ad96d71a505da4fec3932f8dffc",
+                "offsets": [
+                  -42,
+                  37,
+                  -28
+                ]
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/native/bottom/n2.svg",
+                "sha256": "d3adae7d92d58d30cace29b5d71525c848db24ef1136e822e444f6d5860befef"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/native/top/n7.svg",
+                "sha256": "68e7b520ddd629740318714bee041e296767158c2e68d1b00dc3d9328e8a9639"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/native/face/n2.svg",
+                "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/native/features/n2.svg",
+                "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/native/front-hair/n3.svg",
+                "sha256": "5c19938a5e5190cf46250bcfc4233633bc56550dcd149ae29d2c0fc4be2d8bfc"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/native/headwear/n6.svg",
+                "sha256": "06538391a499d3d6983a5470865db03070a82bebd8fbe8cd0db3085e767d6893"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/native/hands/n1.svg",
+                "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+              }
+            ]
+          },
+          {
+            "label": "原生换入角色",
+            "layers": [
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/native/back-hair/n3.svg",
+                "sha256": "a175ae81cf63485a404ea4252533976a3d15f2e420db126a1bd8e266110fb6bf"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/native/body/n7.svg",
+                "sha256": "1e70509944e0d9d1142abe0aa47adb0249a6673234c541f8c5fcf6e286f6acb3"
+              },
+              {
+                "key": "shoes-right",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-415.svg",
+                "sha256": "214d559a01640ec80184caf6c0d6dc4d9292fe11bd9f6eca0b7f4572e8bf5361",
+                "offsets": [
+                  18,
+                  -18,
+                  12
+                ]
+              },
+              {
+                "key": "shoes-left",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-418.svg",
+                "sha256": "0180fdc94ce1bd843c7dcdf4532b14fb59ae5ad96d71a505da4fec3932f8dffc",
+                "offsets": [
+                  -42,
+                  37,
+                  -28
+                ]
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/native/bottom/n2.svg",
+                "sha256": "d3adae7d92d58d30cace29b5d71525c848db24ef1136e822e444f6d5860befef"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/native/top/n7.svg",
+                "sha256": "68e7b520ddd629740318714bee041e296767158c2e68d1b00dc3d9328e8a9639"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/native/face/n2.svg",
+                "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/compatibility/native-body-7/parts/features.svg",
+                "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/native/front-hair/n3.svg",
+                "sha256": "5c19938a5e5190cf46250bcfc4233633bc56550dcd149ae29d2c0fc4be2d8bfc"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/native/headwear/n6.svg",
+                "sha256": "06538391a499d3d6983a5470865db03070a82bebd8fbe8cd0db3085e767d6893"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/native/hands/n1.svg",
+                "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+              }
+            ]
+          },
+          {
+            "label": "原生复原",
+            "layers": [
+              {
+                "key": "back-hair",
+                "url": "/review-rounds/round-87/assets/native/back-hair/n3.svg",
+                "sha256": "a175ae81cf63485a404ea4252533976a3d15f2e420db126a1bd8e266110fb6bf"
+              },
+              {
+                "key": "body",
+                "url": "/review-rounds/round-87/assets/native/body/n7.svg",
+                "sha256": "1e70509944e0d9d1142abe0aa47adb0249a6673234c541f8c5fcf6e286f6acb3"
+              },
+              {
+                "key": "shoes-right",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-415.svg",
+                "sha256": "214d559a01640ec80184caf6c0d6dc4d9292fe11bd9f6eca0b7f4572e8bf5361",
+                "offsets": [
+                  18,
+                  -18,
+                  12
+                ]
+              },
+              {
+                "key": "shoes-left",
+                "url": "/review-rounds/round-87/assets/native/shoe-physical/1013161-418.svg",
+                "sha256": "0180fdc94ce1bd843c7dcdf4532b14fb59ae5ad96d71a505da4fec3932f8dffc",
+                "offsets": [
+                  -42,
+                  37,
+                  -28
+                ]
+              },
+              {
+                "key": "bottom",
+                "url": "/review-rounds/round-87/assets/native/bottom/n2.svg",
+                "sha256": "d3adae7d92d58d30cace29b5d71525c848db24ef1136e822e444f6d5860befef"
+              },
+              {
+                "key": "top",
+                "url": "/review-rounds/round-87/assets/native/top/n7.svg",
+                "sha256": "68e7b520ddd629740318714bee041e296767158c2e68d1b00dc3d9328e8a9639"
+              },
+              {
+                "key": "face",
+                "url": "/review-rounds/round-87/assets/native/face/n2.svg",
+                "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+              },
+              {
+                "key": "features",
+                "url": "/review-rounds/round-87/assets/native/features/n2.svg",
+                "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+              },
+              {
+                "key": "front-hair",
+                "url": "/review-rounds/round-87/assets/native/front-hair/n3.svg",
+                "sha256": "5c19938a5e5190cf46250bcfc4233633bc56550dcd149ae29d2c0fc4be2d8bfc"
+              },
+              {
+                "key": "headwear",
+                "url": "/review-rounds/round-87/assets/native/headwear/n6.svg",
+                "sha256": "06538391a499d3d6983a5470865db03070a82bebd8fbe8cd0db3085e767d6893"
+              },
+              {
+                "key": "hands",
+                "url": "/review-rounds/round-87/assets/native/hands/n1.svg",
+                "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "clothing": [
+      {
+        "label": "本轮全套",
+        "layers": [
+          {
+            "key": "back",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+            "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+          },
+          {
+            "key": "back-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+            "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+          },
+          {
+            "key": "body",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+            "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+          },
+          {
+            "key": "shoes",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+            "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+          },
+          {
+            "key": "bottom",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+            "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+          },
+          {
+            "key": "top",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+            "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+          },
+          {
+            "key": "face",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+            "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+          },
+          {
+            "key": "features",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+            "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+          },
+          {
+            "key": "front-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+            "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+          },
+          {
+            "key": "headwear",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+            "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+          },
+          {
+            "key": "hands",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+            "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+          },
+          {
+            "key": "prop",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+            "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+          },
+          {
+            "key": "fingers",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+            "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+          },
+          {
+            "key": "effect",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+            "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+          }
+        ]
+      },
+      {
+        "label": "卸上装",
+        "layers": [
+          {
+            "key": "back",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+            "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+          },
+          {
+            "key": "back-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+            "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+          },
+          {
+            "key": "body",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+            "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+          },
+          {
+            "key": "shoes",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+            "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+          },
+          {
+            "key": "bottom",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+            "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+          },
+          {
+            "key": "face",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+            "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+          },
+          {
+            "key": "features",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+            "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+          },
+          {
+            "key": "front-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+            "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+          },
+          {
+            "key": "headwear",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+            "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+          },
+          {
+            "key": "hands",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+            "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+          },
+          {
+            "key": "prop",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+            "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+          },
+          {
+            "key": "fingers",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+            "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+          },
+          {
+            "key": "effect",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+            "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+          }
+        ]
+      },
+      {
+        "label": "加回上装",
+        "layers": [
+          {
+            "key": "back",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+            "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+          },
+          {
+            "key": "back-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+            "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+          },
+          {
+            "key": "body",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+            "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+          },
+          {
+            "key": "shoes",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+            "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+          },
+          {
+            "key": "bottom",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+            "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+          },
+          {
+            "key": "top",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+            "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+          },
+          {
+            "key": "face",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+            "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+          },
+          {
+            "key": "features",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+            "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+          },
+          {
+            "key": "front-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+            "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+          },
+          {
+            "key": "headwear",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+            "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+          },
+          {
+            "key": "hands",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+            "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+          },
+          {
+            "key": "prop",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+            "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+          },
+          {
+            "key": "fingers",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+            "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+          },
+          {
+            "key": "effect",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+            "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+          }
+        ]
+      },
+      {
+        "label": "卸下装",
+        "layers": [
+          {
+            "key": "back",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+            "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+          },
+          {
+            "key": "back-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+            "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+          },
+          {
+            "key": "body",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+            "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+          },
+          {
+            "key": "shoes",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+            "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+          },
+          {
+            "key": "top",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+            "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+          },
+          {
+            "key": "face",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+            "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+          },
+          {
+            "key": "features",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+            "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+          },
+          {
+            "key": "front-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+            "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+          },
+          {
+            "key": "headwear",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+            "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+          },
+          {
+            "key": "hands",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+            "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+          },
+          {
+            "key": "prop",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+            "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+          },
+          {
+            "key": "fingers",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+            "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+          },
+          {
+            "key": "effect",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+            "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+          }
+        ]
+      },
+      {
+        "label": "加回下装",
+        "layers": [
+          {
+            "key": "back",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back.svg",
+            "sha256": "c95525429b858921002b6cb4c3876e27fcd04b00d927850a1a3584a0d134cfd3"
+          },
+          {
+            "key": "back-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+            "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+          },
+          {
+            "key": "body",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+            "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+          },
+          {
+            "key": "shoes",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+            "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+          },
+          {
+            "key": "bottom",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+            "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+          },
+          {
+            "key": "top",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+            "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+          },
+          {
+            "key": "face",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+            "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+          },
+          {
+            "key": "features",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+            "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+          },
+          {
+            "key": "front-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+            "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+          },
+          {
+            "key": "headwear",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/headwear.svg",
+            "sha256": "e75b287d9c9fcccbc508513c65bddfb28ebdc20c47bc00c7cfd22e45629504d0"
+          },
+          {
+            "key": "hands",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+            "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+          },
+          {
+            "key": "prop",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/prop.svg",
+            "sha256": "26406f174a8160acb1e622f7fd576ab910b2d95d0713059d8108e5c1360f0e63"
+          },
+          {
+            "key": "fingers",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/fingers.svg",
+            "sha256": "9af72a6d8c7ea1b0d0e068660da03ec02c037c40e92cabc828a68d00d259ff7c"
+          },
+          {
+            "key": "effect",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/effect.svg",
+            "sha256": "ce637d636870dc3cc29ac7d2355ca05cd2beb99df2886d151add1bca75eeac52"
+          }
+        ]
+      },
+      {
+        "label": "卸饰件和持物",
+        "layers": [
+          {
+            "key": "back-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/back-hair.svg",
+            "sha256": "56941946b695ffc3b9171c989d548862a166bd3d29fa6698aca17bbfba5d0bfe"
+          },
+          {
+            "key": "body",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/body.svg",
+            "sha256": "4ebd6d1cdfd2661da417d5d00e276019eba2631e3297dd0b4704ebd6d08d596b"
+          },
+          {
+            "key": "shoes",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/shoes.svg",
+            "sha256": "02c22e6de9c5af2838e7fd9293e5a1e838a2724f5525af860b55a90e3ab86532"
+          },
+          {
+            "key": "bottom",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/bottom.svg",
+            "sha256": "12f7e04e9b99fb09b8a923a0dd33017e697f0ccadc2b2cd0802edaba20da3ff0"
+          },
+          {
+            "key": "top",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/top.svg",
+            "sha256": "9089bc37a950dd2164500f92382d746db1ba535eb666ee63fc6e165290092717"
+          },
+          {
+            "key": "face",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/face.svg",
+            "sha256": "de9f0d9035e883118f1914a3c2478a95312f1c8075856651fee26f738ea652f3"
+          },
+          {
+            "key": "features",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/features.svg",
+            "sha256": "a6efc64f29a955d0b8600810c03d7029dcb4a287dcfca982fa06c20b37b0ca62"
+          },
+          {
+            "key": "front-hair",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/front-hair.svg",
+            "sha256": "55dfd1ad61589ebfb4be67b7fac399a70b601e41abdbac477f2712e94e674573"
+          },
+          {
+            "key": "hands",
+            "url": "/review-rounds/round-87/assets/ai/minimax/v-d712384c4ca988a2/parts/hands.svg",
+            "sha256": "31cc00fb5f747275748f541aeded7e45775ccba47a645d338500d46fd8ba0835"
+          }
+        ]
+      }
+    ]
+  }
+}

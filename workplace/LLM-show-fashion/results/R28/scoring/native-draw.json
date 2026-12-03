@@ -1,0 +1,4060 @@
+{
+  "protocol": "fashion-react-mix-98-90-v2",
+  "round": 88,
+  "seed": "dfa92ac23f30ef0b133063a9baa2c64c663a2dfbda63e98e",
+  "nativeHash": "d68eec334e39f69a89bd6c05fb8c91a56a781df2a353bcc97ceb59ac3d34fabc",
+  "coverageExceptions": [
+    {
+      "id": "body.neck",
+      "available": 5,
+      "targetMinimum": 10,
+      "reason": "Supplemental anatomical inspection region; retained actual independent native geometries, without fabricating a pool."
+    },
+    {
+      "id": "body.left-arm",
+      "available": 5,
+      "targetMinimum": 10,
+      "reason": "Supplemental anatomical inspection region; retained actual independent native geometries, without fabricating a pool."
+    },
+    {
+      "id": "body.right-arm",
+      "available": 5,
+      "targetMinimum": 10,
+      "reason": "Supplemental anatomical inspection region; retained actual independent native geometries, without fabricating a pool."
+    },
+    {
+      "id": "body.hands",
+      "available": 5,
+      "targetMinimum": 10,
+      "reason": "Supplemental anatomical inspection region; retained actual independent native geometries, without fabricating a pool."
+    }
+  ],
+  "drawMethod": "One judge seed selects five complete original assemblies from the inspected compatible native pool, with matched body, shoes, clothing, face and hair. Maximize distinct audited tops and bottoms, limit the most repeated garment, and favor garments absent in the last round or less used in the last three rounds before considering pose and pair tie-breakers. Equally ranked sets are chosen by the same seed. Original head/ear jewellery is drawn without replacement until its same-seed pool cycles. Browser calibration verifies attachment for each drawn native context.",
+  "nativePoolSizes": {
+    "back": 13,
+    "back-hair": 17,
+    "body": 12,
+    "shoes": 15,
+    "bottom": 13,
+    "top": 11,
+    "face": 15,
+    "features": 15,
+    "front-hair": 18,
+    "headwear": 12,
+    "hands": 12,
+    "prop": 13,
+    "fingers": 11,
+    "effect": 12,
+    "body.rear-leg": 12,
+    "body.front-leg": 12,
+    "body.torso": 11,
+    "body.neck": 5,
+    "body.left-arm": 5,
+    "body.right-arm": 5,
+    "body.hands": 5
+  },
+  "contextPolicy": {
+    "version": "complete-native-context-20261110-v3",
+    "compatibleOutfits": 88,
+    "completeBodyCandidates": 7,
+    "completeTopCandidates": 5,
+    "eligibleBottomCandidates": 12,
+    "compatibleShoePairs": 105,
+    "optionalOmitted": [
+      "back",
+      "prop",
+      "fingers",
+      "effect"
+    ],
+    "nativeCalibration": 100,
+    "diversity": {
+      "history": [
+        87,
+        86,
+        85
+      ],
+      "distinctTops": 3,
+      "distinctBottoms": 4,
+      "distinctPoses": 5,
+      "distinctPairs": 5,
+      "previousPairExposure": 5,
+      "previousGarmentExposure": 83,
+      "policy": "garment-rotation-v1",
+      "maxAppearancesPerGarment": 3,
+      "distinctGarmentsAbsentFromPreviousRound": 5,
+      "garmentAppearances": {
+        "top": [
+          {
+            "source": "1001072-442",
+            "count": 3,
+            "previousRoundCount": 3,
+            "weightedRecentCount": 18
+          },
+          {
+            "source": "1043303-421",
+            "count": 1,
+            "previousRoundCount": 0,
+            "weightedRecentCount": 2
+          },
+          {
+            "source": "1023350-421",
+            "count": 1,
+            "previousRoundCount": 0,
+            "weightedRecentCount": 2
+          }
+        ],
+        "bottom": [
+          {
+            "source": "1017839-421",
+            "count": 1,
+            "previousRoundCount": 0,
+            "weightedRecentCount": 1
+          },
+          {
+            "source": "1014214-430",
+            "count": 1,
+            "previousRoundCount": 0,
+            "weightedRecentCount": 0
+          },
+          {
+            "source": "1015358-421",
+            "count": 2,
+            "previousRoundCount": 2,
+            "weightedRecentCount": 12
+          },
+          {
+            "source": "1014704-421",
+            "count": 1,
+            "previousRoundCount": 0,
+            "weightedRecentCount": 0
+          }
+        ]
+      }
+    },
+    "accessoryPool": [
+      {
+        "id": "native-headwear-5",
+        "src": "/native/headwear/n5.svg",
+        "sources": [
+          "1001004-476"
+        ],
+        "svgSha256": "c25a8c970d0b0b74ada7c186835623d727e9e7e74243d8bca767aa7682c924f5",
+        "bounds": {
+          "left": 58,
+          "top": 43.5,
+          "right": 82,
+          "bottom": 56
+        }
+      },
+      {
+        "id": "native-headwear-6",
+        "src": "/native/headwear/n6.svg",
+        "sources": [
+          "1001634-476"
+        ],
+        "svgSha256": "06538391a499d3d6983a5470865db03070a82bebd8fbe8cd0db3085e767d6893",
+        "bounds": {
+          "left": 57.5,
+          "top": 43.5,
+          "right": 83,
+          "bottom": 51.5
+        }
+      }
+    ],
+    "removable": [
+      "back",
+      "prop",
+      "fingers",
+      "effect",
+      "headwear"
+    ],
+    "accessoryPoolExclusions": [
+      {
+        "source": "1016681-476",
+        "calibrationRound": 68,
+        "reason": "R08 native 12× comparison placed the original studs over brows and hair, without confirmed ear attachment."
+      }
+    ]
+  },
+  "nativeSamplingAudit": {
+    "file": "tools/remake/data/native-sampling-compatibility.json",
+    "sha256": "a5267d632158a5bfad174eaf85fd7357adac823358743bd57b4faf5c5f07b2f1",
+    "protocol": "fashion-native-completeness-v1",
+    "nativeHash": "d68eec334e39f69a89bd6c05fb8c91a56a781df2a353bcc97ceb59ac3d34fabc",
+    "renderModelHash": "bd645ead9f9041972be16a1c120cef2046c9b524ae3c311505e501af29685d28",
+    "nativeCalibration": 100,
+    "artScoresGenerated": false,
+    "sourceAudits": [
+      {
+        "file": "ai-workspace/workspace/research/native-completeness-20261110/outfit-compatibility.json",
+        "sha256": "89abb66f3dc9bb44972453a863f24fdb219b8ba2eb8e4b3fa9dccbd87c2a0cec",
+        "reviewer": "/root/native_compat_audit",
+        "uniqueOutfitsReviewed": 245
+      },
+      {
+        "file": "ai-workspace/workspace/research/native-shoe-completeness-20261110/shoe-compatibility.json",
+        "sha256": "5c993bcebc33b33cf33e90f95778e5160999fb176736b6f7d43e72295ea85505",
+        "reviewer": "/root",
+        "shoePairsReviewed": 105
+      }
+    ],
+    "scope": "Only these actual inspected outfit triples and shoe/body pairs are eligible; no Cartesian-product extrapolation. Manual native candidates and native100 calibration remain unchanged. This is a semantic-component compatibility observation table, not a full implementation of historical Tencent ShopProc.",
+    "originalProductConstraints": [
+      {
+        "sourceUrl": "https://imgcache.qq.com/qqshow/v2/js/mk/iteminfo_list.js",
+        "retainedSource": "../iteminfo-list-live.js",
+        "parsedRecordIndex": 24,
+        "id": "1017384",
+        "name": "童真之恋",
+        "footType": 0,
+        "poseBind": 0,
+        "declaredPhysicalLayers": [
+          424,
+          427,
+          430,
+          448
+        ],
+        "sex": "F",
+        "currentBottomCandidate": "native-bottom-13",
+        "currentCandidateSources": [
+          "1017384-430"
+        ],
+        "interpretation": "The original complete product contract specifies foot0. Our current candidate is only its original430 garment layer, not the whole declared product. Conservative calibration keeps foot0; observed other-pose coverage is retained as evidence, not a claim of original compatibility."
+      }
+    ],
+    "outfits": [
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-1",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-1--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-1--body-1--top-1.png",
+            "sha256": "218dc3206fe5494936617dbd9581fe7ea7fd143b44fa896111b23e1c0d4e967b"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-1",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-1--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-1--body-2--top-1.png",
+            "sha256": "d088387f3d4fa18273946ce089b035a6cf7cf8376f4f6c0a961fe7306851f186"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-1",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-1--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-1--body-3--top-1.png",
+            "sha256": "c9352f8d480b3bd3c0cb8564d9717ac8eec65b829d30048d6a949fc4b013e1a5"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-1",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-1--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-1--body-5--top-1.png",
+            "sha256": "3940b64dbd874302098719c8d8f87b55c100b982802d060f7fa2a3f2594ab7c0"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-1",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-1--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-1--body-6--top-1.png",
+            "sha256": "fad23af3f002fe642b070ddb49d998ce8912dcc6746036cf963730b8e0508dbf"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-1",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-1--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-1--body-7--top-1.png",
+            "sha256": "985a047294d5e3a3804d1425c9a456c0f740732b3f6c039222728c6a3214ad6b"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-2",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-2--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-2--body-1--top-1.png",
+            "sha256": "b00332191bf2c04e7e7d579d09ae5961c3b8a67d0cdf02d7156774cee93bfa8f"
+          },
+          {
+            "caseId": "top-1--body-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-1--body-1.png",
+            "sha256": "b00332191bf2c04e7e7d579d09ae5961c3b8a67d0cdf02d7156774cee93bfa8f"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-2",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-2--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-2--body-2--top-1.png",
+            "sha256": "03bcfabe8b397b389d60d3a1e2a94f726f8d2a093ad02703f6a8243faae4224b"
+          },
+          {
+            "caseId": "top-1--body-2",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-1--body-2.png",
+            "sha256": "03bcfabe8b397b389d60d3a1e2a94f726f8d2a093ad02703f6a8243faae4224b"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-2",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-2--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-2--body-3--top-1.png",
+            "sha256": "cab18424214351ccefe6f292f3f9b8aba287280123fcc12df702549aa3c56353"
+          },
+          {
+            "caseId": "top-1--body-3",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-1--body-3.png",
+            "sha256": "cab18424214351ccefe6f292f3f9b8aba287280123fcc12df702549aa3c56353"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-2",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-2--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-2--body-5--top-1.png",
+            "sha256": "c4048d0eb292b23832ac08534a61870d099dbc595e9da9a23b07a4527f112db3"
+          },
+          {
+            "caseId": "top-1--body-5",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-1--body-5.png",
+            "sha256": "c4048d0eb292b23832ac08534a61870d099dbc595e9da9a23b07a4527f112db3"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-2",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-2--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-2--body-6--top-1.png",
+            "sha256": "8aeed6a572b78a5a1c1b2264ebdc07ecbd780d7e98a9a9860dfbbf452dd56752"
+          },
+          {
+            "caseId": "top-1--body-6",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-1--body-6.png",
+            "sha256": "8aeed6a572b78a5a1c1b2264ebdc07ecbd780d7e98a9a9860dfbbf452dd56752"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-2",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-2--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-2--body-7--top-1.png",
+            "sha256": "52a44297ebce8e66675d3ffbed84e7952566f3d399fdd0df64f0ba1a8d6108b6"
+          },
+          {
+            "caseId": "top-1--body-7",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-1--body-7.png",
+            "sha256": "52a44297ebce8e66675d3ffbed84e7952566f3d399fdd0df64f0ba1a8d6108b6"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-3",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-3--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-3--body-1--top-1.png",
+            "sha256": "f66d3bc38e7f169d8760d1b0c0ee7b1fb6a5d4bd1482c67cc1b788086a8833b0"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-3",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-3--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-3--body-2--top-1.png",
+            "sha256": "43ccd23f8cbf1814d75661cad5406fbb1b23fd8bb701f7faa5e9852e75b78283"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-3",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-3--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-3--body-3--top-1.png",
+            "sha256": "4721937bff5f6ee9539d40cdb2fb304785ba8dfcd35efbfe8d575df77cfab648"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-3",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-3--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-3--body-5--top-1.png",
+            "sha256": "db7ccc03632577c8fec02b509234217438fd3d0936cf572eeb37caa25322da6b"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-3",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-3--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-3--body-6--top-1.png",
+            "sha256": "6fce5f09767f2f401a162bab69f6763e8359833844ea978d8fc3cf347c572aa6"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-3",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-3--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-3--body-7--top-1.png",
+            "sha256": "937d7d5891d5df335bf496db1136efb5af03670eb20c3610596a4b6c5894f75d"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-4",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-4--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-4--body-1--top-1.png",
+            "sha256": "3635d99ee8725ae13f020bfd8afbc6fa7a3528a6076e2e1aac1bded75395b6a4"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-4",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-4--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-4--body-2--top-1.png",
+            "sha256": "4d151db18547fe746df6c531c9ee78ab5cfe95cd042166afc58be913b5b17666"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-4",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-4--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-4--body-3--top-1.png",
+            "sha256": "b160fa8c4c7bd56003dc1582ff9caaf25c63d7ba1c64bf55ddcce5fb216e925c"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-4",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-4--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-4--body-5--top-1.png",
+            "sha256": "d5fc32428977dbb4e2b045bed7e2f2a9ab73557a22ef5d8dfdd796d655f2d535"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-4",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-4--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-4--body-6--top-1.png",
+            "sha256": "4c1bb9940d8e236817ffc5690c2f7c63bc1f5578517b1844da5426877918e439"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-4",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-4--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-4--body-7--top-1.png",
+            "sha256": "f4fd62da3418ac9af1f38b9da1b4809307dd86d942af8b7b2a5ec53bea6cb827"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-5",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-5--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-5--body-1--top-1.png",
+            "sha256": "ed9917e15294cdd544c4db48ce19ab43a6224da3bc54dab43430f0219a1a84a0"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-5",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-5--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-5--body-2--top-1.png",
+            "sha256": "55f96a8b44705de8ae81d3c6e28be806c609f25471ea7dd50e780e33b83b4af9"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-5",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-5--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-5--body-3--top-1.png",
+            "sha256": "a5b83428741954a9b413971e542fad061da3fe362e1e1c371c5dd87724b4a53e"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-5",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-5--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-5--body-5--top-1.png",
+            "sha256": "a751b8919a88cdeb3c59d6a2ddae2314bbfc88e239c7e1d7ba0b42c1f1854c71"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-5",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-5--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-5--body-6--top-1.png",
+            "sha256": "0f93363957c64dd9ec2af827cd03ae226ec1cdbb02f65d94ad63fa4664a844bf"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-5",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-5--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-5--body-7--top-1.png",
+            "sha256": "eb063677d345802f6a4acd807ad06587914fe7bbc7781e5b2eb74161e1ab597b"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-6",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-6--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-6--body-1--top-1.png",
+            "sha256": "53a4c593f930e8a94db1c5440cb482db91ca9011a71b843d4cdbbada15653a63"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-6",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-6--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-6--body-2--top-1.png",
+            "sha256": "d6be0fe1024d1f398d1fe018954e27aad902b3b68529531df78e872a09a05f5c"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-6",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-6--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-6--body-3--top-1.png",
+            "sha256": "87cf8f60c6272b265939623452479fbf24468c0255793274779642f639b0d1ad"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-6",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-6--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-6--body-5--top-1.png",
+            "sha256": "7da7dcb05a2f37688343f4653761345cd6a52f24f5d60125d07005cdaf7d7673"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-6",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-6--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-6--body-6--top-1.png",
+            "sha256": "c654f6087bf0b1a91a480720ed884f3dfa54d0d5329f84d8334e639ead671647"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-6",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-6--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-6--body-7--top-1.png",
+            "sha256": "d64c5e47dda633990efa65a3657ce052c886925a272a0af6cbe07a25fa0bdb52"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-7",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-7--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-7--body-1--top-1.png",
+            "sha256": "dd628a42228a6ad107540146bae04bbea3db9a96ed43dbd4998e751d04b21a30"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-7",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-7--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-7--body-2--top-1.png",
+            "sha256": "d16ab0df593596beab194977dbb4b1d414056d0443678a7836cb74d7bb2b5b8b"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-7",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-7--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-7--body-3--top-1.png",
+            "sha256": "f3afa0e0a959e2a21fdf18b52e642d75ab6c6d92fa74ae0587f3c0338c462ea6"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-7",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-7--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-7--body-5--top-1.png",
+            "sha256": "250f46e697c48c0e61f71dd7ee4271d617a21f5a9d87c2dc2ce9fb46f5af6fa2"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-7",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-7--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-7--body-6--top-1.png",
+            "sha256": "c8f0f4597eb0327a1570d62ab2d723c57fc391a61396df69e8ea371b36c16697"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-7",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-7--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-7--body-7--top-1.png",
+            "sha256": "fec83cdd032a1840e1c25ec1261d707aaf598248ade8fc9bb8ba06c23f8ec788"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-8",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-8--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-8--body-3--top-1.png",
+            "sha256": "2822b55d55edecafee321ee3507b1bdea204242c8d74aea759f209e99acc8d19"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-8",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-8--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-8--body-6--top-1.png",
+            "sha256": "c9889ffa2339444406ccf877c2bab6b5a72ec3ea0ca22e66ce0b22eec9b8ca2c"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-9",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-9--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-9--body-1--top-1.png",
+            "sha256": "019e649ae42fd738ba52386b78c778e9e4dd31cc7d4ebc83e19c55e7d849c2ec"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-9",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-9--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-9--body-2--top-1.png",
+            "sha256": "0accefb8425512a0043cdb9d62f9c80a8d37e69ea521eece17356632c9f12765"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-9",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-9--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-9--body-3--top-1.png",
+            "sha256": "b3505eeb26fd5233d4a9161bb2fa6d4e533d94e9daa06c9370f02759c9710d03"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-9",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-9--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-9--body-5--top-1.png",
+            "sha256": "b1d6a0362aecdb415344f24d7b138824aaabca69b1e0cb891de35a8f6b5057ab"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-9",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-9--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-9--body-6--top-1.png",
+            "sha256": "ca1941d9dc502d985c2b0a94c239be1e855f73a5c93ae3de30ee92da43e4de33"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-9",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-9--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-9--body-7--top-1.png",
+            "sha256": "62e03d3714ec728eab48b66889ae00c4aa61afb9f09dfdefc8695858316e1beb"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-10",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-10--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-10--body-1--top-1.png",
+            "sha256": "9be65fc93e5435e0a825962be093cf23a23b2f58bf8a0c77fbfde66ec820f07a"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-10",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-10--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-10--body-2--top-1.png",
+            "sha256": "112830482df83da0b4378b2d765ce9ba77ce0c86e30559a00827a6570a1534d1"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-10",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-10--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-10--body-3--top-1.png",
+            "sha256": "d2bec7f71c904945b6429417768152e08d6109c1b4b2ddfba8d7de9a381f546b"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-10",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-10--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-10--body-5--top-1.png",
+            "sha256": "1466b8d82c599c600de04fae4732bc9065efa1748e94b0a03b60124c938d13af"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-10",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-10--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-10--body-6--top-1.png",
+            "sha256": "e9ca36b17b5c086eadba35a083fabad55f38a17e49ad092ffbbd734943077f8a"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-10",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-10--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-10--body-7--top-1.png",
+            "sha256": "6a6168add5bd11b43ae8e30f4977802d6c0ac987042b77340653d8faea4b52c7"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-11",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-11--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-11--body-1--top-1.png",
+            "sha256": "1888b876d2be6d3eab540217a4ffc072876b8d089e1852a1777e49e3867608ea"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-11",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-11--body-2--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-11--body-2--top-1.png",
+            "sha256": "d03f7c0cbd71e300cc7cec0bcaf64a2f6564ff4819867b7812c06a2953ba2271"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-11",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-11--body-3--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-11--body-3--top-1.png",
+            "sha256": "df362f6145b9711d3ccef5c432c0b3b93d76eaf07454a7e205ed8fa3b05870c4"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-11",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-11--body-5--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-11--body-5--top-1.png",
+            "sha256": "e6238481a2b6ee13406fdb0a9f2301f9435850f28d81334729cc043047ec7f89"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-11",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-11--body-6--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-11--body-6--top-1.png",
+            "sha256": "f057b8364566fd91f495c96357c1cb2365a6c0e3739e86135093bcc8382a79c0"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-11",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-11--body-7--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-11--body-7--top-1.png",
+            "sha256": "1f829b8cd45ef1b384afc0d5e8eaa61d2c9310357886b9c0b299051c346a2a6a"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-1",
+        "bottomId": "native-bottom-13",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "bottom-13--body-1--top-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-13--body-1--top-1.png",
+            "sha256": "78f9db83459e4cfca49908d21dc19ac72dc5e19280663e84b7e9c98423fd87bb"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-4",
+        "bottomId": "native-bottom-2",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-4--body-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-4--body-1.png",
+            "sha256": "d4fb63ba8496fcd4707d2243b504075131c9c0c0684aa72d28370501806b77ad"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-4",
+        "bottomId": "native-bottom-2",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-4--body-2",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-4--body-2.png",
+            "sha256": "4382456d0431cfb8e36a348f990ffafc2645f3aeda86adb4368a6cf283ccece1"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-4",
+        "bottomId": "native-bottom-2",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-4--body-3",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-4--body-3.png",
+            "sha256": "7af64e7e99468ff5e1b5b2acfa93fac632a00099a7a1d3964992647719fb1d41"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-4",
+        "topId": "native-top-4",
+        "bottomId": "native-bottom-2",
+        "footType": 3,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-4--body-4",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-4--body-4.png",
+            "sha256": "5ea21db0a3880494d9d1bffbea918a61cb700efaa4eddeec20f967e22b1d66cd"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-4",
+        "bottomId": "native-bottom-2",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-4--body-5",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-4--body-5.png",
+            "sha256": "df3949d33e9ce8b9d374c2025d0858ff0635f32f334bf4cfa9b64e0d260f130c"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-4",
+        "bottomId": "native-bottom-2",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-4--body-6",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-4--body-6.png",
+            "sha256": "e3b6bb7d8484305589b7f5a6459188bdcca800a813473a9870a23b1a71653570"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-4",
+        "bottomId": "native-bottom-2",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-4--body-7",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-4--body-7.png",
+            "sha256": "414d4b0c8320a11da9a114de75be70f1eab913423e6a547f0816b989c4d040cd"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-5",
+        "bottomId": "native-bottom-2",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-5--body-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-5--body-1.png",
+            "sha256": "4a82cbf1b4068d44c28269a2fecf7da951c09ec7d66cfaf459f959e6b990b443"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-5",
+        "bottomId": "native-bottom-2",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-5--body-2",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-5--body-2.png",
+            "sha256": "d601a09ca172acaa0881ec02f3fc5dd7f6e5167530e36bcb0bbbce4251246c5a"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-5",
+        "bottomId": "native-bottom-2",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-5--body-3",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-5--body-3.png",
+            "sha256": "2ac9f17a21f74154c709263353680efbd5421de43fda92f72972e10e19b47d94"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-5",
+        "bottomId": "native-bottom-2",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-5--body-5",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-5--body-5.png",
+            "sha256": "793ef471e209a0fe3596d219e9c6ba684ecf77b71f51bbc0858377d7e3f6cc5d"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-5",
+        "bottomId": "native-bottom-2",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-5--body-6",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-5--body-6.png",
+            "sha256": "fabf970d878c3bf5d26ebe1161f499f190a02225c5e590938f653096faa789e9"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-5",
+        "bottomId": "native-bottom-2",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-5--body-7",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-5--body-7.png",
+            "sha256": "06e1164054a1da8354a8d0662b9bd1f6fa708ca91540e4e542178e0f7b6192f4"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-6",
+        "bottomId": "native-bottom-2",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-6--body-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-6--body-1.png",
+            "sha256": "5a84dfeb941f8ed272600ecf611d40ba75ef7eef1871b28f5d7e7a60365a5032"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-6",
+        "bottomId": "native-bottom-2",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-6--body-2",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-6--body-2.png",
+            "sha256": "f80ef6a9ef0b803489c44d26ff2d3c7bc166fd7d804794b304496d756e140671"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-6",
+        "bottomId": "native-bottom-2",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-6--body-3",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-6--body-3.png",
+            "sha256": "b9648e45c1384f1d3f9e6573b0972f292b8ce90f1a64eebb0eccf754d71f16e9"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-6",
+        "bottomId": "native-bottom-2",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-6--body-5",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-6--body-5.png",
+            "sha256": "437341521a48c95825c91c99e801c8767733bdd5dfd14be3f80cdae59d2d829d"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-6",
+        "bottomId": "native-bottom-2",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-6--body-6",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-6--body-6.png",
+            "sha256": "e74b4689dc4cc6e963ddde16566facc7c8084531d3bcad1bf663bf79f98fb2c6"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-6",
+        "bottomId": "native-bottom-2",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-6--body-7",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-6--body-7.png",
+            "sha256": "b3ba3cfc67d1e55682bcdb13e0b3c3e264235ca21cb91fca4b9bce98cee4123e"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-1",
+        "topId": "native-top-7",
+        "bottomId": "native-bottom-2",
+        "footType": 0,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-7--body-1",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-7--body-1.png",
+            "sha256": "bc1d2d9292dca16640441bc3726ff2f5664d17aee265b2fc96a9a1468c07fd54"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-2",
+        "topId": "native-top-7",
+        "bottomId": "native-bottom-2",
+        "footType": 1,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-7--body-2",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-7--body-2.png",
+            "sha256": "0058a9113e7d8560307e86864982b5c183cadf67d20468aee3351e0890e7d57c"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-3",
+        "topId": "native-top-7",
+        "bottomId": "native-bottom-2",
+        "footType": 2,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-7--body-3",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-7--body-3.png",
+            "sha256": "54c27e34d760ba4d59ae395ead539ce8b1be11af1442ba927702ef2f09c3c368"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-5",
+        "topId": "native-top-7",
+        "bottomId": "native-bottom-2",
+        "footType": 4,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-7--body-5",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-7--body-5.png",
+            "sha256": "b5da74fed74dd938e7c686f2150cdf6d82e749cf0deb6bae425c399ee142b916"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-6",
+        "topId": "native-top-7",
+        "bottomId": "native-bottom-2",
+        "footType": 5,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-7--body-6",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-7--body-6.png",
+            "sha256": "9acdca6f1ee133b090e5639db8ce614437fcb7c96cbe9f2214802275bcfa9462"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      },
+      {
+        "bodyId": "native-body-7",
+        "topId": "native-top-7",
+        "bottomId": "native-bottom-2",
+        "footType": 6,
+        "eligibleForCompleteSampling": true,
+        "reviewer": "/root/native_compat_audit",
+        "evidence": [
+          {
+            "caseId": "top-7--body-7",
+            "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-7--body-7.png",
+            "sha256": "32de9a2861390f92bedce1d54a40858e88664673fb5815cbe4ed2be75d938408"
+          }
+        ],
+        "basis": "Actually inspected semantic-component assembly; not an official complete product declaration."
+      }
+    ],
+    "shoes": [
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-1",
+        "shoeIndex": 0,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-1.png",
+        "evidenceSha256": "7ee97b254dd175c19ffb0e48fc5fcc55613a20e5cd7701a3dcb92e87fbdb1413",
+        "evidenceBoard": "board-01.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-2",
+        "shoeIndex": 1,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-2.png",
+        "evidenceSha256": "477e719644ed5f036841ad05f8e87b73c79212cb2a2fb9706671b1f53f9b40c4",
+        "evidenceBoard": "board-01.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-3",
+        "shoeIndex": 2,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-3.png",
+        "evidenceSha256": "e11060ed6e45c76cd7df220adeee22662f8ff9674afa58925cc239f53c8841cf",
+        "evidenceBoard": "board-01.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-4",
+        "shoeIndex": 3,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-4.png",
+        "evidenceSha256": "8e1f2f718ffa769efab51cde6369ec973fa34bd3d0ed9f9a6bd277f298bcc7a9",
+        "evidenceBoard": "board-01.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-5",
+        "shoeIndex": 4,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-5.png",
+        "evidenceSha256": "b19fbce6be800c3154073b6d05df1285b2e650c7427d5bdcbfe509e1e5d9ed77",
+        "evidenceBoard": "board-01.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-6",
+        "shoeIndex": 5,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-6.png",
+        "evidenceSha256": "d84be30546ceff9bbd45b7425a5cd6f1b263b74c7dfcd7abef5d99bf1a6373e6",
+        "evidenceBoard": "board-01.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-7",
+        "shoeIndex": 6,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-7.png",
+        "evidenceSha256": "d268087ae6cee186800bbd405465ceaf3b539cf957f454770f3f2dd32d584231",
+        "evidenceBoard": "board-02.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-8",
+        "shoeIndex": 7,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-8.png",
+        "evidenceSha256": "25877ae0b9462008cb3d007cbd8b95c527661de9b585d268db18bca0ed9b6b0c",
+        "evidenceBoard": "board-02.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-9",
+        "shoeIndex": 8,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-9.png",
+        "evidenceSha256": "8100057457b9c8ae1f9252a96f8dada43c377913bd2e11ec9c06a3fd2e878ecd",
+        "evidenceBoard": "board-02.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-10",
+        "shoeIndex": 9,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-10.png",
+        "evidenceSha256": "e8a77e72318b3d42315103e9b2aa1602efe7e341a9843a5ef2f602fa28955d86",
+        "evidenceBoard": "board-02.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-11",
+        "shoeIndex": 10,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-11.png",
+        "evidenceSha256": "e82f1f8f29ec294cdf0b45f9c8f027dfc7e329e51d01b46f1c84a857ecbbbe66",
+        "evidenceBoard": "board-02.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-12",
+        "shoeIndex": 11,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-12.png",
+        "evidenceSha256": "2d94743c897ba85825cbb2e29b6e470d3bff97a7b456a07a8a72f6c79b719578",
+        "evidenceBoard": "board-02.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-13",
+        "shoeIndex": 12,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-13.png",
+        "evidenceSha256": "663ddb6ac26d234e1d9d8ae466f0cf0cc95da88420d08ba98d76980e27d99b4a",
+        "evidenceBoard": "board-03.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-14",
+        "shoeIndex": 13,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-14.png",
+        "evidenceSha256": "e0f1c8316d7eec49733087f52b98592d3eaad4dcfe554e9bf1c4e2cc068be1bc",
+        "evidenceBoard": "board-03.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-1",
+        "footType": 0,
+        "shoeId": "native-shoes-15",
+        "shoeIndex": 14,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-0-shoe-15.png",
+        "evidenceSha256": "78b1d2e3f9abd5635f98a97647916562cf7bdf683e3c52c58179d7636862d7f9",
+        "evidenceBoard": "board-03.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-1",
+        "shoeIndex": 0,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-1.png",
+        "evidenceSha256": "872702743c9838973ef4f85f4f20ddd3059e2b9475959e928e4e55b21c9a6908",
+        "evidenceBoard": "board-04.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-2",
+        "shoeIndex": 1,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-2.png",
+        "evidenceSha256": "0b0243cf87c6d28dcd08016ce7d55b2c463f53d1c7ac4ba09a9733564f22e4e5",
+        "evidenceBoard": "board-04.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-3",
+        "shoeIndex": 2,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-3.png",
+        "evidenceSha256": "60b86ead1397a40fbf9a025e4999e970e0e37094880f68d6f4f7123344905840",
+        "evidenceBoard": "board-04.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-4",
+        "shoeIndex": 3,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-4.png",
+        "evidenceSha256": "b3ad23b62869269c3a0afadff7e93de8476d9f4c51f1630336bccb0b0b272fd3",
+        "evidenceBoard": "board-04.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-5",
+        "shoeIndex": 4,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-5.png",
+        "evidenceSha256": "379aab41fa6f7b6e497d4c9fbd0465995602b3d179cd27ea218688739a0f9b40",
+        "evidenceBoard": "board-04.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-6",
+        "shoeIndex": 5,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-6.png",
+        "evidenceSha256": "116f1954fca6a0125b5e19cff29d9577261900881c4dc4d2f3d3a81070176a91",
+        "evidenceBoard": "board-04.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-7",
+        "shoeIndex": 6,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-7.png",
+        "evidenceSha256": "9d84e918dbee29812a559e70e965eb9bb7438bc0d700e085c65a973078bf8d9f",
+        "evidenceBoard": "board-05.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-8",
+        "shoeIndex": 7,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-8.png",
+        "evidenceSha256": "2d4d4b476953cc1bd886c404a64e42052da3b04dd381efbd2fdf911cf075d1bd",
+        "evidenceBoard": "board-05.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-9",
+        "shoeIndex": 8,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-9.png",
+        "evidenceSha256": "020d6897fc8149f7d708e0a81a6b99e3db2e147c3df694e9e274aaab7b1fb55a",
+        "evidenceBoard": "board-05.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-10",
+        "shoeIndex": 9,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-10.png",
+        "evidenceSha256": "530a1105e70945fb7f2c2edc2d7db39f03ade570c704b735bd23b60947dbc0c3",
+        "evidenceBoard": "board-05.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-11",
+        "shoeIndex": 10,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-11.png",
+        "evidenceSha256": "36f6fbbff58ff04881ff516117040dc7d6869f77de7310b353639c510ad162d1",
+        "evidenceBoard": "board-05.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-12",
+        "shoeIndex": 11,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-12.png",
+        "evidenceSha256": "1ec08fc51634f3dfc8e99dfe461308ca57e34462b0adea77bf61c806956e9122",
+        "evidenceBoard": "board-05.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-13",
+        "shoeIndex": 12,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-13.png",
+        "evidenceSha256": "09348712d5a64629f4065fc70e1702d4fa9b26644ea2350ad768118a943ab715",
+        "evidenceBoard": "board-06.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-14",
+        "shoeIndex": 13,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-14.png",
+        "evidenceSha256": "d4989f86314d016456979d34e665a7b71e315391d0ac23f445a8b3bc04721255",
+        "evidenceBoard": "board-06.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-2",
+        "footType": 1,
+        "shoeId": "native-shoes-15",
+        "shoeIndex": 14,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-1-shoe-15.png",
+        "evidenceSha256": "39e7a2626559237d9fb3c3ae6971af6616528f4e9e21cd95bafcf7d03f50ed40",
+        "evidenceBoard": "board-06.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-1",
+        "shoeIndex": 0,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-1.png",
+        "evidenceSha256": "4e2480ebcd6d743255de3d5794343fc4548672401111cc436f7f532638ac1ef0",
+        "evidenceBoard": "board-07.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-2",
+        "shoeIndex": 1,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-2.png",
+        "evidenceSha256": "ebdee64aded9ea712c2b7d6d2020478ae439b52d28e5200567124214178cd185",
+        "evidenceBoard": "board-07.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-3",
+        "shoeIndex": 2,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-3.png",
+        "evidenceSha256": "fb63341ce0c43f56875e60c277e664e2d748db03f1235f966382def8ac33a2ce",
+        "evidenceBoard": "board-07.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-4",
+        "shoeIndex": 3,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-4.png",
+        "evidenceSha256": "ee539b62388ae6d9ec286fffb5477c2dfb1ae7ce50c88b1911d9b85dc2d178fc",
+        "evidenceBoard": "board-07.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-5",
+        "shoeIndex": 4,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-5.png",
+        "evidenceSha256": "8778db50022d2e82514c189410ef9f1c59c2029c4bdb1a5539f600f7c3b071c5",
+        "evidenceBoard": "board-07.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-6",
+        "shoeIndex": 5,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-6.png",
+        "evidenceSha256": "9527802b1c91557abd887591465c13c33d9ec92f0eb337b0cb47b5d94a9cafcf",
+        "evidenceBoard": "board-07.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-7",
+        "shoeIndex": 6,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-7.png",
+        "evidenceSha256": "e9390a2f6f0cc4c91fb7d695cd50505cfe023dcf3a2dc96e25b1d8d0bc7ddca8",
+        "evidenceBoard": "board-08.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-8",
+        "shoeIndex": 7,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-8.png",
+        "evidenceSha256": "713465cbccc317443f6e6ab48c6924c2a576f96f39a44bc01951d22e8fd8c3f0",
+        "evidenceBoard": "board-08.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-9",
+        "shoeIndex": 8,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-9.png",
+        "evidenceSha256": "d26af4342b4c7e3043c63cc885cb2c7d9a4cbcd1156957e1de1de0f10053bfb4",
+        "evidenceBoard": "board-08.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-10",
+        "shoeIndex": 9,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-10.png",
+        "evidenceSha256": "ad89aa4a1a467f61164f156e7539f5110f573d701238f7288bd5b936563c432e",
+        "evidenceBoard": "board-08.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-11",
+        "shoeIndex": 10,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-11.png",
+        "evidenceSha256": "ba74d02a227e30f60298b3fff372bd87df9f6ad3f5545869611a6c176e40eb9c",
+        "evidenceBoard": "board-08.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-12",
+        "shoeIndex": 11,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-12.png",
+        "evidenceSha256": "f946d2250a792e8b97f2d2c3d8536d0f11b0ce62b81d810510c219fb08fcf380",
+        "evidenceBoard": "board-08.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-13",
+        "shoeIndex": 12,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-13.png",
+        "evidenceSha256": "6b44095ba9d70fad98b076fa73249a3da913a2b6f5abfecf328cf701eee2a1cf",
+        "evidenceBoard": "board-09.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-14",
+        "shoeIndex": 13,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-14.png",
+        "evidenceSha256": "558a5c73f784f4008f791b44028b96dc5c92f2fa3f1ed1fbf78eab0aa8e35202",
+        "evidenceBoard": "board-09.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-3",
+        "footType": 2,
+        "shoeId": "native-shoes-15",
+        "shoeIndex": 14,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-2-shoe-15.png",
+        "evidenceSha256": "c1057bc65036564b7c2997a2b00bdc60010b846f2232b52ab2dd6254402fb515",
+        "evidenceBoard": "board-09.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-1",
+        "shoeIndex": 0,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-1.png",
+        "evidenceSha256": "57ac50b175f2002647def53dbdbc63720ac82074dd1c204ec8048859e4e4a6b3",
+        "evidenceBoard": "board-10.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-2",
+        "shoeIndex": 1,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-2.png",
+        "evidenceSha256": "a356356130968e9f54ad8601dedace556037f9d7b403b09a8d3ee4d04cad5ea9",
+        "evidenceBoard": "board-10.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-3",
+        "shoeIndex": 2,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-3.png",
+        "evidenceSha256": "fdd0396f481ee03b87bc89e805c39ce8f0d6c43ad0eb944ba2c0834c1c40a531",
+        "evidenceBoard": "board-10.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-4",
+        "shoeIndex": 3,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-4.png",
+        "evidenceSha256": "9e083b8d6082e4c6a83a523e064b4b547959efef5e41fb56295dd2325053ea32",
+        "evidenceBoard": "board-10.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-5",
+        "shoeIndex": 4,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-5.png",
+        "evidenceSha256": "1f4f6e861e8d771673d82d5fd5d2a3afd9117296481b16b54166d1063619648e",
+        "evidenceBoard": "board-10.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-6",
+        "shoeIndex": 5,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-6.png",
+        "evidenceSha256": "31a6f512802330355870a7e8a0c6f23ee74f65960e1c48be296d69da9725533a",
+        "evidenceBoard": "board-10.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-7",
+        "shoeIndex": 6,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-7.png",
+        "evidenceSha256": "8e08b6ba6809f38961d7a044d6285eb14f38326c4ba5d0422820c85d11e20951",
+        "evidenceBoard": "board-11.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-8",
+        "shoeIndex": 7,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-8.png",
+        "evidenceSha256": "2cab795ced64682ad6b71984632155ddbfe4df952cc25d12be7425b09fe021a0",
+        "evidenceBoard": "board-11.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-9",
+        "shoeIndex": 8,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-9.png",
+        "evidenceSha256": "7e1f4d33753821bfb4dc27dd19d76650b14f296b832181309a1d08fb35190de7",
+        "evidenceBoard": "board-11.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-10",
+        "shoeIndex": 9,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-10.png",
+        "evidenceSha256": "9849103b44d7fec7dc93f6b3ff8853ddf1424c22881574651aae0a1a929effc9",
+        "evidenceBoard": "board-11.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-11",
+        "shoeIndex": 10,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-11.png",
+        "evidenceSha256": "6bfbbca7f13d1a5a1fe5960a62addc455f38fa1d3617b772d1a2cc10e412e807",
+        "evidenceBoard": "board-11.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-12",
+        "shoeIndex": 11,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-12.png",
+        "evidenceSha256": "44d7fbcb02ba1e0e49bf05e11444c41fee3d4317ebd7e889668f2730293e3388",
+        "evidenceBoard": "board-11.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-13",
+        "shoeIndex": 12,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-13.png",
+        "evidenceSha256": "a3b0d4aea49153f17686b8277de8537a2fe24f0fb6b5bc26e7b85cc52f19b810",
+        "evidenceBoard": "board-12.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-14",
+        "shoeIndex": 13,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-14.png",
+        "evidenceSha256": "9e85c705b7333671265facbae19802b00baf119a722085ba67658be91f64ecca",
+        "evidenceBoard": "board-12.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-4",
+        "footType": 3,
+        "shoeId": "native-shoes-15",
+        "shoeIndex": 14,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-3-shoe-15.png",
+        "evidenceSha256": "0b1591bdd4d87a9d528c4e37363d4c0e8d600b0405634be7211b1b09eae86f2e",
+        "evidenceBoard": "board-12.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-1",
+        "shoeIndex": 0,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-1.png",
+        "evidenceSha256": "8142b13c529acf83967688fc5024360394003b3e17b8d3c730984721f9ce931d",
+        "evidenceBoard": "board-13.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-2",
+        "shoeIndex": 1,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-2.png",
+        "evidenceSha256": "0828d3c1134741897057fc4e193acd62b1e829edff28073486b0a1903fffaf7f",
+        "evidenceBoard": "board-13.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-3",
+        "shoeIndex": 2,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-3.png",
+        "evidenceSha256": "91c6ae860c010cbcdd5f0d35512fe5ab9e156a2b21139b4d957eba846b408a4f",
+        "evidenceBoard": "board-13.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-4",
+        "shoeIndex": 3,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-4.png",
+        "evidenceSha256": "855b16518c7694328a3f526aa2c55c9c5deffac4c9688e2baeb2180a485ee588",
+        "evidenceBoard": "board-13.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-5",
+        "shoeIndex": 4,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-5.png",
+        "evidenceSha256": "321c862de4b53b0c91742f6d2fdcefa0097c28e8b4d7ec8ca98d5a689a7d391a",
+        "evidenceBoard": "board-13.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-6",
+        "shoeIndex": 5,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-6.png",
+        "evidenceSha256": "a78a54af11ac394198d8218e4eceb41bdf391f3debd7d2186e936b62961f2e8e",
+        "evidenceBoard": "board-13.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-7",
+        "shoeIndex": 6,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-7.png",
+        "evidenceSha256": "42844f6b125e31801701faffe98ec1fdc5dcfd5d16252212c1217f108f63f78a",
+        "evidenceBoard": "board-14.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-8",
+        "shoeIndex": 7,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-8.png",
+        "evidenceSha256": "27847cdd97aa74cee7ab2ab8e3bcc5161a9a781e91a7370cca4cd97831ae71ad",
+        "evidenceBoard": "board-14.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-9",
+        "shoeIndex": 8,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-9.png",
+        "evidenceSha256": "c0b5874fec3fe54803afe1aaeaa9366cafbb43494461de0f8fc9b0eec3523e4c",
+        "evidenceBoard": "board-14.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-10",
+        "shoeIndex": 9,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-10.png",
+        "evidenceSha256": "bfa982e4728ed4274e686d2bd9049241f297f6bedab089d88012c6fa44fb5eb4",
+        "evidenceBoard": "board-14.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-11",
+        "shoeIndex": 10,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-11.png",
+        "evidenceSha256": "f8a9d8f4c982ec5c1f79598897151446ff3b5fe9e6c9a2cbc8273a2d3b482ee7",
+        "evidenceBoard": "board-14.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-12",
+        "shoeIndex": 11,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-12.png",
+        "evidenceSha256": "decc673ed5cdb1c5234904768e96c4718a90867e2da94a09f8c7cde725f8b31e",
+        "evidenceBoard": "board-14.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-13",
+        "shoeIndex": 12,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-13.png",
+        "evidenceSha256": "80678111e70e6ce3bb9a23d40a9e6fbc14fc1c615a837bc5c8a794feeb32bec9",
+        "evidenceBoard": "board-15.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-14",
+        "shoeIndex": 13,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-14.png",
+        "evidenceSha256": "9a2320b4d2602af4364274126ede82b27f6aeca76ebe6cdc8996b405e447ab58",
+        "evidenceBoard": "board-15.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-5",
+        "footType": 4,
+        "shoeId": "native-shoes-15",
+        "shoeIndex": 14,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-4-shoe-15.png",
+        "evidenceSha256": "35453ac8c69e57bafb1efa3143dc2f8ccc9387e1ddd4d9dc6a611f6aea140d8c",
+        "evidenceBoard": "board-15.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-1",
+        "shoeIndex": 0,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-1.png",
+        "evidenceSha256": "801eb406ba4d4c2146b7420dd6fcecbbc130970567b088477a9b12821fdd7f0e",
+        "evidenceBoard": "board-16.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-2",
+        "shoeIndex": 1,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-2.png",
+        "evidenceSha256": "4b15c07b1c8a4dc0fd39f7dda5b0d36d0d7e3f0a9d59efa7495ed19fecf5b9a4",
+        "evidenceBoard": "board-16.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-3",
+        "shoeIndex": 2,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-3.png",
+        "evidenceSha256": "f11a65445c0a55e0e3052eb0fa1eb53209a10a5845f501e0d22b4f702a075f38",
+        "evidenceBoard": "board-16.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-4",
+        "shoeIndex": 3,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-4.png",
+        "evidenceSha256": "fc6767fe0dd0e46b81a6a7a8ce38fa88f3618b8eeb77e56755ca6c3c94c538b6",
+        "evidenceBoard": "board-16.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-5",
+        "shoeIndex": 4,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-5.png",
+        "evidenceSha256": "fe08247dab6eb8860bd577bdfd46c832d0ee86d1c6a0a27da47a82406823a917",
+        "evidenceBoard": "board-16.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-6",
+        "shoeIndex": 5,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-6.png",
+        "evidenceSha256": "9bba1edfeca0e6517c8f90fc81229f4017185817d06c31a05d299f3b87381ad8",
+        "evidenceBoard": "board-16.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-7",
+        "shoeIndex": 6,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-7.png",
+        "evidenceSha256": "b91639d56c192a2ec522476ee37f2ea995d8ead4ff295342c04ae63fbc9194c6",
+        "evidenceBoard": "board-17.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-8",
+        "shoeIndex": 7,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-8.png",
+        "evidenceSha256": "ec5394ed74d49b0531d3b7907466457b063c108a43ffda1b4b0d3857ffa6d01a",
+        "evidenceBoard": "board-17.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-9",
+        "shoeIndex": 8,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-9.png",
+        "evidenceSha256": "d77783b5677591e8541be6415c433634e582f2ba7e14b9dca53b092357c87b54",
+        "evidenceBoard": "board-17.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-10",
+        "shoeIndex": 9,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-10.png",
+        "evidenceSha256": "1330d86a2d3a4fa581529d950ac587a96ec93b8c5c71910b23c28a1e4208373a",
+        "evidenceBoard": "board-17.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-11",
+        "shoeIndex": 10,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-11.png",
+        "evidenceSha256": "478a700723add2379af604df763b57a06de4f65434e832b380020b717e21a590",
+        "evidenceBoard": "board-17.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-12",
+        "shoeIndex": 11,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-12.png",
+        "evidenceSha256": "7cbb85ee4075046b5fefb7c66633343b0233215a949f2a8f56ac603ce8247040",
+        "evidenceBoard": "board-17.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-13",
+        "shoeIndex": 12,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-13.png",
+        "evidenceSha256": "42197104f52745e455076a09368e8149e49bef736802d846427877e882412419",
+        "evidenceBoard": "board-18.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-14",
+        "shoeIndex": 13,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-14.png",
+        "evidenceSha256": "bc6c1aeac1bb2fa854e65d7647dc48c145021719e25152ca3dc3977bfbc2216c",
+        "evidenceBoard": "board-18.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-6",
+        "footType": 5,
+        "shoeId": "native-shoes-15",
+        "shoeIndex": 14,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-5-shoe-15.png",
+        "evidenceSha256": "29dbfd3244d8345aad90563dea3959abd3678fc398055ea3196e2d768c62fe04",
+        "evidenceBoard": "board-18.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-1",
+        "shoeIndex": 0,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-1.png",
+        "evidenceSha256": "0fcdb9f688705efc2f2e0a4f0bbb01a0dd9b02fe8adab9993e08d1be03499f54",
+        "evidenceBoard": "board-19.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-2",
+        "shoeIndex": 1,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-2.png",
+        "evidenceSha256": "c1f1115f24db7a77e55dc45c56aa2fa9dcc5cbcfb0ee2e5bceadc07f20fd5cdd",
+        "evidenceBoard": "board-19.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-3",
+        "shoeIndex": 2,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-3.png",
+        "evidenceSha256": "ee6e9fb1536752aca000202c2349fcad2b6b5088232b9ce45edb7379bfe9214b",
+        "evidenceBoard": "board-19.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-4",
+        "shoeIndex": 3,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-4.png",
+        "evidenceSha256": "f18714f824a0645e7bc27eaeea91346a4bba5f3ef15f1b5ae06c73d443ccb618",
+        "evidenceBoard": "board-19.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-5",
+        "shoeIndex": 4,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-5.png",
+        "evidenceSha256": "f08a9ba1e6f68e2ad2e93f5c4582b905daa21901392d18c8923e3d80e820b5a8",
+        "evidenceBoard": "board-19.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-6",
+        "shoeIndex": 5,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-6.png",
+        "evidenceSha256": "20ffd8dc32057005291deb6a85708a37bcbb6d0a002fac71bd284e341ecd04c4",
+        "evidenceBoard": "board-19.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-7",
+        "shoeIndex": 6,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-7.png",
+        "evidenceSha256": "95017829fdd4ce88106927f761412f66481f1c831c04f7742b6de7163c17038e",
+        "evidenceBoard": "board-20.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-8",
+        "shoeIndex": 7,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-8.png",
+        "evidenceSha256": "d1c19386b0e66f1c183d2b62c8a7976aef6964db163d7b9fef0df6a5e6dc8e6d",
+        "evidenceBoard": "board-20.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-9",
+        "shoeIndex": 8,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-9.png",
+        "evidenceSha256": "695b1ea846911cc1f03972d57c9bf9905b55e29d8fa25b6a45b0da47f6704a23",
+        "evidenceBoard": "board-20.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-10",
+        "shoeIndex": 9,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-10.png",
+        "evidenceSha256": "741ff7c0e1f3804f22c2f965cfd328bf00ce0b9ef8d29313da7cbd7304077096",
+        "evidenceBoard": "board-20.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-11",
+        "shoeIndex": 10,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-11.png",
+        "evidenceSha256": "5ef39faa5a8f849db93ac5df032192bb38c6af2c876e950be4b403e6f43fe8ae",
+        "evidenceBoard": "board-20.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-12",
+        "shoeIndex": 11,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-12.png",
+        "evidenceSha256": "c9a343ba3f41d2a8180715bcf5c4bdaef77e54a70da74b0649be1e1c5dae74a4",
+        "evidenceBoard": "board-20.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-13",
+        "shoeIndex": 12,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-13.png",
+        "evidenceSha256": "d6f84ce48ad2e6e11be07e6971d678b80612cdbd56a301fb44bd57080eacb24f",
+        "evidenceBoard": "board-21.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-14",
+        "shoeIndex": 13,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-14.png",
+        "evidenceSha256": "acf35fc0bc01c158eb4ff98d7bf513c05ba23321ad02fb13c3cb442a57ab1b20",
+        "evidenceBoard": "board-21.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      },
+      {
+        "bodyId": "native-body-7",
+        "footType": 6,
+        "shoeId": "native-shoes-15",
+        "shoeIndex": 14,
+        "eligibleForCompleteSampling": true,
+        "evidenceCase": "foot-6-shoe-15.png",
+        "evidenceSha256": "4d6a8b672b4ff9b3f6a690b7a7f9d5423f6b26670edef98651f4eb1fd5ffa8fe",
+        "evidenceBoard": "board-21.png",
+        "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+      }
+    ]
+  },
+  "contexts": [
+    {
+      "id": "n1",
+      "selection": {
+        "back": "none",
+        "back-hair": 2,
+        "body": 2,
+        "shoes": 10,
+        "bottom": 2,
+        "top": 0,
+        "face": 0,
+        "features": 0,
+        "front-hair": 2,
+        "headwear": 4,
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 6,
+        "body.front-leg": 6,
+        "body.torso": 6,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0
+      },
+      "assemblyAudit": {
+        "outfit": {
+          "bodyId": "native-body-3",
+          "topId": "native-top-1",
+          "bottomId": "native-bottom-3",
+          "footType": 2,
+          "eligibleForCompleteSampling": true,
+          "reviewer": "/root/native_compat_audit",
+          "evidence": [
+            {
+              "caseId": "bottom-3--body-3--top-1",
+              "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-3--body-3--top-1.png",
+              "sha256": "4721937bff5f6ee9539d40cdb2fb304785ba8dfcd35efbfe8d575df77cfab648"
+            }
+          ],
+          "basis": "Actually inspected semantic-component assembly; not an official complete product declaration.",
+          "indices": {
+            "body": 2,
+            "top": 0,
+            "bottom": 2
+          }
+        },
+        "shoes": {
+          "bodyId": "native-body-3",
+          "footType": 2,
+          "shoeId": "native-shoes-11",
+          "shoeIndex": 10,
+          "eligibleForCompleteSampling": true,
+          "evidenceCase": "foot-2-shoe-11.png",
+          "evidenceSha256": "ba74d02a227e30f60298b3fff372bd87df9f6ad3f5545869611a6c176e40eb9c",
+          "evidenceBoard": "board-08.png",
+          "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+        },
+        "accessory": {
+          "id": "native-headwear-5",
+          "src": "/native/headwear/n5.svg",
+          "sources": [
+            "1001004-476"
+          ],
+          "svgSha256": "c25a8c970d0b0b74ada7c186835623d727e9e7e74243d8bca767aa7682c924f5",
+          "bounds": {
+            "left": 58,
+            "top": 43.5,
+            "right": 82,
+            "bottom": 56
+          }
+        },
+        "meaning": "Actual inspected semantic-component assembly, not a recovered official product declaration or an art score."
+      },
+      "sources": {
+        "back": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "back-hair": {
+          "id": "native-back-hair-3",
+          "src": "/native/back-hair/n3.svg",
+          "sources": [
+            "1026875-402"
+          ],
+          "familyId": "hair-1026875"
+        },
+        "body": {
+          "id": "native-body-3",
+          "src": "/native/body/n3.svg",
+          "sources": [
+            "1000502-406",
+            "1000016-436",
+            "1000017-448"
+          ],
+          "familyId": "foot-2"
+        },
+        "shoes": {
+          "id": "native-shoes-11",
+          "src": "/native/shoes/n11.svg",
+          "sources": [
+            "1022433-415",
+            "1022433-418"
+          ],
+          "familyId": null
+        },
+        "bottom": {
+          "id": "native-bottom-3",
+          "src": "/native/bottom/n3.svg",
+          "sources": [
+            "1017839-421"
+          ],
+          "familyId": null
+        },
+        "top": {
+          "id": "native-top-1",
+          "src": "/native/top/n1.svg",
+          "sources": [
+            "1001072-442"
+          ],
+          "familyId": null
+        },
+        "face": {
+          "id": "native-face-1",
+          "src": "/native/face/n1.svg",
+          "sources": [
+            "1012245-451",
+            "1012245-465"
+          ],
+          "familyId": null
+        },
+        "features": {
+          "id": "native-features-1",
+          "src": "/native/features/n1.svg",
+          "sources": [
+            "1012245-461",
+            "1012245-469",
+            "1012245-473"
+          ],
+          "familyId": null
+        },
+        "front-hair": {
+          "id": "native-front-hair-3",
+          "src": "/native/front-hair/n3.svg",
+          "sources": [
+            "1026875-482"
+          ],
+          "familyId": "hair-1026875"
+        },
+        "headwear": {
+          "id": "native-headwear-5",
+          "src": "/native/headwear/n5.svg",
+          "sources": [
+            "1001004-476"
+          ],
+          "familyId": null
+        },
+        "hands": {
+          "id": "native-hands-1",
+          "src": "/native/hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "prop": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "fingers": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "effect": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "body.rear-leg": {
+          "id": "native-body-rear-leg-7",
+          "src": "/native/body-rear-leg/n7.svg",
+          "sources": [
+            "1000502-406"
+          ],
+          "familyId": "foot-2"
+        },
+        "body.front-leg": {
+          "id": "native-body-front-leg-7",
+          "src": "/native/body-front-leg/n7.svg",
+          "sources": [
+            "1000502-406"
+          ],
+          "familyId": "foot-2"
+        },
+        "body.torso": {
+          "id": "native-body-torso-7",
+          "src": "/native/body-torso/n7.svg",
+          "sources": [
+            "1000016-436",
+            "1000502-406"
+          ],
+          "familyId": "foot-2"
+        },
+        "body.neck": {
+          "id": "native-body-neck-1",
+          "src": "/native/body-neck/n1.svg",
+          "sources": [
+            "1000016-436"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.left-arm": {
+          "id": "native-body-left-arm-1",
+          "src": "/native/body-left-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.right-arm": {
+          "id": "native-body-right-arm-1",
+          "src": "/native/body-right-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.hands": {
+          "id": "native-body-hands-1",
+          "src": "/native/body-hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        }
+      }
+    },
+    {
+      "id": "n2",
+      "selection": {
+        "back": "none",
+        "back-hair": 7,
+        "body": 6,
+        "shoes": 13,
+        "bottom": 9,
+        "top": 0,
+        "face": 4,
+        "features": 4,
+        "front-hair": 7,
+        "headwear": 5,
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 10,
+        "body.front-leg": 10,
+        "body.torso": 10,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0
+      },
+      "assemblyAudit": {
+        "outfit": {
+          "bodyId": "native-body-7",
+          "topId": "native-top-1",
+          "bottomId": "native-bottom-10",
+          "footType": 6,
+          "eligibleForCompleteSampling": true,
+          "reviewer": "/root/native_compat_audit",
+          "evidence": [
+            {
+              "caseId": "bottom-10--body-7--top-1",
+              "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-10--body-7--top-1.png",
+              "sha256": "6a6168add5bd11b43ae8e30f4977802d6c0ac987042b77340653d8faea4b52c7"
+            }
+          ],
+          "basis": "Actually inspected semantic-component assembly; not an official complete product declaration.",
+          "indices": {
+            "body": 6,
+            "top": 0,
+            "bottom": 9
+          }
+        },
+        "shoes": {
+          "bodyId": "native-body-7",
+          "footType": 6,
+          "shoeId": "native-shoes-14",
+          "shoeIndex": 13,
+          "eligibleForCompleteSampling": true,
+          "evidenceCase": "foot-6-shoe-14.png",
+          "evidenceSha256": "acf35fc0bc01c158eb4ff98d7bf513c05ba23321ad02fb13c3cb442a57ab1b20",
+          "evidenceBoard": "board-21.png",
+          "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+        },
+        "accessory": {
+          "id": "native-headwear-6",
+          "src": "/native/headwear/n6.svg",
+          "sources": [
+            "1001634-476"
+          ],
+          "svgSha256": "06538391a499d3d6983a5470865db03070a82bebd8fbe8cd0db3085e767d6893",
+          "bounds": {
+            "left": 57.5,
+            "top": 43.5,
+            "right": 83,
+            "bottom": 51.5
+          }
+        },
+        "meaning": "Actual inspected semantic-component assembly, not a recovered official product declaration or an art score."
+      },
+      "sources": {
+        "back": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "back-hair": {
+          "id": "native-back-hair-8",
+          "src": "/native/back-hair/n8.svg",
+          "sources": [
+            "1005072-402"
+          ],
+          "familyId": "hair-1005072"
+        },
+        "body": {
+          "id": "native-body-7",
+          "src": "/native/body/n7.svg",
+          "sources": [
+            "1000506-406",
+            "1000016-436",
+            "1000017-448"
+          ],
+          "familyId": "foot-6"
+        },
+        "shoes": {
+          "id": "native-shoes-14",
+          "src": "/native/shoes/n14.svg",
+          "sources": [
+            "1017380-415",
+            "1017380-418"
+          ],
+          "familyId": null
+        },
+        "bottom": {
+          "id": "native-bottom-10",
+          "src": "/native/bottom/n10.svg",
+          "sources": [
+            "1014214-430"
+          ],
+          "familyId": null
+        },
+        "top": {
+          "id": "native-top-1",
+          "src": "/native/top/n1.svg",
+          "sources": [
+            "1001072-442"
+          ],
+          "familyId": null
+        },
+        "face": {
+          "id": "native-face-5",
+          "src": "/native/face/n5.svg",
+          "sources": [
+            "1018226-451",
+            "1018226-450",
+            "1018226-465"
+          ],
+          "familyId": null
+        },
+        "features": {
+          "id": "native-features-5",
+          "src": "/native/features/n5.svg",
+          "sources": [
+            "1018226-461",
+            "1018226-469",
+            "1018226-473"
+          ],
+          "familyId": null
+        },
+        "front-hair": {
+          "id": "native-front-hair-8",
+          "src": "/native/front-hair/n8.svg",
+          "sources": [
+            "1005072-482"
+          ],
+          "familyId": "hair-1005072"
+        },
+        "headwear": {
+          "id": "native-headwear-6",
+          "src": "/native/headwear/n6.svg",
+          "sources": [
+            "1001634-476"
+          ],
+          "familyId": null
+        },
+        "hands": {
+          "id": "native-hands-1",
+          "src": "/native/hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "prop": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "fingers": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "effect": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "body.rear-leg": {
+          "id": "native-body-rear-leg-11",
+          "src": "/native/body-rear-leg/n11.svg",
+          "sources": [
+            "1000506-406"
+          ],
+          "familyId": "foot-6"
+        },
+        "body.front-leg": {
+          "id": "native-body-front-leg-11",
+          "src": "/native/body-front-leg/n11.svg",
+          "sources": [
+            "1000506-406"
+          ],
+          "familyId": "foot-6"
+        },
+        "body.torso": {
+          "id": "native-body-torso-11",
+          "src": "/native/body-torso/n11.svg",
+          "sources": [
+            "1000016-436",
+            "1000506-406"
+          ],
+          "familyId": "foot-6"
+        },
+        "body.neck": {
+          "id": "native-body-neck-1",
+          "src": "/native/body-neck/n1.svg",
+          "sources": [
+            "1000016-436"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.left-arm": {
+          "id": "native-body-left-arm-1",
+          "src": "/native/body-left-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.right-arm": {
+          "id": "native-body-right-arm-1",
+          "src": "/native/body-right-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.hands": {
+          "id": "native-body-hands-1",
+          "src": "/native/body-hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        }
+      }
+    },
+    {
+      "id": "n3",
+      "selection": {
+        "back": "none",
+        "back-hair": 15,
+        "body": 0,
+        "shoes": 14,
+        "bottom": 1,
+        "top": 4,
+        "face": 2,
+        "features": 2,
+        "front-hair": 15,
+        "headwear": 4,
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 0,
+        "body.front-leg": 0,
+        "body.torso": 0,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0
+      },
+      "assemblyAudit": {
+        "outfit": {
+          "bodyId": "native-body-1",
+          "topId": "native-top-5",
+          "bottomId": "native-bottom-2",
+          "footType": 0,
+          "eligibleForCompleteSampling": true,
+          "reviewer": "/root/native_compat_audit",
+          "evidence": [
+            {
+              "caseId": "top-5--body-1",
+              "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-5--body-1.png",
+              "sha256": "4a82cbf1b4068d44c28269a2fecf7da951c09ec7d66cfaf459f959e6b990b443"
+            }
+          ],
+          "basis": "Actually inspected semantic-component assembly; not an official complete product declaration.",
+          "indices": {
+            "body": 0,
+            "top": 4,
+            "bottom": 1
+          }
+        },
+        "shoes": {
+          "bodyId": "native-body-1",
+          "footType": 0,
+          "shoeId": "native-shoes-15",
+          "shoeIndex": 14,
+          "eligibleForCompleteSampling": true,
+          "evidenceCase": "foot-0-shoe-15.png",
+          "evidenceSha256": "78b1d2e3f9abd5635f98a97647916562cf7bdf683e3c52c58179d7636862d7f9",
+          "evidenceBoard": "board-03.png",
+          "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+        },
+        "accessory": {
+          "id": "native-headwear-5",
+          "src": "/native/headwear/n5.svg",
+          "sources": [
+            "1001004-476"
+          ],
+          "svgSha256": "c25a8c970d0b0b74ada7c186835623d727e9e7e74243d8bca767aa7682c924f5",
+          "bounds": {
+            "left": 58,
+            "top": 43.5,
+            "right": 82,
+            "bottom": 56
+          }
+        },
+        "meaning": "Actual inspected semantic-component assembly, not a recovered official product declaration or an art score."
+      },
+      "sources": {
+        "back": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "back-hair": {
+          "id": "native-back-hair-16",
+          "src": "/native/back-hair/n16.svg",
+          "sources": [
+            "1017281-402"
+          ],
+          "familyId": "hair-1017281"
+        },
+        "body": {
+          "id": "native-body-1",
+          "src": "/native/body/n1.svg",
+          "sources": [
+            "1000018-406",
+            "1000016-436",
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "shoes": {
+          "id": "native-shoes-15",
+          "src": "/native/shoes/n15.svg",
+          "sources": [
+            "1017384-424",
+            "1017384-427"
+          ],
+          "familyId": null
+        },
+        "bottom": {
+          "id": "native-bottom-2",
+          "src": "/native/bottom/n2.svg",
+          "sources": [
+            "1015358-421"
+          ],
+          "familyId": null
+        },
+        "top": {
+          "id": "native-top-5",
+          "src": "/native/top/n5.svg",
+          "sources": [
+            "1043303-421"
+          ],
+          "familyId": null
+        },
+        "face": {
+          "id": "native-face-3",
+          "src": "/native/face/n3.svg",
+          "sources": [
+            "1018224-451",
+            "1018224-450",
+            "1018224-465"
+          ],
+          "familyId": null
+        },
+        "features": {
+          "id": "native-features-3",
+          "src": "/native/features/n3.svg",
+          "sources": [
+            "1018224-461",
+            "1018224-469",
+            "1018224-473"
+          ],
+          "familyId": null
+        },
+        "front-hair": {
+          "id": "native-front-hair-16",
+          "src": "/native/front-hair/n16.svg",
+          "sources": [
+            "1017281-482"
+          ],
+          "familyId": "hair-1017281"
+        },
+        "headwear": {
+          "id": "native-headwear-5",
+          "src": "/native/headwear/n5.svg",
+          "sources": [
+            "1001004-476"
+          ],
+          "familyId": null
+        },
+        "hands": {
+          "id": "native-hands-1",
+          "src": "/native/hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "prop": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "fingers": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "effect": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "body.rear-leg": {
+          "id": "native-body-rear-leg-1",
+          "src": "/native/body-rear-leg/n1.svg",
+          "sources": [
+            "1000018-406"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.front-leg": {
+          "id": "native-body-front-leg-1",
+          "src": "/native/body-front-leg/n1.svg",
+          "sources": [
+            "1000018-406"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.torso": {
+          "id": "native-body-torso-1",
+          "src": "/native/body-torso/n1.svg",
+          "sources": [
+            "1000016-436",
+            "1000018-406"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.neck": {
+          "id": "native-body-neck-1",
+          "src": "/native/body-neck/n1.svg",
+          "sources": [
+            "1000016-436"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.left-arm": {
+          "id": "native-body-left-arm-1",
+          "src": "/native/body-left-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.right-arm": {
+          "id": "native-body-right-arm-1",
+          "src": "/native/body-right-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.hands": {
+          "id": "native-body-hands-1",
+          "src": "/native/body-hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        }
+      }
+    },
+    {
+      "id": "n4",
+      "selection": {
+        "back": "none",
+        "back-hair": 3,
+        "body": 4,
+        "shoes": 3,
+        "bottom": 1,
+        "top": 5,
+        "face": 1,
+        "features": 1,
+        "front-hair": 3,
+        "headwear": 5,
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 8,
+        "body.front-leg": 8,
+        "body.torso": 8,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0
+      },
+      "assemblyAudit": {
+        "outfit": {
+          "bodyId": "native-body-5",
+          "topId": "native-top-6",
+          "bottomId": "native-bottom-2",
+          "footType": 4,
+          "eligibleForCompleteSampling": true,
+          "reviewer": "/root/native_compat_audit",
+          "evidence": [
+            {
+              "caseId": "top-6--body-5",
+              "file": "ai-workspace/workspace/research/native-completeness-20261110/top-cases/top-6--body-5.png",
+              "sha256": "437341521a48c95825c91c99e801c8767733bdd5dfd14be3f80cdae59d2d829d"
+            }
+          ],
+          "basis": "Actually inspected semantic-component assembly; not an official complete product declaration.",
+          "indices": {
+            "body": 4,
+            "top": 5,
+            "bottom": 1
+          }
+        },
+        "shoes": {
+          "bodyId": "native-body-5",
+          "footType": 4,
+          "shoeId": "native-shoes-4",
+          "shoeIndex": 3,
+          "eligibleForCompleteSampling": true,
+          "evidenceCase": "foot-4-shoe-4.png",
+          "evidenceSha256": "855b16518c7694328a3f526aa2c55c9c5deffac4c9688e2baeb2180a485ee588",
+          "evidenceBoard": "board-13.png",
+          "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+        },
+        "accessory": {
+          "id": "native-headwear-6",
+          "src": "/native/headwear/n6.svg",
+          "sources": [
+            "1001634-476"
+          ],
+          "svgSha256": "06538391a499d3d6983a5470865db03070a82bebd8fbe8cd0db3085e767d6893",
+          "bounds": {
+            "left": 57.5,
+            "top": 43.5,
+            "right": 83,
+            "bottom": 51.5
+          }
+        },
+        "meaning": "Actual inspected semantic-component assembly, not a recovered official product declaration or an art score."
+      },
+      "sources": {
+        "back": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "back-hair": {
+          "id": "native-back-hair-4",
+          "src": "/native/back-hair/n4.svg",
+          "sources": [
+            "1026879-402"
+          ],
+          "familyId": "hair-1026879"
+        },
+        "body": {
+          "id": "native-body-5",
+          "src": "/native/body/n5.svg",
+          "sources": [
+            "1000504-406",
+            "1000016-436",
+            "1000017-448"
+          ],
+          "familyId": "foot-4"
+        },
+        "shoes": {
+          "id": "native-shoes-4",
+          "src": "/native/shoes/n4.svg",
+          "sources": [
+            "1013161-415",
+            "1013161-418"
+          ],
+          "familyId": null
+        },
+        "bottom": {
+          "id": "native-bottom-2",
+          "src": "/native/bottom/n2.svg",
+          "sources": [
+            "1015358-421"
+          ],
+          "familyId": null
+        },
+        "top": {
+          "id": "native-top-6",
+          "src": "/native/top/n6.svg",
+          "sources": [
+            "1023350-421"
+          ],
+          "familyId": null
+        },
+        "face": {
+          "id": "native-face-2",
+          "src": "/native/face/n2.svg",
+          "sources": [
+            "1018223-451",
+            "1018223-450",
+            "1018223-465"
+          ],
+          "familyId": null
+        },
+        "features": {
+          "id": "native-features-2",
+          "src": "/native/features/n2.svg",
+          "sources": [
+            "1018223-461",
+            "1018223-469",
+            "1018223-473"
+          ],
+          "familyId": null
+        },
+        "front-hair": {
+          "id": "native-front-hair-4",
+          "src": "/native/front-hair/n4.svg",
+          "sources": [
+            "1026879-482"
+          ],
+          "familyId": "hair-1026879"
+        },
+        "headwear": {
+          "id": "native-headwear-6",
+          "src": "/native/headwear/n6.svg",
+          "sources": [
+            "1001634-476"
+          ],
+          "familyId": null
+        },
+        "hands": {
+          "id": "native-hands-1",
+          "src": "/native/hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "prop": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "fingers": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "effect": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "body.rear-leg": {
+          "id": "native-body-rear-leg-9",
+          "src": "/native/body-rear-leg/n9.svg",
+          "sources": [
+            "1000504-406"
+          ],
+          "familyId": "foot-4"
+        },
+        "body.front-leg": {
+          "id": "native-body-front-leg-9",
+          "src": "/native/body-front-leg/n9.svg",
+          "sources": [
+            "1000504-406"
+          ],
+          "familyId": "foot-4"
+        },
+        "body.torso": {
+          "id": "native-body-torso-9",
+          "src": "/native/body-torso/n9.svg",
+          "sources": [
+            "1000016-436",
+            "1000504-406"
+          ],
+          "familyId": "foot-4"
+        },
+        "body.neck": {
+          "id": "native-body-neck-1",
+          "src": "/native/body-neck/n1.svg",
+          "sources": [
+            "1000016-436"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.left-arm": {
+          "id": "native-body-left-arm-1",
+          "src": "/native/body-left-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.right-arm": {
+          "id": "native-body-right-arm-1",
+          "src": "/native/body-right-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.hands": {
+          "id": "native-body-hands-1",
+          "src": "/native/body-hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        }
+      }
+    },
+    {
+      "id": "n5",
+      "selection": {
+        "back": "none",
+        "back-hair": 14,
+        "body": 1,
+        "shoes": 6,
+        "bottom": 0,
+        "top": 0,
+        "face": 14,
+        "features": 14,
+        "front-hair": 14,
+        "headwear": 4,
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 5,
+        "body.front-leg": 5,
+        "body.torso": 5,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0
+      },
+      "assemblyAudit": {
+        "outfit": {
+          "bodyId": "native-body-2",
+          "topId": "native-top-1",
+          "bottomId": "native-bottom-1",
+          "footType": 1,
+          "eligibleForCompleteSampling": true,
+          "reviewer": "/root/native_compat_audit",
+          "evidence": [
+            {
+              "caseId": "bottom-1--body-2--top-1",
+              "file": "ai-workspace/workspace/research/native-completeness-20261110/cases/bottom-1--body-2--top-1.png",
+              "sha256": "d088387f3d4fa18273946ce089b035a6cf7cf8376f4f6c0a961fe7306851f186"
+            }
+          ],
+          "basis": "Actually inspected semantic-component assembly; not an official complete product declaration.",
+          "indices": {
+            "body": 1,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        "shoes": {
+          "bodyId": "native-body-2",
+          "footType": 1,
+          "shoeId": "native-shoes-7",
+          "shoeIndex": 6,
+          "eligibleForCompleteSampling": true,
+          "evidenceCase": "foot-1-shoe-7.png",
+          "evidenceSha256": "9d84e918dbee29812a559e70e965eb9bb7438bc0d700e085c65a973078bf8d9f",
+          "evidenceBoard": "board-05.png",
+          "observation": "Both shoes join the selected original ankles; no floating/disconnected shoe or extra foot observed."
+        },
+        "accessory": {
+          "id": "native-headwear-5",
+          "src": "/native/headwear/n5.svg",
+          "sources": [
+            "1001004-476"
+          ],
+          "svgSha256": "c25a8c970d0b0b74ada7c186835623d727e9e7e74243d8bca767aa7682c924f5",
+          "bounds": {
+            "left": 58,
+            "top": 43.5,
+            "right": 82,
+            "bottom": 56
+          }
+        },
+        "meaning": "Actual inspected semantic-component assembly, not a recovered official product declaration or an art score."
+      },
+      "sources": {
+        "back": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "back-hair": {
+          "id": "native-back-hair-15",
+          "src": "/native/back-hair/n15.svg",
+          "sources": [
+            "1017365-402"
+          ],
+          "familyId": "hair-1017365"
+        },
+        "body": {
+          "id": "native-body-2",
+          "src": "/native/body/n2.svg",
+          "sources": [
+            "1000501-406",
+            "1000016-436",
+            "1000017-448"
+          ],
+          "familyId": "foot-1"
+        },
+        "shoes": {
+          "id": "native-shoes-7",
+          "src": "/native/shoes/n7.svg",
+          "sources": [
+            "1017707-415",
+            "1017707-418"
+          ],
+          "familyId": null
+        },
+        "bottom": {
+          "id": "native-bottom-1",
+          "src": "/native/bottom/n1.svg",
+          "sources": [
+            "1014704-421"
+          ],
+          "familyId": null
+        },
+        "top": {
+          "id": "native-top-1",
+          "src": "/native/top/n1.svg",
+          "sources": [
+            "1001072-442"
+          ],
+          "familyId": null
+        },
+        "face": {
+          "id": "native-face-15",
+          "src": "/native/face/n15.svg",
+          "sources": [
+            "1000012-450",
+            "1000014-451",
+            "1000011-465"
+          ],
+          "familyId": null
+        },
+        "features": {
+          "id": "native-features-15",
+          "src": "/native/features/n15.svg",
+          "sources": [
+            "1000020-461",
+            "1000019-469",
+            "1000015-473"
+          ],
+          "familyId": null
+        },
+        "front-hair": {
+          "id": "native-front-hair-15",
+          "src": "/native/front-hair/n15.svg",
+          "sources": [
+            "1017365-482"
+          ],
+          "familyId": "hair-1017365"
+        },
+        "headwear": {
+          "id": "native-headwear-5",
+          "src": "/native/headwear/n5.svg",
+          "sources": [
+            "1001004-476"
+          ],
+          "familyId": null
+        },
+        "hands": {
+          "id": "native-hands-1",
+          "src": "/native/hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "prop": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "fingers": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "effect": {
+          "id": "none",
+          "src": null,
+          "sources": [],
+          "reason": "Optional ornament not worn; not an additional native geometry."
+        },
+        "body.rear-leg": {
+          "id": "native-body-rear-leg-6",
+          "src": "/native/body-rear-leg/n6.svg",
+          "sources": [
+            "1000501-406"
+          ],
+          "familyId": "foot-1"
+        },
+        "body.front-leg": {
+          "id": "native-body-front-leg-6",
+          "src": "/native/body-front-leg/n6.svg",
+          "sources": [
+            "1000501-406"
+          ],
+          "familyId": "foot-1"
+        },
+        "body.torso": {
+          "id": "native-body-torso-6",
+          "src": "/native/body-torso/n6.svg",
+          "sources": [
+            "1000016-436",
+            "1000501-406"
+          ],
+          "familyId": "foot-1"
+        },
+        "body.neck": {
+          "id": "native-body-neck-1",
+          "src": "/native/body-neck/n1.svg",
+          "sources": [
+            "1000016-436"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.left-arm": {
+          "id": "native-body-left-arm-1",
+          "src": "/native/body-left-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.right-arm": {
+          "id": "native-body-right-arm-1",
+          "src": "/native/body-right-arm/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        },
+        "body.hands": {
+          "id": "native-body-hands-1",
+          "src": "/native/body-hands/n1.svg",
+          "sources": [
+            "1000017-448"
+          ],
+          "familyId": "pose-0"
+        }
+      }
+    }
+  ],
+  "aiGroups": [],
+  "formalSampling": {
+    "rulesVersion": "2026-12-02-regional-v1",
+    "seedSource": "independent judge",
+    "missingSourceAudits": [
+      "ai-workspace/workspace/research/native-completeness-20261110/outfit-compatibility.json",
+      "ai-workspace/workspace/research/native-shoe-completeness-20261110/shoe-compatibility.json"
+    ],
+    "nativeCalibrationPending": true,
+    "protocol": "fashion-regional-review-v1"
+  }
+}
