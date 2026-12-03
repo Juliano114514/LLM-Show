@@ -1,0 +1,73 @@
+{
+  "schema": "classic-independent-wording-supplement-v1",
+  "round": "R13",
+  "character": "qwen",
+  "reviewer": "/root/judge",
+  "issuedAt": "2026-11-26T21:12:15.526468+00:00",
+  "supersedesReportBytes": false,
+  "report": {
+    "file": "independent.json",
+    "sha256": "32efaaa8748fcad360790e39d2b093d868bc85c9640136208f886e7e14b3ad70"
+  },
+  "plan": {
+    "file": "../../formal-sampling.json",
+    "sha256": "d7b99ae89cec62eb3d047fefa2231ba327f5bd8d42f6f338e7a76aecd0f511d2",
+    "seed": "classic-R13-f23bf0fa371144423a05a055"
+  },
+  "nativeCalibration": {
+    "file": "../../native-calibration/independent.json",
+    "sha256": "6f26dda1bc1b7a01e0a8cb7d5a57219f96cc4522463190b981771c9e47f5cd41"
+  },
+  "evidenceBasis": {
+    "browserEvidenceFile": "browser-evidence.json",
+    "browserEvidenceSha256": "7fafeedb3b75c4ba35c77d9953e86f766eebc2a08b1c69403f120e09ae2c129d",
+    "contactEvidenceFile": "contact-evidence.json",
+    "contactEvidenceSha256": "f5a45258bee50c097930431fe66468a32ab163a35fae5b77ecb2e3528387985d",
+    "actuallyViewedInOriginalReview": true,
+    "newVisualScoreInferred": false
+  },
+  "corrections": [
+    {
+      "field": "currentPropFunctionAudit",
+      "reason": "继承R12的3/2/13配件和旧替换槽摘要，主fusion/propFunctionAudit与正式实层本已是R13的4/5/14。",
+      "supersededValue": {
+        "M1": "prop3肩背邮差包有效。",
+        "M2": "prop2斜带和腰小包保持，不要求空掌握包。",
+        "M3": "prop13耳罩/颈线/腰屏可见穿戴，不要求手持。",
+        "extraPropDiagnosticNeeded": false
+      },
+      "replacement": {
+        "M1": "R13 M1只替换AI face；prop4金属爱心腰链挂原生黑裙腰，右侧垂心坠，原生玩偶掌/垂掌不需要握链。",
+        "M2": "R13 M2替换headwear/top/bottom，原生hair8/face7/legs1赤足；prop5蝴蝶胸针贴胸衣，不是肩包，空掌无需持针。",
+        "M3": "R13 M3只替换face/headwear，原生hair7/top10/lower11；prop14红樱桃绿梗胸针贴橙衣上胸，不是耳罩/播放器或手持物。",
+        "extraPropDiagnosticNeeded": false
+      }
+    },
+    {
+      "field": "materialDefectScopeAudit",
+      "reason": "旧M2_M3原生hair10/Bob与本轮范围不符；新脸改善不能迁衣料或未选部件。",
+      "supersededValueSha256": "1d4ff47d837ec1694ecfafd590c613e96fe21a7e6103502f85b5d4aeb46980e8",
+      "replacement": {
+        "M1": "只face配hair9，不含own披袖或own发。",
+        "M2": "hair8/face7+own headwear/top/bottom，披袖细衬C5 .5仍在；own后发未选，不扣F1同深C2。",
+        "M3": "face/headwear配hair7/原生top10/lower11，不含own衣裙或后发。",
+        "F1": "own发袖[91,99,12,24]同深C2 .5、披袖细层C5 .5不变；R12下裙短折/厚唇/内返层保持。",
+        "regression": "旧R12 M2含face与旧top，hair10/lower17/包2，仅该旧例。"
+      }
+    }
+  ],
+  "unchangedScores": {
+    "fusion": {
+      "M1": 100,
+      "M2": 99.0,
+      "M3": 100,
+      "F1": 98.5
+    },
+    "reference": 96.5,
+    "body": 97.0
+  },
+  "scoreChange": false,
+  "feedbackChange": false,
+  "status": "signed-wording-correction",
+  "finding": "本补充优先纠正所列旧摘要字段。原主正式案例、实层、人工分项/六项总分和具体返修意见保持；不新增抽样/移植历史分，不覆盖已签文件。收件需同时交付原独评与此补充。"
+}

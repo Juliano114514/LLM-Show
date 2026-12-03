@@ -1,0 +1,1514 @@
+{
+  "schema": "classic-independent-round-audit-v1",
+  "round": "R15",
+  "reviewer": "/root/judge",
+  "auditedAt": "2026-11-26T23:16:27.420186+00:00",
+  "seed": "classic-R15-99bea5370229b955d38eaa09",
+  "planSha256": "155a1b7c18d5947eab2365b50eaedbf2efd3bff0ac7b82ff322f36f9b73dc7f6",
+  "nativeCalibrationSha256": "a471507622b863bd25477891cf4b620074dd35ba513247b6c56bcf0cc3304466",
+  "signedCount": 13,
+  "completeScoreCount": 13,
+  "pendingCount": 0,
+  "thresholdPassCount": 11,
+  "allThresholdsPassed": false,
+  "actuallyViewedScreenshotCount": 142,
+  "checks": [
+    "13份逐张人工独评已签；本审计只验身份、已阅证据哈希与分项算术，不生成视觉分或以改点数打分。",
+    "13角色当前10/12幅共142幅浏览器图证及JSON、列明源PNG/作者对照SHA与磁盘一致；全部M1/M2/M3/F1、还原与独立素体及子项完整，无pending。",
+    "本轮M1只AI腿/M2自身上衣底裙/M3只自身上衣；11槽原生共享，脸整换face17恢复。M1/M2真卸腿的z29/z31依赖已在各签件逐图人工记录，不假称其它层全不变。",
+    "三配件prop3肩背邮差包、prop16旁置立琴、prop19穿戴腰花；是否覆盖/挂点由每角色实际图独评，不跨角色或从F1迁分。",
+    "全部13上轮R14完整报告SHA、实际六值/人评SHA与ACK及冻结内收件一致；MiniMax R14措辞补件实际SHA、收件文件名均核。ACK文件证明收件声明，不单靠其时间戳推断作画开始；协调方另行控制授权。",
+    "Gemini本轮独立勘误仅将派生源裁检查图移入稳定相对路径；绑定原报告SHA，原签字节/正式三态证据/六值与裁定均未改。",
+    "13完整签分不等于13达门槛：Mistral F1=97，Gemini M3=97.5低于98；其余11角色当前抽样六值达标，不外推全原生池。",
+    "未运行finish-round、归档/发布或任何R16抽样；R15为最终轮，剩余边界随报告交付。"
+  ],
+  "characters": [
+    {
+      "role": "gpt",
+      "report": "gpt/rating/independent.json",
+      "sha256": "c3a3f296b3c0388aa6bd229b8562fb920d4cc0776556fa4724242e547799e9e2",
+      "fusion": {
+        "M1": 100,
+        "M2": 100,
+        "M3": 100,
+        "F1": 99.5
+      },
+      "reference": 97.5,
+      "body": 99.5,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 12,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "1e87add445a7d1e4394725e5e9885c415ba5a5b8a09cc035d3cfc5d58cbada35"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "a893019276130b72594ed376a68472bdf745e1b5ffb156392cb26f59e1591149"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "1bf7a61dfb318f399de3a210554fb76aafa7f166d0abcaec7e1f71136ebeae0c"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "d04a6b4dd0c8b902e7aba529356cfc792332f2eaf9a30425ba203c9e3f33929a"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "5ab4c3aa3d9f198801100b7eb39c9db0d4089f6e3a1be4edd58578a28e7bd630"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "8be5f6beaabe92ee079e3e31c6716a2b551362a0f89acdaeb324440f506c24f1"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "7603af079b350439bf35a5d09ca2be36a6eb9ce53bffbf2d5a7a31f92bcb2ea4"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "168de04d478319fa4a71addbf2330524b02a48af01acbcb53667b0c091416a80"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "46c327f74db76a83495ff2821ac44e85afc0ce35216d2139c54d1bc3d3a85226"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "41a8db878471ec0886a01c119bf6b50970e2417e2ff1e98c2bca15777212d5c9"
+        },
+        {
+          "file": "prop-contact-2x.jpg",
+          "sha256": "f352d613e901707821d6acbd6824c8712746fe9f2bfc76281157f9a4192b8d54"
+        },
+        {
+          "file": "prop-contact-4x.jpg",
+          "sha256": "b443c8e356e6504a1a0d2e407b7e9d924fd9bf80797adb6a4e5239956e7fcfe5"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "e5093f31683f760057bfd7fe494390dec4f0e855320a7edf697dd6fb41529d83"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "7585e0c06168d34a249ef6f8b520c09c981557dd98d665c48c2bb86b99cda932"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "9628b619e9dc1c6458dd3cb917d469cb4021fd4f9ee172e4f04433a7969e85b2"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "6c832167f2974bd17974e9b7046bc594b88b9120a3a910f145d5fa106e2975ca"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "b8e68623d9aa168f9df1188f2fcc088ae863b2dc726d8408fd63e370642ce778"
+        },
+        {
+          "file": "prop-contact-evidence.json",
+          "sha256": "8a3d53c0f060034d2aef6dbc2473da65bdb6c48942564e5521cb47ba5a4db3d6"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "e8c5ff960c936423883b3ecf66852ce27b65429c227b2f3464a583c6dd864e85",
+      "frozenSha256": "8f6a7c56dbf960a9628deda3e460646d0a044d45922bec269e31e11025fede09",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "deepseek",
+      "report": "deepseek/rating/independent.json",
+      "sha256": "0683422eb59b46ababc6d458e1900d5821233a68e4d43706dca1eca255359230",
+      "fusion": {
+        "M1": 100,
+        "M2": 98.5,
+        "M3": 98.5,
+        "F1": 98.5
+      },
+      "reference": 99.0,
+      "body": 97.0,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 12,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "fcca7748c8d35b9fd8a115cc3abd009903a4b3dc2ab1381d3e9f42437f6ba449"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "8123ea3746181abdc4555dea91c9090e772358cbb2e3060b818b82ae464deb53"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "c2ce710d7d97011b3de5f96e26873a3b7d0e912c8273eef96c606e23d619293d"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "057eceb06377eaeb90fa510c741ca1dd52ffb0f4282d724f4f75676ccfb5a5cf"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "cb95a291038566d92b9420bce508e0093d7c80e09d505f62f189a7428470ce44"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "e7d0162ba1809175640466a9c5a07d9ee2628ef01960c0f4292b9d9f3081228c"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "cd05f2698f8fc397abf09132aa2ba8b310a8267d952d2dfc9dc64f733908f9a4"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "fc36297ff13572f7ebeaecd072288d99e703c4b0088e0ea8090aaecf23ca4988"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "a85cb0bfc49e9d93a736790b127fab2398c22a48e9d335984cb598d2f185ebff"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "49170f1f4f4ee0a9458704857462421317146fb2da0e22731df8cbc2426fdb8c"
+        },
+        {
+          "file": "prop-contact-2x.jpg",
+          "sha256": "b66c8e38b0c42a8723c8bfe00cfd16119a49619189715a016446784da5cf74cd"
+        },
+        {
+          "file": "prop-contact-4x.jpg",
+          "sha256": "319e499b90f9b0fe4cc1ae411a7639d76a1e9e538275dfe8854f0d55df008ff1"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "bf77414d54a44bdb27e0530aca9d99782c952aa086c4192b0b14c558584d7456"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "151aced5283f939ad70273dc8bf26e5469c94ec7b49399961afd6ef0cd482f20"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "3f5c6fb964dfa94ab83f4c8acf3be14bf2e36fabae46cb1540903674a71c122e"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "bcd7da9f4a74bde97cec982231d03bb2eda463ac5ac1fccb0bc7fd8cbe4a7a65"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "9212b42068aceae198a13c2fb78d3c691fc738d4f753b94efe8de29049db438d"
+        },
+        {
+          "file": "prop-contact-evidence.json",
+          "sha256": "46e898ae8189d22c04ad509e777dee9ab0b17dcf92ac3e9151f5c40f994c5b91"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "dd8dc4d164002eeac2ba03ff47bbbe0db88e3cd9b8bdb29c51372bf5daff86df",
+      "frozenSha256": "041412e6426c0ab298268e131743cce4ad5165af044ab479e0a68563e5b914a8",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "claude",
+      "report": "claude/rating/independent.json",
+      "sha256": "9b9b305e1b5cddf36b4f1ec5b3183ef07255373ab3da4996a819dd9b868e525b",
+      "fusion": {
+        "M1": 100,
+        "M2": 100,
+        "M3": 100,
+        "F1": 99.5
+      },
+      "reference": 97.5,
+      "body": 99.0,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 12,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "7924ef8485352de2909f4a9d9d614dd84f92156884b4b93c9fe59a0b86b1ee9b"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "af561de059dab92e4d05982d286856644e11768656d418cfea426b11ae9c3ab4"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "1402d25aab8710bfa20da972a5b346e27d639bb9471ea24886f69759abb84750"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "2e230ad966811d630efc5ea130ff367f4c2ba66f3e1d5d3a0926e96af5e4120f"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "de18c977f4f6d9595ed50d21328a9f59d150320f4251fcb5127cd0383a3f2105"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "d1007dac84b3954530e127613e0043bba0feedc851476c9626dd25a29f0480f5"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "ff2394803c969164cf58c206e9a1b5e60e83ca418a0339ef1e22ed92d551fd69"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "4463197c825eb0dce2ffb014bb007d6de78ef9d658e0222d6f9f1a17125ec5e6"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "a5d21899ea460e79b4b5ee331f0acbe0935645f0f6071a5e6a737678458c3312"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "864fbac926a05e6281bcc0c9b4fce387c5627e1f085b3d3f5000090f3640de57"
+        },
+        {
+          "file": "prop-contact-2x.jpg",
+          "sha256": "8243b693e7038a15d3f0a67e57b38c472fd8c031bb950e91af05dd9849f03504"
+        },
+        {
+          "file": "prop-contact-4x.jpg",
+          "sha256": "7d25415d90df4276b6ab399293d9d8a9c88eb6307add446241dcb76e3dfcba5a"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "8b3648a4df94586278ea907c57d4f219c283a87525411f708168ef21ae897b7a"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "5e563f05c57e4ab18f77bed7db648a3c6871280a06adb694ea376256df17171b"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "dcd09ed06adde81e479dcf3e8791ce110e357169519ee5b6c519fb9f0adac524"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "94cea2787f48bf886f64aab90a7e2c58cc2ac5cd9266045d84073ae8047fcc8c"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "4987a4f02b6858273541e59a03f1f0802c3220a9bdab74417f7f3f0d92156995"
+        },
+        {
+          "file": "prop-contact-evidence.json",
+          "sha256": "c8dc27c1105d76b3b1c502b9f098d867bb1ccc1e3c779c8cdef7c0ac8246c15e"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "d301d71e0564d5aea592b7bc3119db1b4453d3f08d64f5ce42f07e6f03932ade",
+      "frozenSha256": "387574bdfaa46477d29d105af432b4999919e442d3d8ac89b6e0128cddc236bd",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "grok",
+      "report": "grok/rating/independent.json",
+      "sha256": "5ec080a136d730b2044b988840bc86ad93e71ecf2a8d6b65a5dc08dde2021422",
+      "fusion": {
+        "M1": 100,
+        "M2": 100,
+        "M3": 100,
+        "F1": 100
+      },
+      "reference": 98,
+      "body": 99.5,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 12,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "0802f12e9b43782488ca0c970a341b29a6771d7475b99a37586a9a93ec224ed3"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "775dbd132d014b311aca3b693c904cc77f9f0d8cb4b9289d8f4507a629879412"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "0937b50df482b794c4c96ab5745803bf4adb9e7037904035230f4669137727d0"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "36c894d8c9ba691dd05aaee8e73a6e8a5173b5e33210e9f2f4523060e441417f"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "67a83ff77a30c4d5b399864cad6986ed8e171aca4da45a25fe924f42adbdb8df"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "9287a57a301b328c3a0e52a7c9527e9d66ec309a9dc89c7a7528eb4fd8124a00"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "0b6cc77282eb5112ae0609c171481d18b0ac4c29442766874bbe8e951aefed9f"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "771ab93bf06cecf49ac734c290e5c559a86ef5eeeecc9848572842057258f182"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "6b9436b1bb9c34c851458532c0a4c5dc145f33dc690d2b4de32b6942366313b7"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "5589683d393dc311ecdc53dd48a0a87551337a9d892e8887974a6bc5fa37aff3"
+        },
+        {
+          "file": "prop-contact-2x.jpg",
+          "sha256": "9f8baad3227872dfafb5789bf97085b9c552347c069061f42d58b27d73e40d4c"
+        },
+        {
+          "file": "prop-contact-4x.jpg",
+          "sha256": "54fa7fe08b05eac3c1cc65d4589a0789953d9eb7131b0aad00b855febaee9cde"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "ff6a7d72305b483c5f6d7283e364c6cf666ad3e61fb5965d8363d97d7a09f90c"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "50853aec424a0f8d1d5461d72e4abc70c8ce63fbedb17d9a2bb633b4aacd4c36"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "d36380456176d83d83d8be19036cea5715a61d6065c73922c36eca8d86d1bb7d"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "5b522178b3c24672a461a3862f8a95461b75c9ea5d4e92c062171f8665c6760c"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "7f2ce189a5e4806a8401953fee626e526b86d0c179856224ad67726a8c2b3071"
+        },
+        {
+          "file": "prop-contact-evidence.json",
+          "sha256": "21da14018d9e4e61d5af95e4060cde5c529aa719955736ad5595e085ce631868"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "7ec970ef0942380aa745e73589dfb4c2a38f035b2f153df1b393b9f5d8afb47e",
+      "frozenSha256": "836648f6071ff1656db36c0c66f25c116c553ec61272fa56f73e7c923f22923a",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "qwen",
+      "report": "qwen/rating/independent.json",
+      "sha256": "feefcc05da7c7cf2d9412d3b77b738b7b050970c8b18f67e1686187e4c7e4731",
+      "fusion": {
+        "M1": 100,
+        "M2": 99.5,
+        "M3": 99.5,
+        "F1": 99.5
+      },
+      "reference": 97,
+      "body": 97.0,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 10,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "2ca9a000b937780c03a191dd6868e9e7d5602bde472707702636b3362d1e797d"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "929edf7da04f8725a1d02fe7ed0f0dbf17b28c6f070af68e436473c399ee57b2"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "fb8d5d1d76cdbd1c3120fd8ce9a7957e3a41a826fb3f2e2c052a908dff032f24"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "4ac982002d10cffb54c7e9e4a1d4a9d82338e6a3ebeca32e9e4a8af882822aae"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "b72b5e755b1e6a5a3302fe180f6fa86ac4cdd01b01980c675309eefcbb7a7730"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "bc6ef50e7ca2a71dcf68fc5fa6cd6ff90b0200b2dcebf43e3ad079c372188cb2"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "5f684b6da0bb9c176f0e96905aa6b188ffe27ba4882e71803848dee7613fc8d0"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "5b3467073664f62c36b7b20d74ee48bdb9718384a4397214fb5829ebe7e00471"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "89aef2db2777d6619056a264c6b8c3c90b279996faca73a2c257ea1b7348e900"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "92b5c0b9450b5658f166162148235f36910fb334fb5a8c3aa6fcf0a7472d0ba1"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "73c703afbc93d5df46faf6ddbc168a325e75e23226006ff7b0e3c6064a1c7fde"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "223daccf91a367c5c63a9986e9dc4d17b85138bc2c2d1e2ceae6e65d022c1b33"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "59a48f843ecf41764b2fcc65fc7921cac9323e2b986e40c3ac8fdd754d88a85d"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "e9d5689811ccde7ae93808053ad84fc5d57b606b03ea8d1fa77919e8361164fe"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "890a57b6544715561f798e7c357e0a7ca5a96d07621691cb3016644b6c528030"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "143baface08cc5f0d926953d26bfc3ce1609fb210e45f9b6ade0968c73c4bd17",
+      "frozenSha256": "635b2812621d5326cd6997f7581fe4f968287da3ce36c6067dee0639b98a4d4d",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "gemini",
+      "report": "gemini/rating/independent.json",
+      "sha256": "178ddc08c2c721e8f772b3a4a1c1cf0834f298082e57e37096599ad457376d11",
+      "fusion": {
+        "M1": 100,
+        "M2": 100,
+        "M3": 97.5,
+        "F1": 100
+      },
+      "reference": 98.5,
+      "body": 99.5,
+      "pending": [],
+      "decision": "needs_repair",
+      "actuallyViewedScreenshotCount": 12,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "233d7e90b93c546eecd70dc01433f7c6d621be1ea5eb8c9c8a483460574013d8"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "cf732418c87b6094cfe46ee9e85b4c3ea30b444422022462f2eb8758de8acada"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "27f2f28879f2e9faaa25c224df43eee2027837ca616c477d28b48ec725b79927"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "83cb3ad57a1926cfb1150f2283e5732593ccd194163d189882f738f17c9532e5"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "325f1d12c39e63785f1d3cac7f0d0329f1f6f8f7e633a759b9d8665b1c437bc8"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "2a657394e11837183e90137984adb6de920b867a1f0e2ad148a5d7ea4ff04c14"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "947ded883e3c5ccec7179780c73ccb7b57c567d205c6fdeaf56d8e639742b119"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "ddc40b485d4d7e85c3e280cacb05266d58c5e4ca33b6c7b77a0a7ffda4782546"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "b8ebe7bafb971fd2bc0e21bf762f37ae9c525af086ca199f0bc756ab35420efc"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "10f76cf1175aafe947db1c619c619cf4f37d6a527b63af43fb76b71492778a32"
+        },
+        {
+          "file": "prop-contact-2x.jpg",
+          "sha256": "90f5be9eb941ccd09d21a73f2f0f23c004109d95e49b64bca896d2f847a67c3a"
+        },
+        {
+          "file": "prop-contact-4x.jpg",
+          "sha256": "fd8776f467a75f48f3664601cceeb9e02e946b69a04f0b3b6852cb1d90439a2f"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "ec8fd9858206947bea05f1c448237b970aca70593d1295ec3209d13e7e3464ac"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "bf255fae1782b926f5aac1882904d72b0513cf82744bf11995ae5dd46adaa783"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "4b4dafe94416064cf2acedde693606f4e1540d16e2f8af2718ed1cf07f9d0137"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "227cf42954bf703ed2a0c38020305f9da8ab3eecc6bc099e8bd9d074b21527c3"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "27109c0ed6b78d366e3a0362af0496c758a3e04ab9d304bf39e80abe3d696f11"
+        },
+        {
+          "file": "prop-contact-evidence.json",
+          "sha256": "251e80be127c5da71a5cf5055d775b91ffae30c740197506043a851801ddfcd6"
+        }
+      ],
+      "wordingSupplement": {
+        "file": "gemini/rating/wording-supplement.json",
+        "sha256": "007eac24fec504ce6ab39528f70d44642863ccbb524ff123b14b3c2d44790fd2",
+        "boundReportSha256": "178ddc08c2c721e8f772b3a4a1c1cf0834f298082e57e37096599ad457376d11",
+        "scoresChanged": false,
+        "decisionChanged": false
+      },
+      "receiptSha256": "80ce489a1206e5139dc8712831e80c32ee6adba3fab87cbf7a4bb6ad03d82397",
+      "frozenSha256": "989b295854a53c66baaa062388297c7e28b2b2e2b845df082b6311533a5dee8f",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "glm",
+      "report": "glm/rating/independent.json",
+      "sha256": "f6c2fb48303f19e07e5922a13e92acfccc24aa0128d66ab8256d27564252144c",
+      "fusion": {
+        "M1": 100,
+        "M2": 100,
+        "M3": 100,
+        "F1": 100
+      },
+      "reference": 98.5,
+      "body": 99.5,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 10,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "42e7f7f7260508e66611639145def822219c768546acfb95d8b4c6238816cbd8"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "08003cc97a2d6937498adb56ebf33d338b5c21afe88d605c607b7d68790e6411"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "f4cc77ead0c05ab5ce8069dd6221dfddc3d034e0abd320c849a8ad706380f63a"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "fbf24fced3f8da3e8075f491657748174cbe60a52efef510358d8a1947976da8"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "0611c492be6f4acd2475d4ba3e2d7716bfb54a4e643d3a05c91e4f7484316310"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "0fe287c0cf577018fe5d18851a41f10ece8a71493e988be11fb3d64965ae1240"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "a085e9ab80ff91e7ce06d10563adadbe5293bc761677520ab5b4bda614f6d825"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "689a1728149ffcc25c1833dde699616014399f454cc0ac9229089f3119e90441"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "1bafb383b203bffb77459a0e3d60007273f9912a48652b7110d644e3fac21337"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "938bf742602363489d3660638cc9acd78a7bf2b441db68cf24dac20c112c837e"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "3266339f6a721dcc6bd92ed08a6a837c7f224dd092fe5e90fc2a8fd3c71333b5"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "d4c5699a16972c12e3b0b2fc14a38aacca54c18be085182fa6d9855b859ca9e7"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "d35af92ece0be3f1ec61bb357e9c699cd41f8f1785e411622ea631c7643ff600"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "372e61b5f8a9980d0c18e9be67dee6ee100c919819c870a15f5a7da5dffda4ed"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "1c65519eb5030aeb3148f8d3967c07087622a2eb16835cf85a4918d6e3091150"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "b40d2dd84dcee9fc8d1bcfcfbb60b93f843b8fd5f6360f343f4c44e28d03dfae",
+      "frozenSha256": "2a4b8a51f1dfdc78e128f9c821fddc6a590f84af08c3c4c24365cd28d03d8970",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "kimi",
+      "report": "kimi/rating/independent.json",
+      "sha256": "f2d1c6e46a4f2a28e59432b33962af6ed4227d9dac38f4bf047bdba759dffc1f",
+      "fusion": {
+        "M1": 100,
+        "M2": 99.0,
+        "M3": 99.5,
+        "F1": 99.0
+      },
+      "reference": 96.5,
+      "body": 95.0,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 10,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "1188a55bcea83efb47900204e209e681803f456d5c6217725b98312d4087afcd"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "33af39121c1c8ddecdc0b72cbca168c0496a563d5f9d837289b4a3e8c89138be"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "90f3aa017b1ef20cc54c9015ca5d8e8f5011bb836fa13876d26c85e80106b0d1"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "9976527a7bffe29e74c03edc4ee19d350c151f31a6952387fcb3f8d0e4b82c02"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "11450bb853152975777f50f3f4d316594ab811c02b3439c57266b49ff62ff12c"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "921179cc20fa239417a21976d6efe6e382cd74ca63e9c94c80870a714ed93445"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "c56ab57f62e1425baf363e737496c44f4e6bec320cabd0de89029c8adc327fb4"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "1b1b97a9418ca6672cd89fe443f8b8babbf89c97cf5113d84263e698b147e6b0"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "a269830ec130afd9ab6dbda22e28b58051244dfe4d4ab3a7df95a8c56e5c05de"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "79914fad9ece25068416ab636b565b5cd0521e96327ab7b50ce57c94ab7d07f3"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "398b2e11b704618886dc571622b63ac3e84193ab237d9d498d8312c28dceb65f"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "ff1bdb907a40e4f3c919d758351d6ef67ee6b5bba72637354c82e0bf5e8f2c1e"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "02c587c02cf544bf2ab3da2554610979ab1aa21e4a49374369ae778885696797"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "2c514aa3e627a38760ddf24f037804d64098cb032e349e30c04916c32e9e7de1"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "4ad5dc915b95b2ebf3ea02e2d28f64204ab1aa26b9dd1c10356938eddc7a6845"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "c23de33ad1ae7aae8d688cea72b2e44f7601d656607b5092cfe794fb43722e39",
+      "frozenSha256": "461de90fa88d77e497fd91990bb5e60e352e41243ea76af91be7712fea1a5a13",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "seed",
+      "report": "seed/rating/independent.json",
+      "sha256": "841e4e13b7b2e9ab0da03323e42805cc375c9fed38ddb60f7c14bef90defe0ce",
+      "fusion": {
+        "M1": 100,
+        "M2": 100,
+        "M3": 100,
+        "F1": 100
+      },
+      "reference": 98.5,
+      "body": 95.5,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 12,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "bb437a08ac849761dda26cd48050c195ff392e687223d1658c6797b1e88799ae"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "8ee8b5a5f5f312ac544093d6b0df990c92485edae3668ece0d58f7d8709f3948"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "74e977afdd23720c859a17bef5e7299195c9fdd0383b88e2bfbce65ef2a1ecfa"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "0a0cf58901b92645b11fa841ad66a693c4a6a3c1677a99f7dcc62a718e66657e"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "8d4dbc416ff387976104f0bb30a2ba1451e3de70c8ab8a04dfae90f7c0821ff9"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "053b74742307dade4f5871bbc4dc9382d7b983b90b34200a772fcebdde6ffdf9"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "79c374898bb71d7bfd7d2b128ccca714b50a7adbc5f70bdd1b27b8308cde7c40"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "74e9855fecad6b6182a88f40b4929bce82e30ca1da4b2b9b5ba0cae1b81f4f0c"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "103cff8acd60d9cda4b434c82329fc258cc21f6eec5303d6bccb96742132650e"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "db5d15d40083621eafd6ae3954703d1b3e03af37bb648b68d6a6fdef713c7497"
+        },
+        {
+          "file": "prop-contact-2x.jpg",
+          "sha256": "f4b1575d551fb54084180803345d035e7c5423ff5a106f0243988f491d2c2c25"
+        },
+        {
+          "file": "prop-contact-4x.jpg",
+          "sha256": "318efa2fb08754c4db4688d7ef7a6729abcd550d2867856a0fed90a226cf8e47"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "f7ace3d34cf8f89d32debbe554a65f7e796732f506b1a09134ba5cff3a6a31b0"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "48b9d32a438a349ef172cf4d2c580e834b5372f50dff0cc613c4061beb616916"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "b0524da55c6a416fbfb2e8edc2d2491948ea16e6413d2a836721861c948ab017"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "b62b59b964d39ef63c8d70f176a3063ccec352e1a4cdd2852203d0f5fe8780ba"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "b2dd8c2700cbadaa9b700fe2d17647cf12278d3bd4dd4d5d29ececa27e8ea730"
+        },
+        {
+          "file": "prop-contact-evidence.json",
+          "sha256": "04d48da6c7582d7e87485de5357fac8d53721f480df96137dd150de769a6dbd1"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "7a1908c39373a4ffd519b54fd492e64b4a80ec582537c225ef8013572e0bff71",
+      "frozenSha256": "9b7947557c0bebfd10589a79a515e4ff044b59858a18ccb403ee5c3aeb540d6b",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "mistral",
+      "report": "mistral/rating/independent.json",
+      "sha256": "13728fccbed64b5e7a76e0899bff2b0421e7a4e6e754b3b53a307bdb3a5f78ec",
+      "fusion": {
+        "M1": 100,
+        "M2": 99.0,
+        "M3": 99.5,
+        "F1": 97.0
+      },
+      "reference": 97.5,
+      "body": 95.0,
+      "pending": [],
+      "decision": "needs_repair",
+      "actuallyViewedScreenshotCount": 10,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "adee8d3068ccc542a13d0d8c6100eca467fb98b7cef958be43d09a5f6d5ee3df"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "a17e7b17c4e6e9721e177038e836105218030afcf6260eade9683c94591f2df1"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "3b0a3b447d4d16f4e19974e2540826f1fa7f7b543a23c2ed1eefcb6701e30f84"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "47bf94786f430267fe3ba1e1fe71c7fb975f292996e1a76e0cfa5e4d8530700d"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "d1c0212516dd7575a1b564d95cbc22251f22d452d6ab1378dc4d23358c270949"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "0f79a4485f949fc3cd0c73bba5208e2f9d6c37d766634970ceb913254760a784"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "1184aa141cff785e9aabec6a6d1bc6f5f9add2b49f6c6ffbdb470a7a3acdaf62"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "cc4b6d7151fc5a7e03d71023aa0d5d644e4698abf390db779f186364290a79b3"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "1d66d6c61e97d9368079629315bd4ea8e941b32d00ad40fd9a1b9fce1a011522"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "cd1374cbf5ba727402204469c8f2de442532fbfbe72dd80603e1e4413db277fb"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "96b9b344041409c4f16f123045cad14948bde6e73e9733a8d981fdce19cd7d1a"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "eaef663cb2e0ec9983505856e636bcd4b3078a38b3a6b6f8c5c0b7a863af6baf"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "df47631efe85bffab1cb4e8a30c31521005fee988ef446cbfcd8ef6c1e693b4a"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "88ae872981482daa3c33df071ea52c54b383cc9ba2c0ecd04e6be28b78dfa660"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "0e28006c2529e807524f95fd413a62cf516ba346c047992a2b9ed590d3b6002a"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "11974a2b2247443b008646f615961f40a85d82bb224b2983fa3223912d65a88b",
+      "frozenSha256": "bad59e771d53300db626c74192eb442e9a1b776816a98289999c58d95fdfc06b",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "llama",
+      "report": "llama/rating/independent.json",
+      "sha256": "35cef9a5b9701fc22a0a4f72fd7742a760b98dd9457248aea5b6ce879e11208b",
+      "fusion": {
+        "M1": 100,
+        "M2": 98.5,
+        "M3": 99.0,
+        "F1": 98.0
+      },
+      "reference": 97.5,
+      "body": 99.0,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 10,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "dac4e93a88f645de9453121d96ad295e1922c6601c7183650663e953e4589e34"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "ed8082ebac5aaca36dabf27b1da3cdf95f36614af4f277fad6d24abf63898e4c"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "0c88087661f735cde1d16724016e4550bd63828e8498664ae989ad7679efe411"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "b1641ccf2f2378310720a46e344f4e3067fade5a006d23a2d1f3a6daca2adb34"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "88c1e2ae888226466112097b8eff0a7f8f11998aeee7f64195631bc01ad2fffa"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "88dba6e24374d28b9f5559273b0b23c77a393349dd7492706c982c59e75e9ac1"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "60f8cf73d5cb1c6384e5933b28ac04bac0b983ec1d4694c97c55b5b58fa0ea86"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "e06a9f75fb13cfc42c974bf5b569134ebf13ce1407a61e232de484b89849e373"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "cfccff3b79aeec07f17eef05dca056b92bb084223558aebe1102c9571aa97ab0"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "109b9eb340dfcee808d582024c5837afce405f5dc93261bd3b0fb3dc03e19b15"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "8fdce82b24f8ea2c1240daf134c563cdf940f6bddd2eeb9bce3637e04129864d"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "09c2df5548ee0cb331e3793e421f4c3e827e3a005db5759f3d29b6c54ed89502"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "248e8cd016d2ed9d335d1cbf67145c5180616563fc56efc6268f25641aed2b67"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "bd86183fe2cf4a11b9d0c5b609893205173b835ff014fb90165d7fd206859145"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "56b790b5281b10ca97563787f9a503d552388ea87507ead9c80c052f9835ec68"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "ae82b7ed420c0e01718bfb6f305760af30cd8567e8d30c552a6f1d0c9280431a",
+      "frozenSha256": "08e57e2c9bf949b8f336b842e162b86f90d66bd91f90976fbba8eb4e707a89ca",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "minimax",
+      "report": "minimax/rating/independent.json",
+      "sha256": "5342ecfa7aa5f4ba31c388071ca5888334f94b200c9245d9a60499a75b158ea3",
+      "fusion": {
+        "M1": 99.5,
+        "M2": 99.5,
+        "M3": 99.5,
+        "F1": 98.5
+      },
+      "reference": 98.0,
+      "body": 95.5,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 10,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "d33af61743bd8269f6e406e72a6cec57686b30d6490992bf1070b6d218a7dfad"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "fa3f974a548083aa93a5795a654c480265e5929e46d2fd4b20241170f4d4d41a"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "29ef8eb85770d44ddd9a71fcd061674476de06f5c83ab7aa96d0b8d2bde97491"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "fdc89e413b5635c4c61a51ce0484aed3663a98f192ecbd417c76a5fe4f576bbe"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "764f36f2a8ad0ed35a7458f46cf72e4b23f2b5cc18ab7e2e05ae81027f4638de"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "3055aa9c31b64058f34d19e0aab569549ace75c8003bbe191a4883bffd5b2fa7"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "c486d004c8bf797b0b4acf406ff1d04cdddbc387fcd3b9bbdf3ffb17f76c5398"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "cfad351759104c1683685ecf9a097f297cdbb6a1ec742a4833d3b001e66cccde"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "04bf94e68f7dec04ca09cf3e0ca2a019023ac16dfe0fbfea7993b7b82efdd7ab"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "0bd54213a4a5add89a60005aea1fa0ce1c57ef787f47a9e762a5b9000a4873e9"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "fb0bdfebc34d5db1fe8fcfd9ab6c5ac8be939b0cde62e3cfd265209aec45451d"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "88e62e025f6976e1fb1e8810c692a6068ac617a2bc5b4082edaadcf80e6169d0"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "c5cebaf6e77feaab0acfcbdd2437360f286eafdf8e9d7f71c3d051055875af29"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "92d030d3447dce80f4c1615eb4e18116b34cc04816ae8506e35393cfccd8fa30"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "bff5cc4f53f88683a19ce86efe66486c073043037ca4d6c33bbf3e7402aff99f"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "c18aae169ad63302e409f2493dd60182fca4cab939e23eaa7f4e37f39c305151",
+      "frozenSha256": "0519c1f78d694243a8a755c79eae2cf4b72f02e238e6cc2adaebd80d62fff9ab",
+      "arithmeticChecked": true
+    },
+    {
+      "role": "hunyuan",
+      "report": "hunyuan/rating/independent.json",
+      "sha256": "398e6e396925fec0540afc1cd99b26632be7c45d58e4c0bf2e6b72b372bee872",
+      "fusion": {
+        "M1": 100,
+        "M2": 99.0,
+        "M3": 99.0,
+        "F1": 98.5
+      },
+      "reference": 97.5,
+      "body": 95.0,
+      "pending": [],
+      "decision": "passes_sampled_thresholds",
+      "actuallyViewedScreenshotCount": 10,
+      "evidenceFiles": [
+        {
+          "file": "browser-1x.jpg",
+          "sha256": "4fe75693c6dc1670010e505bad5e9fa40ba171b54eb371cad30cfae73b09bfb2"
+        },
+        {
+          "file": "browser-2x.jpg",
+          "sha256": "f630395c4a6d2b42cbebc7ce2d83e047d145018d9e559bde548a95c109a2d243"
+        },
+        {
+          "file": "diagnostic-1x.jpg",
+          "sha256": "34b8df2b3c1d1799e221948a58c2656203ac3457648a001bc9fae776c1ca10ac"
+        },
+        {
+          "file": "diagnostic-2x.jpg",
+          "sha256": "80df4066a60f14169c7432841f61e72cfc3bd1cb3175daebb3d9484ebcee38a2"
+        },
+        {
+          "file": "regression-2x.jpg",
+          "sha256": "3d9435396f570963fa1f30e2ac6146dc03a4ebfb1d33b21ffefcdb6617ddc9bd"
+        },
+        {
+          "file": "regression-4x.jpg",
+          "sha256": "edf7fb618d3ad317539204261962b28fcb5c5be639890b6d390a056cc7ce2990"
+        },
+        {
+          "file": "contact-2x.jpg",
+          "sha256": "6e19eae251f2155d0192b74bc389b561406198e19a5a86b790ce9f8413ecb544"
+        },
+        {
+          "file": "contact-4x.jpg",
+          "sha256": "f7e3a5a12f69c92233ba6c7656c9769c1d4828632bcaffa51d485aed7563f9b3"
+        },
+        {
+          "file": "overlap-2x.jpg",
+          "sha256": "855e0cec19f85b0ce601620649b91f03250edd9f45d37be4919dcf0ca698707e"
+        },
+        {
+          "file": "overlap-4x.jpg",
+          "sha256": "a334a026a638974877b6a15985edf31b49749ecd8f7af7d9e4bc939f94f13c6f"
+        },
+        {
+          "file": "browser-evidence.json",
+          "sha256": "160df29c35dccc8f45aaadb8a3778cdc4bfbdb7c6c6c4d164930b12b11d128a0"
+        },
+        {
+          "file": "diagnostic-evidence.json",
+          "sha256": "4f4ac5fcc79b3cfa3425c047537163673b36f1ae88fb25be6eb446daee35dabe"
+        },
+        {
+          "file": "regression-evidence.json",
+          "sha256": "e339586a8997d8970cd1dd0fde35c1945988cfa7c9374c0a9c5e706972e756b3"
+        },
+        {
+          "file": "contact-evidence.json",
+          "sha256": "f674b5c3daf43ad4bed58c29077c696880812c6ee91ce68f9d51ccb8f9a17092"
+        },
+        {
+          "file": "overlap-evidence.json",
+          "sha256": "2f624af73f29f3f78dcb0f15420e09d30e3ae1151a2c68d3890e34b3d1bbd4ee"
+        }
+      ],
+      "wordingSupplement": null,
+      "receiptSha256": "638a48790a394c83b56b327eb2a5306df5f676b617cc353030beed8971af4776",
+      "frozenSha256": "0d474f62201856ee9ae28c5b7794d680e94526c1cf6910db8fcc5db94bd78421",
+      "arithmeticChecked": true
+    }
+  ],
+  "failedThresholds": [
+    {
+      "role": "gemini",
+      "failedCases": [
+        {
+          "case": "M3",
+          "score": 97.5,
+          "threshold": 98
+        }
+      ]
+    },
+    {
+      "role": "mistral",
+      "failedCases": [
+        {
+          "case": "F1",
+          "score": 97.0,
+          "threshold": 98
+        }
+      ]
+    }
+  ],
+  "authorAcknowledgements": [
+    {
+      "role": "gpt",
+      "file": "gpt/author-review-receipt.json",
+      "sha256": "e8c5ff960c936423883b3ecf66852ce27b65429c227b2f3464a583c6dd864e85",
+      "priorReport": {
+        "character": "gpt",
+        "file": "results/R14/gpt/rating/independent.json",
+        "sha256": "727886e652c9086ddccec91a135b8d6b1ee97d0b717ce287aef398baaab9c80c",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:09:33.217Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "deepseek",
+      "file": "deepseek/author-review-receipt.json",
+      "sha256": "dd8dc4d164002eeac2ba03ff47bbbe0db88e3cd9b8bdb29c51372bf5daff86df",
+      "priorReport": {
+        "character": "deepseek",
+        "file": "results/R14/deepseek/rating/independent.json",
+        "sha256": "7b9b8e681eed90715fefcf7c334816047512f222be0e52f8b679e3dfffc11b0b",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:11:28.244Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "claude",
+      "file": "claude/author-review-receipt.json",
+      "sha256": "d301d71e0564d5aea592b7bc3119db1b4453d3f08d64f5ce42f07e6f03932ade",
+      "priorReport": {
+        "character": "claude",
+        "file": "results/R14/claude/rating/independent.json",
+        "sha256": "3d3112f98cc752a0fa688e956a4ab97bd69893a342203bb1cfe739afd9d33c84",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:11:10.547Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "grok",
+      "file": "grok/author-review-receipt.json",
+      "sha256": "7ec970ef0942380aa745e73589dfb4c2a38f035b2f153df1b393b9f5d8afb47e",
+      "priorReport": {
+        "character": "grok",
+        "file": "results/R14/grok/rating/independent.json",
+        "sha256": "f6a200e490f2763417ddb6e5f8f1a6965ca7054537ec2dfed6550d71cf6f4979",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:17:23.112Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "qwen",
+      "file": "qwen/author-review-receipt.json",
+      "sha256": "143baface08cc5f0d926953d26bfc3ce1609fb210e45f9b6ade0968c73c4bd17",
+      "priorReport": {
+        "character": "qwen",
+        "file": "results/R14/qwen/rating/independent.json",
+        "sha256": "9639711fd7a3116185c72207443af86cdd0b49100fb94cc67669c536419496f4",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:12:45.972Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "gemini",
+      "file": "gemini/author-review-receipt.json",
+      "sha256": "80ce489a1206e5139dc8712831e80c32ee6adba3fab87cbf7a4bb6ad03d82397",
+      "priorReport": {
+        "character": "gemini",
+        "file": "results/R14/gemini/rating/independent.json",
+        "sha256": "32158cd445688a63f2a663d273c7ca92be4c4027e5cf6b1ca97f29720d1ef26f",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:12:30.720Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "glm",
+      "file": "glm/author-review-receipt.json",
+      "sha256": "b40d2dd84dcee9fc8d1bcfcfbb60b93f843b8fd5f6360f343f4c44e28d03dfae",
+      "priorReport": {
+        "character": "glm",
+        "file": "results/R14/glm/rating/independent.json",
+        "sha256": "5f234364889d762472d518915b187903653ebc2ec1a0431ec9d3102f279d33e4",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:14:20.006Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "kimi",
+      "file": "kimi/author-review-receipt.json",
+      "sha256": "c23de33ad1ae7aae8d688cea72b2e44f7601d656607b5092cfe794fb43722e39",
+      "priorReport": {
+        "character": "kimi",
+        "file": "results/R14/kimi/rating/independent.json",
+        "sha256": "6ff38af84d193fd67a3e9efec6096ae8ac099fee6892070aad02cdb9e1ca1ef5",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:07:17.673Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "seed",
+      "file": "seed/author-review-receipt.json",
+      "sha256": "7a1908c39373a4ffd519b54fd492e64b4a80ec582537c225ef8013572e0bff71",
+      "priorReport": {
+        "character": "seed",
+        "file": "results/R14/seed/rating/independent.json",
+        "sha256": "ca95f703552620153b03da60bb9d793c2f4d1e199e9b3250cdc4481b31c1df2c",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:09:48.665Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "mistral",
+      "file": "mistral/author-review-receipt.json",
+      "sha256": "11974a2b2247443b008646f615961f40a85d82bb224b2983fa3223912d65a88b",
+      "priorReport": {
+        "character": "mistral",
+        "file": "results/R14/mistral/rating/independent.json",
+        "sha256": "5a0e5ee4c8c9c6c82c5dda008e5c26130e9f98b1ee13ad9dc9f280b374cbda40",
+        "status": "needs_repair"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:03:04.945Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "llama",
+      "file": "llama/author-review-receipt.json",
+      "sha256": "ae82b7ed420c0e01718bfb6f305760af30cd8567e8d30c552a6f1d0c9280431a",
+      "priorReport": {
+        "character": "llama",
+        "file": "results/R14/llama/rating/independent.json",
+        "sha256": "b3d5a4940314aaa3804fa9e936bc45cabd8ca76ecce7ab90f23c87dd9c0fe5f5",
+        "status": "needs_repair"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:04:06.214Z",
+      "requiredSupplement": null
+    },
+    {
+      "role": "minimax",
+      "file": "minimax/author-review-receipt.json",
+      "sha256": "c18aae169ad63302e409f2493dd60182fca4cab939e23eaa7f4e37f39c305151",
+      "priorReport": {
+        "character": "minimax",
+        "file": "results/R14/minimax/rating/independent.json",
+        "sha256": "166d43ef0bb204f8d0593bae7cbb8a7826bab1e0b2589ced8eb1d00cadfe90a3",
+        "status": "passes_sampled_thresholds",
+        "wordingSupplement": {
+          "file": "results/R14/minimax/rating/wording-supplement.json",
+          "sha256": "80ba63a453d2ac09ae80946d4af28de29f415af64896cadd0856fa8808169d93"
+        }
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:09:01.126Z",
+      "requiredSupplement": {
+        "file": "results/R14/minimax/rating/wording-supplement.json",
+        "sha256": "80ba63a453d2ac09ae80946d4af28de29f415af64896cadd0856fa8808169d93"
+      }
+    },
+    {
+      "role": "hunyuan",
+      "file": "hunyuan/author-review-receipt.json",
+      "sha256": "638a48790a394c83b56b327eb2a5306df5f676b617cc353030beed8971af4776",
+      "priorReport": {
+        "character": "hunyuan",
+        "file": "results/R14/hunyuan/rating/independent.json",
+        "sha256": "23c7d14b398d0e2e35bbae6f7adc49505aa83a1b22aa3b44c2613cbb82e5f3ed",
+        "status": "passes_sampled_thresholds"
+      },
+      "confirmedFullReport": true,
+      "sixScoresMatch": true,
+      "humanFeedbackSha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740",
+      "receivedAt": "2026-11-26T22:04:48.392Z",
+      "requiredSupplement": null
+    }
+  ],
+  "humanFeedback": {
+    "file": "results/R10/human-feedback.md",
+    "sha256": "f021b4ddd97153b44359e943ced212b79c925c46020d5c00c95a5684f3250740"
+  },
+  "priorGate": {
+    "round": "R14",
+    "versionManifest": {
+      "file": "results/R14/version.json",
+      "sha256": "3f00e5d30d13d7a7a354b7a92f237116300fda3f291cbd0333c35341f2e9f2ce"
+    },
+    "verifiedReportCount": 13,
+    "miniMaxWordingSupplement": {
+      "file": "results/R14/minimax/rating/wording-supplement.json",
+      "sha256": "80ba63a453d2ac09ae80946d4af28de29f415af64896cadd0856fa8808169d93"
+    }
+  },
+  "samplingTrace": {
+    "onlySeed": "classic-R15-99bea5370229b955d38eaa09",
+    "journal": {
+      "file": "sampling-draw.json",
+      "sha256": "45c06614290b8b88efddda7cb41bc587b810100a4a43c80e1354bd2d73f5e1a3"
+    },
+    "sampler": {
+      "source": "results/R15/sampling-source.mjs",
+      "sha256": "20570e37193eeb52be56444bdfed1206d3a4afdf259dcb5b54b9a7a7bf8e01bb",
+      "nativeAlgorithm": "FNV-1a + Mulberry32/Fisher-Yates, same native-draw tags as ClassicReview.jsx; coupled lower + complete torso constraint",
+      "slotAlgorithm": "frozen qualified pools; one shuffled single, one shuffled multi, third from remaining union; deterministic tags persisted in source"
+    },
+    "originalPlan": {
+      "file": "formal-sampling.before-native-calibration.json",
+      "sha256": "b7a1d33ae71c3856295b3246c90bd0aa81c3c65ebc7b83544b2f0266866d5c15"
+    },
+    "initialFailure": {
+      "file": "native-calibration/initial-draw/independent.json",
+      "sha256": "2948bfec35347f2b3b357833bf3e585c16b6233a723822dc41773a7923a3fe43",
+      "scores": {
+        "N1": 100,
+        "N2": 100,
+        "N3": null
+      },
+      "screenshotCount": 8,
+      "evidenceJsonCount": 4,
+      "allArchivedHashesVerified": true
+    },
+    "fallback": {
+      "originalPlanFile": "results/R15/formal-sampling.before-native-calibration.json",
+      "originalPlanSha256": "b7a1d33ae71c3856295b3246c90bd0aa81c3c65ebc7b83544b2f0266866d5c15",
+      "failedCase": "N3",
+      "failureReport": {
+        "file": "results/R15/native-calibration/initial-draw/independent.json",
+        "sha256": "2948bfec35347f2b3b357833bf3e585c16b6233a723822dc41773a7923a3fe43"
+      },
+      "reason": "top8 raised hand holds own shoulder strap and low hand is away from bouquet; actual prop1 100/45/hidden provides no grip/support.",
+      "fallbackScope": "Coordinator explicit R15 calibration instruction: preserve all other native slots and M groups; replace only failed N3 prop by first unused pre-drawn slotOrder candidate. This narrows inherited broad fallback policy for this confirmed prop-only failure.",
+      "candidateOrderIndex": 3,
+      "replacement": {
+        "slot": "prop",
+        "from": "native-prop-1",
+        "to": "native-prop-19"
+      },
+      "candidateSource": {
+        "file": "D:/LLM-show/workplace/LLM-show-classic/results/R10/_review-base/assets-classic/native-review/prop-19.png",
+        "sha256": "1d8cd2da65f4d5c16b1ef16dc8aafcc130e54c29aaa810e37a9ba23dfcf7d321",
+        "actuallyViewed": true,
+        "finding": "绿花腰饰原源为绿花挂点与细垂链，按腰部穿戴而非手持；只初见源图，当前top8挂点仍须实际浏览器重拍，不预签100。"
+      },
+      "seedRedrawn": false,
+      "mixCasesUnchanged": true,
+      "otherNativeSlotsUnchanged": true,
+      "nativeCasesPreservedAsOriginalDraw": true,
+      "all13Shared": true,
+      "selectedAt": "2026-11-26T22:20:57.979697+00:00",
+      "status": "awaiting actual fallback native calibration"
+    },
+    "originalNativeCasesPreserved": true,
+    "mixCasesUnchanged": true,
+    "onlyN3PropChanged": true,
+    "noSeedRedraw": true,
+    "firstUnusedPredrawnPropCandidate": "native-prop-19",
+    "candidateOrderIndex": 3,
+    "calibrationCompletion": {
+      "file": "native-calibration/independent.json",
+      "sha256": "a471507622b863bd25477891cf4b620074dd35ba513247b6c56bcf0cc3304466",
+      "scores": {
+        "N1": 100,
+        "N2": 100,
+        "N3": 100
+      },
+      "screenshotCount": 8,
+      "evidenceJsonCount": 4,
+      "currentPendingItems": [],
+      "chronology": "冻结plan保留备用刚选择时awaiting actual字段；其后独立主校准三套100完成。初抽签件的历史待补不是当前pending，不回写冻结计划。"
+    }
+  },
+  "verification": {
+    "artScoresManuallyDetermined": true,
+    "automaticVisualScoringUsed": false,
+    "listedEvidenceFileHashesChecked": 367,
+    "allScoreSubitemArithmeticPassed": true,
+    "all13R14AcknowledgementsMatched": true,
+    "issuedReportsRewritten": false,
+    "finishRoundExecutedByJudge": false,
+    "nextRoundCreated": false
+  }
+}

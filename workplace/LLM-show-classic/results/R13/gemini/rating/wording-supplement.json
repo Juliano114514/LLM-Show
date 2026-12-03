@@ -1,0 +1,71 @@
+{
+  "schema": "classic-independent-wording-supplement-v1",
+  "round": "R13",
+  "character": "gemini",
+  "reviewer": "/root/judge",
+  "issuedAt": "2026-11-26T21:12:15.537062+00:00",
+  "supersedesReportBytes": false,
+  "report": {
+    "file": "independent.json",
+    "sha256": "b5321040145ba3dbf396022cd5aa03a45d1c0fd01746d5d75ba0504a8a531e34"
+  },
+  "plan": {
+    "file": "../../formal-sampling.json",
+    "sha256": "d7b99ae89cec62eb3d047fefa2231ba327f5bd8d42f6f338e7a76aecd0f511d2",
+    "seed": "classic-R13-f23bf0fa371144423a05a055"
+  },
+  "nativeCalibration": {
+    "file": "../../native-calibration/independent.json",
+    "sha256": "6f26dda1bc1b7a01e0a8cb7d5a57219f96cc4522463190b981771c9e47f5cd41"
+  },
+  "evidenceBasis": {
+    "browserEvidenceFile": "browser-evidence.json",
+    "browserEvidenceSha256": "d84cc34316d29e19a386e05951275f142cbb4abd2b4df6ce63fd5e1d0725905b",
+    "contactEvidenceFile": "contact-evidence.json",
+    "contactEvidenceSha256": "77d54059f07de517d730f09bb108a22dac77cc16649934c45faaae02900fdaf3",
+    "actuallyViewedInOriginalReview": true,
+    "newVisualScoreInferred": false
+  },
+  "corrections": [
+    {
+      "field": "currentPropFunctionAudit",
+      "reason": "继承R12的3/2/13配件和旧替换槽摘要，主fusion/propFunctionAudit与正式实层本已是R13的4/5/14。",
+      "supersededValue": {
+        "M1": "prop3肩背邮差包有效。",
+        "M2": "prop2细肩带/腰粉包佩戴可读，不要求外托掌持包。",
+        "M3": "prop13耳罩/颈线/腰屏佩戴可读，不要求手握。",
+        "extraPropDiagnosticNeeded": false
+      },
+      "replacement": {
+        "M1": "R13 M1只替换AI face；prop4金属爱心腰链挂原生黑裙腰，右侧垂心坠，原生玩偶掌/垂掌不需要握链。",
+        "M2": "R13 M2替换headwear/top/bottom，原生hair8/face7/legs1赤足；prop5蝴蝶胸针贴胸衣，不是肩包，空掌无需持针。",
+        "M3": "R13 M3只替换face/headwear，原生hair7/top10/lower11；prop14红樱桃绿梗胸针贴橙衣上胸，不是耳罩/播放器或手持物。",
+        "extraPropDiagnosticNeeded": false
+      }
+    },
+    {
+      "field": "hairSleeveContactScope",
+      "reason": "继承摘要的旧F1回归字样需限定为历史；本轮固定回归实际为R12 M2。",
+      "supersededValueSha256": "54c5e4cc5fa209b1a62f0177cf078ba56d1efa28616e48a9c3826c7137b0c721",
+      "replacement": {
+        "resolved": "当前F1[91,98,9,10]R12保留暗接/峰停止实阅可分。",
+        "currentRegression": "本轮regression=旧R12 M2含face/top，未选own后发，不称本轮拍过旧F1发袖回归。",
+        "notClaimed": "其它发袖接口或全头宽面全部解决均未宣称。"
+      }
+    }
+  ],
+  "unchangedScores": {
+    "fusion": {
+      "M1": 100,
+      "M2": 99.5,
+      "M3": 100,
+      "F1": 99.0
+    },
+    "reference": 98.5,
+    "body": 97.5
+  },
+  "scoreChange": false,
+  "feedbackChange": false,
+  "status": "signed-wording-correction",
+  "finding": "本补充优先纠正所列旧摘要字段。原主正式案例、实层、人工分项/六项总分和具体返修意见保持；不新增抽样/移植历史分，不覆盖已签文件。收件需同时交付原独评与此补充。"
+}

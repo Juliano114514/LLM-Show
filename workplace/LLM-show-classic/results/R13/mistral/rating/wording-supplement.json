@@ -1,0 +1,72 @@
+{
+  "schema": "classic-independent-wording-supplement-v1",
+  "round": "R13",
+  "character": "mistral",
+  "reviewer": "/root/judge",
+  "issuedAt": "2026-11-26T21:12:15.565931+00:00",
+  "supersedesReportBytes": false,
+  "report": {
+    "file": "independent.json",
+    "sha256": "d91d7b6df457cd49d9c603f169cd94c663b835dc016f58a5bdc676ecfbbc87c8"
+  },
+  "plan": {
+    "file": "../../formal-sampling.json",
+    "sha256": "d7b99ae89cec62eb3d047fefa2231ba327f5bd8d42f6f338e7a76aecd0f511d2",
+    "seed": "classic-R13-f23bf0fa371144423a05a055"
+  },
+  "nativeCalibration": {
+    "file": "../../native-calibration/independent.json",
+    "sha256": "6f26dda1bc1b7a01e0a8cb7d5a57219f96cc4522463190b981771c9e47f5cd41"
+  },
+  "evidenceBasis": {
+    "browserEvidenceFile": "browser-evidence.json",
+    "browserEvidenceSha256": "3968ec0bdfb062f54884eb23b3f5465262457cd5413ab518a0f32d813edfe74d",
+    "contactEvidenceFile": "contact-evidence.json",
+    "contactEvidenceSha256": "83b1bf4a85520d0f1dc7f63881e89d17d7b107a98c3726591d0526c7dcedad68",
+    "actuallyViewedInOriginalReview": true,
+    "newVisualScoreInferred": false
+  },
+  "corrections": [
+    {
+      "field": "currentPropFunctionAudit",
+      "reason": "继承R12的3/2/13配件和旧替换槽摘要，主fusion/propFunctionAudit与正式实层本已是R13的4/5/14。",
+      "supersededValue": {
+        "M1": "prop3肩背邮差包，未强制手握；仅AI帽换入。",
+        "M2": "prop2细肩带/腰侧小粉包与新上衣、袖掌相接可读；非lower17黑流苏。",
+        "M3": "prop13耳罩/颈胸线/腰屏为佩戴装置，原生耳脸与AI衣裙前后层可读，不强迫空掌握持。",
+        "extraPropDiagnosticNeeded": false
+      },
+      "replacement": {
+        "M1": "R13 M1只替换AI face；prop4金属爱心腰链挂原生黑裙腰，右侧垂心坠，原生玩偶掌/垂掌不需要握链。",
+        "M2": "R13 M2替换headwear/top/bottom，原生hair8/face7/legs1赤足；prop5蝴蝶胸针贴胸衣，不是肩包，空掌无需持针。",
+        "M3": "R13 M3只替换face/headwear，原生hair7/top10/lower11；prop14红樱桃绿梗胸针贴橙衣上胸，不是耳罩/播放器或手持物。",
+        "extraPropDiagnosticNeeded": false
+      }
+    },
+    {
+      "field": "currentInterfaceCoverage",
+      "reason": "旧摘要将R12 M3当当前M3，现分离R13 M2与旧回归。",
+      "supersededValueSha256": "333777cc88286f2c03edc7f151ab4a06f9117a9e3428fd2aa07a067bf84100ee",
+      "replacement": {
+        "M2": "AI headwear+top+bottom配hair8/face7/native-legs1赤足，z31为依赖该腿的bottom派生patch并随paired去腿卸；胸针5保留，实际可见边界依主fusion/contact。",
+        "M1_M3": "M1只face、M3 face/headwear，原生完整lower14/11，不含新AI裙/AI top。",
+        "regression": "旧R12 M3含新裙/top与腿16/播放器13，作为独立历史回归。",
+        "uncovered": "其它原生腿与全部历史接口未新验。"
+      }
+    }
+  ],
+  "unchangedScores": {
+    "fusion": {
+      "M1": 100,
+      "M2": 97.5,
+      "M3": 99.5,
+      "F1": 94.5
+    },
+    "reference": 97.0,
+    "body": 95.0
+  },
+  "scoreChange": false,
+  "feedbackChange": false,
+  "status": "signed-wording-correction",
+  "finding": "本补充优先纠正所列旧摘要字段。原主正式案例、实层、人工分项/六项总分和具体返修意见保持；不新增抽样/移植历史分，不覆盖已签文件。收件需同时交付原独评与此补充。"
+}

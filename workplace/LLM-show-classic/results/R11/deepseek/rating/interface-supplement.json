@@ -1,0 +1,70 @@
+{
+  "schema": "classic-independent-interface-supplement-v1",
+  "reviewer": "/root/judge",
+  "round": "R11",
+  "character": "deepseek",
+  "issuedAt": "2026-11-26T19:04:43.712417+00:00",
+  "originalReport": {
+    "file": "independent.json",
+    "sha256": "2f192d4532d2dc14f2163d9aa97fc1e4e7a99d092ca64db7d56b0ae25824395f"
+  },
+  "scoreChanges": false,
+  "decisionChanges": false,
+  "checks": [
+    {
+      "case": "M2",
+      "nativeSourceKey": "native-lower-19",
+      "provenanceFile": "../src/top-contact-native-lower-19.json",
+      "provenanceSha256": "c9bc4ae00c1ababf0bd2047f80bce533a54759a3eebe1c66fba984f2827a6375",
+      "actualInputs": {
+        "topBodyArtworkHash": "2aa31bd82c6435f98effd08e7d7e81f3e17f81f837d86e27926d0192f07937de",
+        "nativeSourceKey": "native-lower-19",
+        "nativeSourceRawHash": "41a2d183946c861d81c777e929f84ceb76d1d378afff29feef684ad455995cd5",
+        "nativeVisibleBottomHash": "02d6432bfc00892fb3c2f7196fe5d316b513c2dbf147cfa194619d559d8a71bc",
+        "algorithmVersion": "authored-top-hem-clusters-v1"
+      },
+      "inputDigest": "4791f5eccf68c07fe9969d4bb937beacd29bb449ec39411738123f138e677392",
+      "sourceRawHashMeaning": "SHA256 of decoded 140x226 RGBA bytes, not PNG container bytes",
+      "currentInputsMatch": true,
+      "artworkMatches": true,
+      "actualZ": 49,
+      "owner": "AI top, not native100",
+      "actuallyViewedStandalone": true,
+      "actualFormalCompositeViewed": true
+    },
+    {
+      "case": "M3",
+      "nativeSourceKey": "native-lower-6",
+      "provenanceFile": "../src/top-contact-native-lower-6.json",
+      "provenanceSha256": "5f000ad0aad40b70f837ad6f605f6e64aa0880bfe0040b8cf525da27e3dacbd1",
+      "actualInputs": {
+        "topBodyArtworkHash": "2aa31bd82c6435f98effd08e7d7e81f3e17f81f837d86e27926d0192f07937de",
+        "nativeSourceKey": "native-lower-6",
+        "nativeSourceRawHash": "8fa39f8917feda72643ce3fdab4d4ae21bffba4a82aa6b2df5e2275c9a780490",
+        "nativeVisibleBottomHash": "b284e38ccee48aa2ce71695a98ceffb0fda97730ec4cf15a520b68e19261bd45",
+        "algorithmVersion": "authored-top-hem-clusters-v1"
+      },
+      "inputDigest": "9e1645f8afe4dc784c7740a2981ffe0facc0d6eb26c2ae1fcd53251db80772d9",
+      "sourceRawHashMeaning": "SHA256 of decoded 140x226 RGBA bytes, not PNG container bytes",
+      "currentInputsMatch": true,
+      "artworkMatches": true,
+      "actualZ": 49,
+      "owner": "AI top, not native100",
+      "actuallyViewedStandalone": true,
+      "actualFormalCompositeViewed": true
+    }
+  ],
+  "finding": "本轮只改后发，top-body和原生19/6输入仍相符，两个真实非空z49接触片实际装配。M2隐legs卸腿及z29依赖而保留z49；M3保留完整原生lower6且不装own legs。按实际正式/诊断的可见侧腰未见新增断缝，中央腰饰遮住的肤面仍未知；这些片归AI top计分，指纹匹配本身不是视觉98证明。",
+  "evidence": [
+    "browser-1x.jpg",
+    "browser-2x.jpg",
+    "diagnostic-1x.jpg",
+    "diagnostic-2x.jpg",
+    "contact-2x.jpg",
+    "contact-4x.jpg"
+  ],
+  "limits": [
+    "M3没有额外隐legs图，本轮未声称M3卸腿诊断已验。",
+    "不外推其余接触片候选或历史花束握托。"
+  ]
+}

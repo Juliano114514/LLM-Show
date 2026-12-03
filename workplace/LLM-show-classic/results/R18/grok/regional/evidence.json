@@ -1,0 +1,949 @@
+{
+  "schema": "classic-regional-evidence-v1",
+  "ruleVersion": "2026-12-02-classic-regional-v1",
+  "round": "R18",
+  "role": "grok",
+  "name": "Grok",
+  "seed": "classic-regional-R18-5a690604918da1a6fd768ee9",
+  "judge": "/root/classic_reviewer",
+  "planSha256": "34815bc4bc78c757b37d86f964e4f4a2732f9fda58d7000421d21312ca154f07",
+  "nativeSha256": "b690441f553359b5417b2474d49b5bb9dc26732758dea1cbc42d781e35496d8c",
+  "artworkSha256": "331b158ee930e0c209199da1a9d6704100980ad05bbfc5bd3e2ee880233cd5bc",
+  "completeHash": "24ceda91e37b486bcdd0f1f1b585b296f7498b4c7e3ca24fd07ae83d7da763ee",
+  "bodyHash": "e8774aa658b694887b043525f096fa9c8061057810ee5fce2fa8b84bac31da5a",
+  "assembler": {
+    "classic-layers.mjs": "bf3416e4625a6dda652bec6553235f96a49bc5c311c74ae9c34459d0205e5a43",
+    "classic-iteration-layers.mjs": "b02694bcbd98bf6c5a0ee272e0394c8adf53395881e3dd89588c06b2bab47016",
+    "classic-compatibility.mjs": "8d21f2689eecd6fdbc4bca403ead18c810f85fe45ad7311657c9fcdda74e698a",
+    "classic-regional-landmarks.mjs": "f621d0f82ab32de97c6c8d63ef0a5c91197c1cb15f71b4477d0591f384e2c043"
+  },
+  "boards": {
+    "overall": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/overall.png",
+        "sha256": "0ca9b52589ce8e85592dd2202106575a9c357fdd7a8587efba22bac27bfa9d92",
+        "layers": [
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/background.png",
+            "animatedSrc": "/workplace/LLM-show-classic/results/R18/grok/src/background.gif",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/background.svg",
+            "z": 0,
+            "artworkHash": "8503e59f333e85f2fbc5c195601650ef445e1d91276d948f583b228492615be6",
+            "key": "grok-background-0",
+            "itemId": "grok-background",
+            "name": "黑金夜城露台",
+            "slot": "background",
+            "variantRole": "pose:grok",
+            "reviewFamilyHash": "e669be7c6fc9b7551a40dc8cbf1bfbfc1da3ffebd63d7f8caaf6216889aceb57"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/aura.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/aura.svg",
+            "z": 5,
+            "artworkHash": "89bbf7de7bd1da92e6e115b0ce44d5309e3d67425e91a098d0740ac8d044d1b0",
+            "key": "grok-aura-0",
+            "itemId": "grok-aura",
+            "name": "绯月光环",
+            "slot": "aura",
+            "variantRole": "pose:grok",
+            "reviewFamilyHash": "1c504faef1b9868c24a89a3421c81e5a79e3c7e485ee71c2ed235ee0d9bb7fd6"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/back.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/back.svg",
+            "z": 10,
+            "artworkHash": "83fe300980dc730bacafb04c8df7a333f85445ac513a335c19cdbc89c592bdad",
+            "key": "grok-back-0",
+            "itemId": "grok-back",
+            "name": "暗夜蝠翼",
+            "slot": "back",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "dea46119c8b936ac421c245d6163fc0653c1bdae917f7170528aa8f0f4a16075"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.svg",
+            "artworkHash": "1cb5158742dced6eed0db814eb7fb4c51170cfcfd29488b1bebdf58cefc26894",
+            "z": 20,
+            "key": "grok-hair-0",
+            "itemId": "grok-hair",
+            "name": "金砂双马尾",
+            "slot": "hair",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "0e3fc5dc77242d5541de8076dab36d991f7bba83e8d211810f289b780ed59c1d"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/legs.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/legs.svg",
+            "z": 30,
+            "artworkHash": "9d9e3613f8678feb6d9c0fac32589a55f69eaddea38e484a3b60f61e0041998b",
+            "key": "grok-legs-0",
+            "itemId": "grok-legs",
+            "name": "星扣哥特靴",
+            "slot": "legs",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "291cc465bb777a3c310bf3ac07e188d18310f8bd635ba0ce81caab7abdd6e90b"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.svg",
+            "z": 40,
+            "artworkHash": "d94d98e5433f72b529ed6ccaa4e19864642436fb9acd8a6835849e3320fb7420",
+            "key": "grok-bottom-0",
+            "itemId": "grok-bottom",
+            "name": "黑红蔷薇裙",
+            "slot": "bottom",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "28f0583eeb9c38e5ce7cfd1ef0681aaa3894d1b80bc03ec977843da0c0438b6b"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+            "artworkHash": "a910bded5016641265cccb748cf945d09c2dd220ab94ccecfd21518d90cd961f",
+            "z": 50,
+            "key": "grok-top-0",
+            "itemId": "grok-top",
+            "name": "金饰哥特上衣",
+            "slot": "top",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/face.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/face.svg",
+            "z": 70,
+            "artworkHash": "5b90681e22bf84ca263d4642908051326bff83370f9fc78a8494a4de43da3a46",
+            "key": "grok-face-0",
+            "itemId": "grok-face",
+            "name": "碧蓝自信浅笑",
+            "slot": "face",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "49960fe26dec9a161b7c36996907342c3a6f705151c203445608a0b09545e19d"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.svg",
+            "artworkHash": "7ce1307a4f5f9974668e30206b74a3eabdb4c7e395b05e7ef1510c80c2acad37",
+            "z": 80,
+            "key": "grok-hair-1",
+            "itemId": "grok-hair",
+            "name": "金砂双马尾",
+            "slot": "hair",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "0e3fc5dc77242d5541de8076dab36d991f7bba83e8d211810f289b780ed59c1d"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/prop.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/prop.svg",
+            "z": 84,
+            "artworkHash": "fc020548e89142374869ce0646cf9c8a30d880c25934f9edf686497d1a0e5579",
+            "key": "grok-prop-0",
+            "itemId": "grok-prop",
+            "name": "黑金双刃斧杖",
+            "slot": "prop",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "bfcb62c9159fa7839a343e8c8bd33c04b06fedc7c693f840fd5f1f7a9ea97ae4"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+            "artworkHash": "a7e2cae0750531bc3c530c015d29337e70cf43b5a0a3a972722cec2bcebb4019",
+            "z": 85,
+            "key": "grok-top-1",
+            "itemId": "grok-top",
+            "name": "金饰哥特上衣",
+            "slot": "top",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/headwear.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/headwear.svg",
+            "z": 90,
+            "artworkHash": "bc22cdeb7c4309b06193b30fb3dcec3af2e2491494972cd14aea81195a9f8289",
+            "key": "grok-headwear-0",
+            "itemId": "grok-headwear",
+            "name": "黑蝴蝶结王冠",
+            "slot": "headwear",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "122749617013a8a6f31aaa7bd505ccfd02ff28c7748becff710c141be8ed2f92"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/effect.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/effect.svg",
+            "z": 110,
+            "artworkHash": "20417219bd19da70c79c9049cf9419a480ce20d1713406ca5e12a941f132c02a",
+            "key": "grok-effect-0",
+            "itemId": "grok-effect",
+            "name": "绯红星芒",
+            "slot": "effect",
+            "variantRole": "pose:grok",
+            "reviewFamilyHash": "9cfab0c481e98c3462223384adcdf3bbd30039afd8ecc672fda7318f1dc790db"
+          }
+        ]
+      }
+    ],
+    "clean": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/clean.png",
+        "sha256": "54a3da7c924ed715150ea863e2a55a79e4b1a854e643821c168d228e11ae6d31",
+        "layers": [
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.svg",
+            "artworkHash": "1cb5158742dced6eed0db814eb7fb4c51170cfcfd29488b1bebdf58cefc26894",
+            "z": 20,
+            "key": "grok-hair-0",
+            "itemId": "grok-hair",
+            "name": "金砂双马尾",
+            "slot": "hair",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "0e3fc5dc77242d5541de8076dab36d991f7bba83e8d211810f289b780ed59c1d"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/legs.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/legs.svg",
+            "z": 30,
+            "artworkHash": "9d9e3613f8678feb6d9c0fac32589a55f69eaddea38e484a3b60f61e0041998b",
+            "key": "grok-legs-0",
+            "itemId": "grok-legs",
+            "name": "星扣哥特靴",
+            "slot": "legs",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "291cc465bb777a3c310bf3ac07e188d18310f8bd635ba0ce81caab7abdd6e90b"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.svg",
+            "z": 40,
+            "artworkHash": "d94d98e5433f72b529ed6ccaa4e19864642436fb9acd8a6835849e3320fb7420",
+            "key": "grok-bottom-0",
+            "itemId": "grok-bottom",
+            "name": "黑红蔷薇裙",
+            "slot": "bottom",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "28f0583eeb9c38e5ce7cfd1ef0681aaa3894d1b80bc03ec977843da0c0438b6b"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+            "artworkHash": "a910bded5016641265cccb748cf945d09c2dd220ab94ccecfd21518d90cd961f",
+            "z": 50,
+            "key": "grok-top-0",
+            "itemId": "grok-top",
+            "name": "金饰哥特上衣",
+            "slot": "top",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/face.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/face.svg",
+            "z": 70,
+            "artworkHash": "5b90681e22bf84ca263d4642908051326bff83370f9fc78a8494a4de43da3a46",
+            "key": "grok-face-0",
+            "itemId": "grok-face",
+            "name": "碧蓝自信浅笑",
+            "slot": "face",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "49960fe26dec9a161b7c36996907342c3a6f705151c203445608a0b09545e19d"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.svg",
+            "artworkHash": "7ce1307a4f5f9974668e30206b74a3eabdb4c7e395b05e7ef1510c80c2acad37",
+            "z": 80,
+            "key": "grok-hair-1",
+            "itemId": "grok-hair",
+            "name": "金砂双马尾",
+            "slot": "hair",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "0e3fc5dc77242d5541de8076dab36d991f7bba83e8d211810f289b780ed59c1d"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/prop.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/prop.svg",
+            "z": 84,
+            "artworkHash": "fc020548e89142374869ce0646cf9c8a30d880c25934f9edf686497d1a0e5579",
+            "key": "grok-prop-0",
+            "itemId": "grok-prop",
+            "name": "黑金双刃斧杖",
+            "slot": "prop",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "bfcb62c9159fa7839a343e8c8bd33c04b06fedc7c693f840fd5f1f7a9ea97ae4"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+            "artworkHash": "a7e2cae0750531bc3c530c015d29337e70cf43b5a0a3a972722cec2bcebb4019",
+            "z": 85,
+            "key": "grok-top-1",
+            "itemId": "grok-top",
+            "name": "金饰哥特上衣",
+            "slot": "top",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/headwear.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/headwear.svg",
+            "z": 90,
+            "artworkHash": "bc22cdeb7c4309b06193b30fb3dcec3af2e2491494972cd14aea81195a9f8289",
+            "key": "grok-headwear-0",
+            "itemId": "grok-headwear",
+            "name": "黑蝴蝶结王冠",
+            "slot": "headwear",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "122749617013a8a6f31aaa7bd505ccfd02ff28c7748becff710c141be8ed2f92"
+          }
+        ]
+      }
+    ],
+    "hair": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/hair.png",
+        "sha256": "0b22c0f0961874221f925ca97c4e4ddd7a07ec575277c17475431aa5006401b6",
+        "layers": [
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.svg",
+            "artworkHash": "1cb5158742dced6eed0db814eb7fb4c51170cfcfd29488b1bebdf58cefc26894",
+            "z": 20,
+            "key": "grok-hair-0",
+            "itemId": "grok-hair",
+            "name": "金砂双马尾",
+            "slot": "hair",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "0e3fc5dc77242d5541de8076dab36d991f7bba83e8d211810f289b780ed59c1d"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.svg",
+            "artworkHash": "7ce1307a4f5f9974668e30206b74a3eabdb4c7e395b05e7ef1510c80c2acad37",
+            "z": 80,
+            "key": "grok-hair-1",
+            "itemId": "grok-hair",
+            "name": "金砂双马尾",
+            "slot": "hair",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "0e3fc5dc77242d5541de8076dab36d991f7bba83e8d211810f289b780ed59c1d"
+          }
+        ]
+      }
+    ],
+    "top": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/top.png",
+        "sha256": "7fefa8fc5807963834c6022d1f8773b82aaf929d0d302416bdb0a2a5a1d39c8c",
+        "layers": [
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+            "artworkHash": "a910bded5016641265cccb748cf945d09c2dd220ab94ccecfd21518d90cd961f",
+            "z": 50,
+            "key": "grok-top-0",
+            "itemId": "grok-top",
+            "name": "金饰哥特上衣",
+            "slot": "top",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+            "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+            "artworkHash": "a7e2cae0750531bc3c530c015d29337e70cf43b5a0a3a972722cec2bcebb4019",
+            "z": 85,
+            "key": "grok-top-1",
+            "itemId": "grok-top",
+            "name": "金饰哥特上衣",
+            "slot": "top",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+          }
+        ]
+      }
+    ],
+    "bottom": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/bottom.png",
+        "sha256": "693c0d7fe14da3b2c2d884acdfe3d6feb24e481379deb3e657c88af85a599009",
+        "layers": [
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.svg",
+            "z": 40,
+            "artworkHash": "d94d98e5433f72b529ed6ccaa4e19864642436fb9acd8a6835849e3320fb7420",
+            "key": "grok-bottom-0",
+            "itemId": "grok-bottom",
+            "name": "黑红蔷薇裙",
+            "slot": "bottom",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "28f0583eeb9c38e5ce7cfd1ef0681aaa3894d1b80bc03ec977843da0c0438b6b"
+          }
+        ]
+      }
+    ],
+    "accessories": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/accessories.png",
+        "sha256": "01f40ab811977fde50c170d091e78a1069bb7e149cc581f11125d2fb1b977334",
+        "layers": [
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/back.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/back.svg",
+            "z": 10,
+            "artworkHash": "83fe300980dc730bacafb04c8df7a333f85445ac513a335c19cdbc89c592bdad",
+            "key": "grok-back-0",
+            "itemId": "grok-back",
+            "name": "暗夜蝠翼",
+            "slot": "back",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "dea46119c8b936ac421c245d6163fc0653c1bdae917f7170528aa8f0f4a16075"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/prop.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/prop.svg",
+            "z": 84,
+            "artworkHash": "fc020548e89142374869ce0646cf9c8a30d880c25934f9edf686497d1a0e5579",
+            "key": "grok-prop-0",
+            "itemId": "grok-prop",
+            "name": "黑金双刃斧杖",
+            "slot": "prop",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "bfcb62c9159fa7839a343e8c8bd33c04b06fedc7c693f840fd5f1f7a9ea97ae4"
+          },
+          {
+            "src": "/workplace/LLM-show-classic/results/R18/grok/src/headwear.png",
+            "svg": "/workplace/LLM-show-classic/results/R18/grok/src/headwear.svg",
+            "z": 90,
+            "artworkHash": "bc22cdeb7c4309b06193b30fb3dcec3af2e2491494972cd14aea81195a9f8289",
+            "key": "grok-headwear-0",
+            "itemId": "grok-headwear",
+            "name": "黑蝴蝶结王冠",
+            "slot": "headwear",
+            "variantRole": "own-pose",
+            "reviewFamilyHash": "122749617013a8a6f31aaa7bd505ccfd02ff28c7748becff710c141be8ed2f92"
+          }
+        ]
+      }
+    ],
+    "head": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/head-1.png",
+        "sha256": "686a95bc3f0a0cc09ae54805f73819425043378ffc69759cf1c060c177d70703",
+        "crop": [
+          25,
+          30,
+          90,
+          72
+        ],
+        "width": 90,
+        "height": 72,
+        "layersFrom": "clean"
+      }
+    ],
+    "shoulder": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/shoulder-1.png",
+        "sha256": "3f55464beeb7e75a2567e0045d3b6acfd58f24b80ee63da574ed073459d1116a",
+        "crop": [
+          34,
+          72,
+          72,
+          38
+        ],
+        "width": 72,
+        "height": 38,
+        "layersFrom": "clean"
+      }
+    ],
+    "neck": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/neck-1.png",
+        "sha256": "339c12c853dfd7c561b00ef505c152c8337452e4ed44390dcdef731315875278",
+        "crop": [
+          49,
+          71,
+          42,
+          34
+        ],
+        "width": 42,
+        "height": 34,
+        "layersFrom": "clean"
+      }
+    ],
+    "elbow": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/elbow-1.png",
+        "sha256": "c3baafe69050af047d6a5421b66cc21ad3369375ecbd103a03a5846cd97ec673",
+        "crop": [
+          34,
+          103,
+          28,
+          30
+        ],
+        "width": 28,
+        "height": 30,
+        "layersFrom": "clean"
+      },
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/elbow-2.png",
+        "sha256": "d4fa3ffdda6bfa1150c38c4043cb8813e07c5457e66ebf4e6c12afab3ceccdaf",
+        "crop": [
+          78,
+          101,
+          28,
+          30
+        ],
+        "width": 28,
+        "height": 30,
+        "layersFrom": "clean"
+      }
+    ],
+    "wrist": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/wrist-1.png",
+        "sha256": "aa00b0784917b619463e2e89f61abad3a9e625522a376a051db61136c5ea4aa6",
+        "crop": [
+          21,
+          106,
+          28,
+          30
+        ],
+        "width": 28,
+        "height": 30,
+        "layersFrom": "clean"
+      },
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/wrist-2.png",
+        "sha256": "25da18f88539eb83e9ec75764dd86be5d048f3e00f4ad88aa225489c40fa0ac0",
+        "crop": [
+          80,
+          118,
+          28,
+          30
+        ],
+        "width": 28,
+        "height": 30,
+        "layersFrom": "clean"
+      }
+    ],
+    "ankle": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/ankle-1.png",
+        "sha256": "9c988aea7472628bd5b7828e320f1bbdaa84f9b9a29d14ada6d4d9552b01af89",
+        "crop": [
+          47,
+          186,
+          28,
+          30
+        ],
+        "width": 28,
+        "height": 30,
+        "layersFrom": "clean"
+      },
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/ankle-2.png",
+        "sha256": "8239c226870bd208cce1be2298ac2b4fb954d3c5f4c4943cb5c9e795cbf2e5cb",
+        "crop": [
+          61,
+          179,
+          28,
+          30
+        ],
+        "width": 28,
+        "height": 30,
+        "layersFrom": "clean"
+      }
+    ],
+    "upper": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/upper-1.png",
+        "sha256": "311859455c5579fff480686e462709765fb503f25f01a0f131d37420cae8996b",
+        "crop": [
+          5,
+          73,
+          130,
+          68
+        ],
+        "width": 130,
+        "height": 68,
+        "layersFrom": "clean"
+      }
+    ],
+    "lower": [
+      {
+        "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/lower-1.png",
+        "sha256": "b9818854ec40f72590f7ed5cdae375e93ad5ab183fb5e06d559aeb8c4d2668de",
+        "crop": [
+          4,
+          122,
+          132,
+          96
+        ],
+        "width": 132,
+        "height": 96,
+        "layersFrom": "clean"
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "portrait",
+      "group": "portrait",
+      "title": "标准立绘",
+      "sha256": "a5a4b4c95f905034b64bf80237f1b859ade0e6e31cadf4db40f9642124e171bb",
+      "src": "/workplace/LLM-show-classic/results/R15/_regional-references/grok/a5a4b4c95f905034b64bf80237f1b859ade0e6e31cadf4db40f9642124e171bb/standard.jpg",
+      "original": "ai-reference/grok/standard.jpg",
+      "alternate": false
+    },
+    {
+      "id": "turnaround",
+      "group": "turnaround",
+      "title": "A-Pose 三视图",
+      "sha256": "09b78054f6a81c588d59562f44c95052784ed5aa0506f80ff33c17a2cc2e9869",
+      "src": "/workplace/LLM-show-classic/results/R15/_regional-references/grok/09b78054f6a81c588d59562f44c95052784ed5aa0506f80ff33c17a2cc2e9869/a-pose.png",
+      "original": "ai-reference/grok/a-pose.png",
+      "alternate": false
+    },
+    {
+      "id": "bodyReference",
+      "group": "bodyReference",
+      "title": "标准人体参考",
+      "sha256": "17c3fa207dd829f7dcf2663e91cd2aed06bd5a496ee68833b042dc8818e2d885",
+      "src": "/workplace/LLM-show-classic/results/R15/_regional-references/grok/17c3fa207dd829f7dcf2663e91cd2aed06bd5a496ee68833b042dc8818e2d885/body-standard.png",
+      "original": "ai-reference/grok/body-standard.png",
+      "alternate": false
+    },
+    {
+      "id": "drawing-study--01-hair",
+      "group": "studyHair",
+      "title": "01-hair",
+      "sha256": "a9e6c782d8661d72104bcee5bfe7189f65456bcda925806333a009d76d59dbd4",
+      "src": "/workplace/LLM-show-classic/results/R15/_regional-references/grok/a9e6c782d8661d72104bcee5bfe7189f65456bcda925806333a009d76d59dbd4/01-hair.png",
+      "original": "ai-reference/grok/drawing-study/01-hair.png",
+      "alternate": false
+    },
+    {
+      "id": "drawing-study--02-garment-parts",
+      "group": "studyGarment",
+      "title": "02-garment-parts",
+      "sha256": "bba7ed41760f9a32e760d59e1e3fa0777a9e8e9c56513feb05ead5708fd14563",
+      "src": "/workplace/LLM-show-classic/results/R15/_regional-references/grok/bba7ed41760f9a32e760d59e1e3fa0777a9e8e9c56513feb05ead5708fd14563/02-garment-parts.png",
+      "original": "ai-reference/grok/drawing-study/02-garment-parts.png",
+      "alternate": false
+    },
+    {
+      "id": "drawing-study--03-dressing-sequence",
+      "group": "studyLayers",
+      "title": "03-dressing-sequence",
+      "sha256": "93f5ae6103d9dde52a1313d0a6f1c49eef028528109edf42372c70741ff21282",
+      "src": "/workplace/LLM-show-classic/results/R15/_regional-references/grok/93f5ae6103d9dde52a1313d0a6f1c49eef028528109edf42372c70741ff21282/03-dressing-sequence.png",
+      "original": "ai-reference/grok/drawing-study/03-dressing-sequence.png",
+      "alternate": false
+    },
+    {
+      "id": "drawing-study--04-accessories-closeups",
+      "group": "studyAccessories",
+      "title": "04-accessories-closeups",
+      "sha256": "e49eeaa8a4b628235270249e72fba4404db4bd496fd9f96618a109e1a9dfc476",
+      "src": "/workplace/LLM-show-classic/results/R15/_regional-references/grok/e49eeaa8a4b628235270249e72fba4404db4bd496fd9f96618a109e1a9dfc476/04-accessories-closeups.png",
+      "original": "ai-reference/grok/drawing-study/04-accessories-closeups.png",
+      "alternate": false
+    },
+    {
+      "id": "drawing-study--04-accessories",
+      "group": "studyAccessories",
+      "title": "04-accessories",
+      "sha256": "934618217dbafa8b5cc5feeaa5a02b4d5a70a1e9f7964af401b4aa56192dfca2",
+      "src": "/workplace/LLM-show-classic/results/R15/_regional-references/grok/934618217dbafa8b5cc5feeaa5a02b4d5a70a1e9f7964af401b4aa56192dfca2/04-accessories.png",
+      "original": "ai-reference/grok/drawing-study/04-accessories.png",
+      "alternate": false
+    }
+  ],
+  "structure": [
+    {
+      "id": "body",
+      "title": "独立人体",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/src/body.png",
+      "sha256": "e8774aa658b694887b043525f096fa9c8061057810ee5fce2fa8b84bac31da5a"
+    },
+    {
+      "id": "layer-legs-30",
+      "title": "legs · z30",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/src/legs.png",
+      "sha256": "9d9e3613f8678feb6d9c0fac32589a55f69eaddea38e484a3b60f61e0041998b"
+    },
+    {
+      "id": "layer-bottom-40",
+      "title": "bottom · z40",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.png",
+      "sha256": "d94d98e5433f72b529ed6ccaa4e19864642436fb9acd8a6835849e3320fb7420"
+    },
+    {
+      "id": "layer-top-50",
+      "title": "top · z50",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.png",
+      "sha256": "a910bded5016641265cccb748cf945d09c2dd220ab94ccecfd21518d90cd961f"
+    },
+    {
+      "id": "layer-prop-84",
+      "title": "prop · z84",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/src/prop.png",
+      "sha256": "fc020548e89142374869ce0646cf9c8a30d880c25934f9edf686497d1a0e5579"
+    },
+    {
+      "id": "layer-top-85",
+      "title": "top · z85",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.png",
+      "sha256": "a7e2cae0750531bc3c530c015d29337e70cf43b5a0a3a972722cec2bcebb4019"
+    }
+  ],
+  "construction": [
+    {
+      "id": "construction-legs",
+      "title": "鞋腿",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/construction-legs.png",
+      "sha256": "07097b977f5a850fe72a5fc2be444bc92a85009cd9cb23cb83b9196b1caa5e95",
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/legs.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/legs.svg",
+          "z": 30,
+          "artworkHash": "9d9e3613f8678feb6d9c0fac32589a55f69eaddea38e484a3b60f61e0041998b",
+          "key": "grok-legs-0",
+          "itemId": "grok-legs",
+          "name": "星扣哥特靴",
+          "slot": "legs",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "291cc465bb777a3c310bf3ac07e188d18310f8bd635ba0ce81caab7abdd6e90b"
+        }
+      ]
+    },
+    {
+      "id": "construction-bottom",
+      "title": "下装",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/construction-bottom.png",
+      "sha256": "1f876a522eeca4c1a4575eed589d776fa185653c02618ed5ebf30bb362ba85e0",
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/legs.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/legs.svg",
+          "z": 30,
+          "artworkHash": "9d9e3613f8678feb6d9c0fac32589a55f69eaddea38e484a3b60f61e0041998b",
+          "key": "grok-legs-0",
+          "itemId": "grok-legs",
+          "name": "星扣哥特靴",
+          "slot": "legs",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "291cc465bb777a3c310bf3ac07e188d18310f8bd635ba0ce81caab7abdd6e90b"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.svg",
+          "z": 40,
+          "artworkHash": "d94d98e5433f72b529ed6ccaa4e19864642436fb9acd8a6835849e3320fb7420",
+          "key": "grok-bottom-0",
+          "itemId": "grok-bottom",
+          "name": "黑红蔷薇裙",
+          "slot": "bottom",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "28f0583eeb9c38e5ce7cfd1ef0681aaa3894d1b80bc03ec977843da0c0438b6b"
+        }
+      ]
+    },
+    {
+      "id": "construction-top",
+      "title": "上装",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/construction-top.png",
+      "sha256": "0f647678ca0778df7e96470131c275b434a0354413c8db7be12ab36779f89add",
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/legs.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/legs.svg",
+          "z": 30,
+          "artworkHash": "9d9e3613f8678feb6d9c0fac32589a55f69eaddea38e484a3b60f61e0041998b",
+          "key": "grok-legs-0",
+          "itemId": "grok-legs",
+          "name": "星扣哥特靴",
+          "slot": "legs",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "291cc465bb777a3c310bf3ac07e188d18310f8bd635ba0ce81caab7abdd6e90b"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.svg",
+          "z": 40,
+          "artworkHash": "d94d98e5433f72b529ed6ccaa4e19864642436fb9acd8a6835849e3320fb7420",
+          "key": "grok-bottom-0",
+          "itemId": "grok-bottom",
+          "name": "黑红蔷薇裙",
+          "slot": "bottom",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "28f0583eeb9c38e5ce7cfd1ef0681aaa3894d1b80bc03ec977843da0c0438b6b"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+          "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+          "artworkHash": "a910bded5016641265cccb748cf945d09c2dd220ab94ccecfd21518d90cd961f",
+          "z": 50,
+          "key": "grok-top-0",
+          "itemId": "grok-top",
+          "name": "金饰哥特上衣",
+          "slot": "top",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+          "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+          "artworkHash": "a7e2cae0750531bc3c530c015d29337e70cf43b5a0a3a972722cec2bcebb4019",
+          "z": 85,
+          "key": "grok-top-1",
+          "itemId": "grok-top",
+          "name": "金饰哥特上衣",
+          "slot": "top",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+        }
+      ]
+    },
+    {
+      "id": "construction-accessories",
+      "title": "头脸、发片、配饰",
+      "src": "/workplace/LLM-show-classic/results/R18/grok/regional/boards/construction-accessories.png",
+      "sha256": "54a3da7c924ed715150ea863e2a55a79e4b1a854e643821c168d228e11ae6d31",
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.svg",
+          "design": "/workplace/LLM-show-classic/results/R18/grok/src/hair-back.svg",
+          "artworkHash": "1cb5158742dced6eed0db814eb7fb4c51170cfcfd29488b1bebdf58cefc26894",
+          "z": 20,
+          "key": "grok-hair-0",
+          "itemId": "grok-hair",
+          "name": "金砂双马尾",
+          "slot": "hair",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "0e3fc5dc77242d5541de8076dab36d991f7bba83e8d211810f289b780ed59c1d"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/legs.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/legs.svg",
+          "z": 30,
+          "artworkHash": "9d9e3613f8678feb6d9c0fac32589a55f69eaddea38e484a3b60f61e0041998b",
+          "key": "grok-legs-0",
+          "itemId": "grok-legs",
+          "name": "星扣哥特靴",
+          "slot": "legs",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "291cc465bb777a3c310bf3ac07e188d18310f8bd635ba0ce81caab7abdd6e90b"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/bottom.svg",
+          "z": 40,
+          "artworkHash": "d94d98e5433f72b529ed6ccaa4e19864642436fb9acd8a6835849e3320fb7420",
+          "key": "grok-bottom-0",
+          "itemId": "grok-bottom",
+          "name": "黑红蔷薇裙",
+          "slot": "bottom",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "28f0583eeb9c38e5ce7cfd1ef0681aaa3894d1b80bc03ec977843da0c0438b6b"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+          "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-body.svg",
+          "artworkHash": "a910bded5016641265cccb748cf945d09c2dd220ab94ccecfd21518d90cd961f",
+          "z": 50,
+          "key": "grok-top-0",
+          "itemId": "grok-top",
+          "name": "金饰哥特上衣",
+          "slot": "top",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/face.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/face.svg",
+          "z": 70,
+          "artworkHash": "5b90681e22bf84ca263d4642908051326bff83370f9fc78a8494a4de43da3a46",
+          "key": "grok-face-0",
+          "itemId": "grok-face",
+          "name": "碧蓝自信浅笑",
+          "slot": "face",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "49960fe26dec9a161b7c36996907342c3a6f705151c203445608a0b09545e19d"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.svg",
+          "design": "/workplace/LLM-show-classic/results/R18/grok/src/hair-front.svg",
+          "artworkHash": "7ce1307a4f5f9974668e30206b74a3eabdb4c7e395b05e7ef1510c80c2acad37",
+          "z": 80,
+          "key": "grok-hair-1",
+          "itemId": "grok-hair",
+          "name": "金砂双马尾",
+          "slot": "hair",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "0e3fc5dc77242d5541de8076dab36d991f7bba83e8d211810f289b780ed59c1d"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/prop.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/prop.svg",
+          "z": 84,
+          "artworkHash": "fc020548e89142374869ce0646cf9c8a30d880c25934f9edf686497d1a0e5579",
+          "key": "grok-prop-0",
+          "itemId": "grok-prop",
+          "name": "黑金双刃斧杖",
+          "slot": "prop",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "bfcb62c9159fa7839a343e8c8bd33c04b06fedc7c693f840fd5f1f7a9ea97ae4"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+          "design": "/workplace/LLM-show-classic/results/R18/grok/src/top-arms.svg",
+          "artworkHash": "a7e2cae0750531bc3c530c015d29337e70cf43b5a0a3a972722cec2bcebb4019",
+          "z": 85,
+          "key": "grok-top-1",
+          "itemId": "grok-top",
+          "name": "金饰哥特上衣",
+          "slot": "top",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "2c43cc40178b0dd4d1cb5a08c9d77790812c2d0946a82553393a785c7a0995bd"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R18/grok/src/headwear.png",
+          "svg": "/workplace/LLM-show-classic/results/R18/grok/src/headwear.svg",
+          "z": 90,
+          "artworkHash": "bc22cdeb7c4309b06193b30fb3dcec3af2e2491494972cd14aea81195a9f8289",
+          "key": "grok-headwear-0",
+          "itemId": "grok-headwear",
+          "name": "黑蝴蝶结王冠",
+          "slot": "headwear",
+          "variantRole": "own-pose",
+          "reviewFamilyHash": "122749617013a8a6f31aaa7bd505ccfd02ff28c7748becff710c141be8ed2f92"
+        }
+      ]
+    }
+  ],
+  "native": "/workplace/LLM-show-classic/results/R18/regional-native.json",
+  "plan": "/workplace/LLM-show-classic/results/R18/regional-sampling.json",
+  "frozen": "/workplace/LLM-show-classic/results/R18/grok/frozen.json"
+}

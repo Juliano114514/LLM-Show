@@ -1,0 +1,72 @@
+{
+  "schema": "classic-independent-wording-supplement-v1",
+  "round": "R13",
+  "character": "claude",
+  "reviewer": "/root/judge",
+  "issuedAt": "2026-11-26T21:12:15.515376+00:00",
+  "supersedesReportBytes": false,
+  "report": {
+    "file": "independent.json",
+    "sha256": "48fd49238f4022bb07b6197d5f3de45bf3d6867a5298db631cb7968edeea1386"
+  },
+  "plan": {
+    "file": "../../formal-sampling.json",
+    "sha256": "d7b99ae89cec62eb3d047fefa2231ba327f5bd8d42f6f338e7a76aecd0f511d2",
+    "seed": "classic-R13-f23bf0fa371144423a05a055"
+  },
+  "nativeCalibration": {
+    "file": "../../native-calibration/independent.json",
+    "sha256": "6f26dda1bc1b7a01e0a8cb7d5a57219f96cc4522463190b981771c9e47f5cd41"
+  },
+  "evidenceBasis": {
+    "browserEvidenceFile": "browser-evidence.json",
+    "browserEvidenceSha256": "9faf91b7b7143edb601ac5de559b3ca1fb28739693034dd4784fe732602dddda",
+    "contactEvidenceFile": "contact-evidence.json",
+    "contactEvidenceSha256": "5b775c782543a65b5fd6a94792e313c8eb47a70fbf0a267caf9392c3ac2ae250",
+    "actuallyViewedInOriginalReview": true,
+    "newVisualScoreInferred": false
+  },
+  "corrections": [
+    {
+      "field": "currentPropFunctionAudit",
+      "reason": "继承R12的3/2/13配件和旧替换槽摘要，主fusion/propFunctionAudit与正式实层本已是R13的4/5/14。",
+      "supersededValue": {
+        "M1": "prop3肩背邮差包有效，仅侧花替入。",
+        "M2": "prop2细带/腰小粉包佩戴可读，空屈掌不必抓包。",
+        "M3": "prop13耳罩/颈线/腰屏可读，不要求空掌持物。",
+        "extraPropDiagnosticNeeded": false
+      },
+      "replacement": {
+        "M1": "R13 M1只替换AI face；prop4金属爱心腰链挂原生黑裙腰，右侧垂心坠，原生玩偶掌/垂掌不需要握链。",
+        "M2": "R13 M2替换headwear/top/bottom，原生hair8/face7/legs1赤足；prop5蝴蝶胸针贴胸衣，不是肩包，空掌无需持针。",
+        "M3": "R13 M3只替换face/headwear，原生hair7/top10/lower11；prop14红樱桃绿梗胸针贴橙衣上胸，不是耳罩/播放器或手持物。",
+        "extraPropDiagnosticNeeded": false
+      }
+    },
+    {
+      "field": "currentOcclusionAudit",
+      "reason": "旧R12 hair10/Bob遮挡与M3选AI衣摘要不适用当前例，替换为已签主分项实际可见事实。",
+      "supersededValueSha256": "0ccd5241ab1da51a38b8fc1994d038ed17f9613ebb61474137390088da5c0a1c",
+      "replacement": {
+        "M1": "只换新face，原生身体/玩偶手；无AI垂掌。",
+        "M2": "hair8黑双髻，低腕掌根[88,129,7,13]实际可见C1 .5；书拇指负形紧C2 .5；没有肩包。",
+        "M3": "face/headwear配hair7，身体掌来自原生top10，未选Claude垂掌，C1=0。",
+        "F1": "低掌细短C1 .5、书拇指负形C2 .5及长橙面C4 .5/下白裙C5 .5保持。"
+      }
+    }
+  ],
+  "unchangedScores": {
+    "fusion": {
+      "M1": 100,
+      "M2": 98.5,
+      "M3": 100,
+      "F1": 98.0
+    },
+    "reference": 97.0,
+    "body": 96.5
+  },
+  "scoreChange": false,
+  "feedbackChange": false,
+  "status": "signed-wording-correction",
+  "finding": "本补充优先纠正所列旧摘要字段。原主正式案例、实层、人工分项/六项总分和具体返修意见保持；不新增抽样/移植历史分，不覆盖已签文件。收件需同时交付原独评与此补充。"
+}

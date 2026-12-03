@@ -1,0 +1,950 @@
+{
+  "schema": "classic-iteration-freeze-v1",
+  "round": "R10",
+  "prior": "R09",
+  "role": "minimax",
+  "name": "MiniMax 娘",
+  "frozenAt": "2026-11-26T18:03:18.739Z",
+  "author": {
+    "agent": "/root/minimax",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "fast": false
+  },
+  "authorNoteHash": "3f4cee674c0cc14c97edf8d96f7c1258f7276fed40e781f80d253d18259307fd",
+  "priorReviewHash": "dd57af2ef5c0253a318132c0a5160241efd7bba7cdc9e251bf4a38d1b59ad691",
+  "priorReviewFile": "independent.json",
+  "authorReviewReceipt": {
+    "round": "R10",
+    "previousRound": "R09",
+    "author": "/root/minimax",
+    "reviewSha256": "dd57af2ef5c0253a318132c0a5160241efd7bba7cdc9e251bf4a38d1b59ad691",
+    "scores": [
+      99.5,
+      97,
+      95.5,
+      94.5,
+      95.5,
+      95.5
+    ],
+    "confirmedFullReport": true,
+    "receivedAt": "2026-11-26T17:36:29.723Z"
+  },
+  "poolHash": "a7895c018e1ddf46bb20d7a44daa0f981b4591b17174027757aa4d5d2dc6abf7",
+  "samplingHash": "817ed45d0ef82644424762934392cc84a87bb5096ac0644fdb515efd216b9401",
+  "assemblerSha256": "bf3416e4625a6dda652bec6553235f96a49bc5c311c74ae9c34459d0205e5a43",
+  "iterationAssemblerSha256": "4e69dc8560abd5426c58eae664de3eed9f073d932314c9450737bb5d511a5edc",
+  "previousCompleteHash": "14eb0c7909f9f71ba58c00919811b2b760e96237669dd4f4add0babca6addbed",
+  "previousBodyHash": "bff1d8cfcfef3b045d95c8d437a9ff0b9df751b83c8a0f7a1f6d3fbcd309997a",
+  "regressionPlan": {
+    "ruleVersion": "2026-11-26",
+    "round": "R09",
+    "seed": "classic-R09-f6de008e452fda56b681c5a4",
+    "arrangement": 0,
+    "nativeCases": [
+      {
+        "id": "N1",
+        "fixtureIndex": 0,
+        "nativeSelection": {
+          "background": "native-background-2",
+          "aura": "native-aura-13",
+          "back": "native-back-5",
+          "hair": "native-hair-4",
+          "legs": "native-legs-6",
+          "bottom": "native-bottom-6",
+          "top": "native-top-2",
+          "face": "native-face-19",
+          "headwear": "native-headwear-19",
+          "prop": "native-prop-12",
+          "effect": "native-effect-16"
+        }
+      },
+      {
+        "id": "N2",
+        "fixtureIndex": 1,
+        "nativeSelection": {
+          "background": "native-background-4",
+          "aura": "native-aura-19",
+          "back": "native-back-9",
+          "hair": "native-hair-17",
+          "legs": "native-legs-1",
+          "bottom": "native-bottom-1",
+          "top": "native-top-5",
+          "face": "native-face-20",
+          "headwear": "native-headwear-15",
+          "prop": "native-prop-18",
+          "effect": "native-effect-19"
+        }
+      },
+      {
+        "id": "N3",
+        "fixtureIndex": 2,
+        "nativeSelection": {
+          "background": "native-background-20",
+          "aura": "native-aura-14",
+          "back": "native-back-10",
+          "hair": "native-hair-8",
+          "legs": "native-legs-10",
+          "bottom": "native-bottom-10",
+          "top": "native-top-19",
+          "face": "native-face-11",
+          "headwear": "native-headwear-10",
+          "prop": "native-prop-13",
+          "effect": "native-effect-7"
+        }
+      }
+    ],
+    "mixCases": [
+      {
+        "id": "M1",
+        "pairedNative": "N1",
+        "fixtureIndex": 0,
+        "aiSlots": [
+          "headwear"
+        ]
+      },
+      {
+        "id": "M2",
+        "pairedNative": "N2",
+        "fixtureIndex": 1,
+        "aiSlots": [
+          "hair",
+          "headwear",
+          "legs"
+        ]
+      },
+      {
+        "id": "M3",
+        "pairedNative": "N3",
+        "fixtureIndex": 2,
+        "aiSlots": [
+          "hair",
+          "face",
+          "headwear",
+          "top",
+          "legs"
+        ]
+      }
+    ],
+    "samplingHash": "44664a50db56226ebea7d73a2dd1099919c6b260ce9efe6ef1dad140e508afa1"
+  },
+  "completeHash": "059c4254ae62674393cda6f4d64e6ae4f9844482d56aa5bc843d797bbb6fd33c",
+  "bodyHash": "bff1d8cfcfef3b045d95c8d437a9ff0b9df751b83c8a0f7a1f6d3fbcd309997a",
+  "bodyCopyHash": "bff1d8cfcfef3b045d95c8d437a9ff0b9df751b83c8a0f7a1f6d3fbcd309997a",
+  "body": {
+    "src": "/workplace/LLM-show-classic/results/R10/minimax/src/body.png",
+    "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/body.svg",
+    "design": "/workplace/LLM-show-classic/results/R10/minimax/src/body.svg",
+    "artworkHash": "bff1d8cfcfef3b045d95c8d437a9ff0b9df751b83c8a0f7a1f6d3fbcd309997a"
+  },
+  "reference": {
+    "standard": {
+      "src": "/workplace/LLM-show-classic/results/R10/_review-base/assets-classic/native-review/references/minimax/standard.jpg",
+      "original": "ai-reference/minimax/standard.jpg",
+      "sha256": "04febfc86453a5668d20cf2f2bc8ec5e80c5baeb4260df52f705a7926f9001a5"
+    },
+    "characterNotes": {
+      "src": "/workplace/LLM-show-classic/results/R10/_review-base/assets-classic/native-review/references/minimax/README.md",
+      "original": "ai-reference/minimax/README.md",
+      "sha256": "27f9a23f3b0fdb078c8917a99a36cadb49b5d808709165669926621ed01c4312"
+    },
+    "aPose": {
+      "src": "/workplace/LLM-show-classic/results/R10/_review-base/assets-classic/native-review/references/minimax/a-pose.png",
+      "original": "ai-reference/minimax/a-pose.png",
+      "sha256": "3ded2685bca7d8a1246e797d57c6ecfc788e1d5a64933e1ffc251ce4987cd178"
+    },
+    "turnaroundNotes": {
+      "src": "/workplace/LLM-show-classic/results/R10/_review-base/assets-classic/native-review/references/minimax/A-POSE.md",
+      "original": "ai-reference/minimax/A-POSE.md",
+      "sha256": "8eeac525b41507360901a954d892100e3b2814ea2504a90d53f715ebe27f64ba"
+    },
+    "bodyStandard": {
+      "src": "/workplace/LLM-show-classic/results/R10/_review-base/assets-classic/body-reference-review/minimax.png",
+      "original": "ai-reference/minimax/body-standard.png",
+      "sha256": "eba502e5ae7eb788035e521c26fd7a2b19211f9d0378a6d348d0467b3467c8bc"
+    }
+  },
+  "character": {
+    "id": "minimax",
+    "name": "MiniMax 娘",
+    "title": "海螺外拍",
+    "color": "#8d586d",
+    "accent": "#ffe1e0",
+    "description": "珊瑚短卷发、格裙、场记板与录音设备。",
+    "preset": {
+      "background": "minimax-background",
+      "aura": "minimax-aura",
+      "back": "minimax-back",
+      "hair": "minimax-hair",
+      "legs": "minimax-legs",
+      "bottom": "minimax-bottom",
+      "top": "minimax-top",
+      "face": "minimax-face",
+      "headwear": "minimax-headwear",
+      "prop": "minimax-prop",
+      "effect": "minimax-effect"
+    },
+    "portrait": "/assets-classic/minimax/portrait.png",
+    "preview": "/workplace/LLM-show-classic/results/R10/minimax/src/scene.png"
+  },
+  "items": [
+    {
+      "id": "minimax-background",
+      "slot": "background",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 场景",
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/background.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/background.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/background-design.svg",
+      "artworkHash": "7d8550fd7afe45a895fea3b8083a00aaed83fe184291777e6df314daf34ee46c",
+      "poseFamily": "classic-body-first-remake-v1",
+      "animation": {
+        "kind": "static"
+      },
+      "description": "珊瑚放映室",
+      "thumbnailCrop": {
+        "left": 0,
+        "top": 0,
+        "width": 140,
+        "height": 226
+      },
+      "reviewFamilyHash": "417571ee104428feac721da7e7c54f02249c7dd2fa0260040bd3d77c1b48826a"
+    },
+    {
+      "id": "minimax-aura",
+      "slot": "aura",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 光环",
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/aura.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/aura.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/aura-design.svg",
+      "artworkHash": "69493ce751a7d73b934d2bdddfddcd9433d08d7f0319e62c2f5137814c43e4db",
+      "poseFamily": "classic-body-first-remake-v1",
+      "animation": {
+        "kind": "static"
+      },
+      "description": "角色像素光环 · 实覆盖小色簇与局部星芒",
+      "thumbnailCrop": {
+        "left": 15,
+        "top": 41,
+        "width": 116,
+        "height": 93
+      },
+      "reviewFamilyHash": "af5edfd1988c0dccd73f937d329bc2d184b337295baa2cc5e0ee0576bf8557b0"
+    },
+    {
+      "id": "minimax-back",
+      "slot": "back",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 背饰",
+      "poseVariants": {
+        "minimax": {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/back.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/back.svg",
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/back-design.svg",
+          "artworkHash": "03c05428ba57bf42a7768c4c41dd6bdaf0f1dd79d1929bef24d3ab68cae9da7f",
+          "z": 10,
+          "variantRole": "own-pose",
+          "layers": [
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/back.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/back.svg",
+              "artworkHash": "03c05428ba57bf42a7768c4c41dd6bdaf0f1dd79d1929bef24d3ab68cae9da7f",
+              "z": 10,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/back-design.svg"
+            }
+          ]
+        }
+      },
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/back.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/back.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/back-design.svg",
+      "artworkHash": "03c05428ba57bf42a7768c4c41dd6bdaf0f1dd79d1929bef24d3ab68cae9da7f",
+      "z": 10,
+      "variantRole": "own-pose",
+      "poseFamily": "classic-body-first-remake-v1",
+      "reviewFamilyHash": "4d74d6825130cb41a373601aa7931829dc0528248da780adb06d74bdcc0fc25f",
+      "reviewVariants": {
+        "own": "03c05428ba57bf42a7768c4c41dd6bdaf0f1dd79d1929bef24d3ab68cae9da7f"
+      },
+      "description": "所选标准立绘无独立背饰，记者包肩带属于道具挂载。",
+      "availability": "not-applicable",
+      "applicabilityReason": "所选标准立绘无独立背饰，记者包肩带属于道具挂载。",
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/back.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/back.svg",
+          "artworkHash": "03c05428ba57bf42a7768c4c41dd6bdaf0f1dd79d1929bef24d3ab68cae9da7f",
+          "z": 10,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/back-design.svg"
+        }
+      ]
+    },
+    {
+      "id": "minimax-hair",
+      "slot": "hair",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 发型",
+      "poseVariants": {
+        "minimax": {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/hair.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/hair.svg",
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-design.svg",
+          "artworkHash": "9d1a76a1ccd8b3b9f93721829935d7211681d4599b25f1f7aec700be9733e451",
+          "variantRole": "own-pose",
+          "layers": [
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-back.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-back.svg",
+              "artworkHash": "c6dd17ee83a5917afc165b8b5aa0325e2db51ef2b164e0bd9e25e65963d2940e",
+              "z": 20,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-back-design.svg"
+            },
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-front.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-front.svg",
+              "artworkHash": "a21e693188158224d4d4897bee1ddd09a053bc687a64b3644b6186a50d0cb716",
+              "z": 80,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-front-design.svg"
+            }
+          ]
+        }
+      },
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/hair.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/hair.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-design.svg",
+      "artworkHash": "9d1a76a1ccd8b3b9f93721829935d7211681d4599b25f1f7aec700be9733e451",
+      "variantRole": "own-pose",
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-back.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-back.svg",
+          "artworkHash": "c6dd17ee83a5917afc165b8b5aa0325e2db51ef2b164e0bd9e25e65963d2940e",
+          "z": 20,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-back-design.svg"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-front.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-front.svg",
+          "artworkHash": "a21e693188158224d4d4897bee1ddd09a053bc687a64b3644b6186a50d0cb716",
+          "z": 80,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-front-design.svg"
+        }
+      ],
+      "poseFamily": "classic-body-first-remake-v1",
+      "reviewFamilyHash": "2b6b57a4ee9f9c2998aa12cfd507043a43b120428dea297ac6508955eb94361b",
+      "reviewVariants": {
+        "own": "9d1a76a1ccd8b3b9f93721829935d7211681d4599b25f1f7aec700be9733e451"
+      },
+      "description": "MiniMax 娘 · 发型 · 海螺记者 · 珊瑚贝雷帽 · 独立素体重制 · 140×226",
+      "availability": "available",
+      "thumbnailCrop": {
+        "left": 37,
+        "top": 39,
+        "width": 67,
+        "height": 61
+      }
+    },
+    {
+      "id": "minimax-legs",
+      "slot": "legs",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 鞋袜",
+      "poseVariants": {
+        "minimax": {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg",
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg",
+          "artworkHash": "c146dc7d8058d5f53c7922653d48a9ce3a3fb83faa55c34a6ee929789536c12a",
+          "z": 30,
+          "variantRole": "own-pose",
+          "layers": [
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg",
+              "artworkHash": "c146dc7d8058d5f53c7922653d48a9ce3a3fb83faa55c34a6ee929789536c12a",
+              "z": 30,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg"
+            }
+          ]
+        }
+      },
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg",
+      "artworkHash": "c146dc7d8058d5f53c7922653d48a9ce3a3fb83faa55c34a6ee929789536c12a",
+      "z": 30,
+      "variantRole": "own-pose",
+      "poseFamily": "classic-body-first-remake-v1",
+      "reviewFamilyHash": "6f0970869b4e529cc5f63834600d975a94319e6f2e1d7e559b58da348c4d7c8d",
+      "reviewVariants": {
+        "own": "4c38f2f7c7b66c27cb4e8be1f9c225c8987f8f43e4d26fd5a442b7f93f1d5576"
+      },
+      "description": "MiniMax 娘 · 鞋袜 · 海螺记者 · 珊瑚贝雷帽 · 独立素体重制 · 140×226",
+      "availability": "available",
+      "thumbnailCrop": {
+        "left": 30,
+        "top": 133,
+        "width": 55,
+        "height": 84
+      },
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg",
+          "artworkHash": "c146dc7d8058d5f53c7922653d48a9ce3a3fb83faa55c34a6ee929789536c12a",
+          "z": 30,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg"
+        }
+      ]
+    },
+    {
+      "id": "minimax-bottom",
+      "slot": "bottom",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 裙装",
+      "poseVariants": {
+        "minimax": {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg",
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg",
+          "artworkHash": "8882c8e402216a99833caf1f669e2b4899c6daf3c600c41124405dd29fe17672",
+          "z": 40,
+          "variantRole": "own-pose",
+          "layers": [
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg",
+              "artworkHash": "8882c8e402216a99833caf1f669e2b4899c6daf3c600c41124405dd29fe17672",
+              "z": 40,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg"
+            }
+          ]
+        }
+      },
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg",
+      "artworkHash": "8882c8e402216a99833caf1f669e2b4899c6daf3c600c41124405dd29fe17672",
+      "z": 40,
+      "variantRole": "own-pose",
+      "poseFamily": "classic-body-first-remake-v1",
+      "reviewFamilyHash": "ffc1ea84a5c52c696e5eb405d2e93d1834c3a3ee58a7687835df6cb144793b47",
+      "reviewVariants": {
+        "own": "3688110a7a8810fa327179d39d30862bd912603062abd758c45a32f0c84b7ade"
+      },
+      "description": "MiniMax 娘 · 裙装 · 海螺记者 · 珊瑚贝雷帽 · 独立素体重制 · 140×226",
+      "availability": "available",
+      "thumbnailCrop": {
+        "left": 46,
+        "top": 121,
+        "width": 50,
+        "height": 54
+      },
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg",
+          "artworkHash": "8882c8e402216a99833caf1f669e2b4899c6daf3c600c41124405dd29fe17672",
+          "z": 40,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg"
+        }
+      ]
+    },
+    {
+      "id": "minimax-top",
+      "slot": "top",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 上装",
+      "poseVariants": {
+        "minimax": {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/top.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/top.svg",
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/top.svg",
+          "artworkHash": "f9d00ff7f22e838cb43befa60daff5e6e8846bfb1063b7d29fbc85a908d3bb4b",
+          "variantRole": "own-pose",
+          "layers": [
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/skin-no-head.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/skin-no-head.svg",
+              "artworkHash": "da7a43e5f6ee508f98bdb04a9f6f9a5b71750c7c746303f8f54d52288ee4f322",
+              "z": 22,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/skin-no-head.svg"
+            },
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/top-body.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/top-body.svg",
+              "artworkHash": "35916685cca5073f948618a40bc17399084c941a68b7ca5070c480a5832ae94d",
+              "z": 50,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/top-body.svg"
+            },
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/top-arms.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/top-arms.svg",
+              "artworkHash": "6188d1ddd5fba5d78d0e056813acf2d1553d6be2adab388ba9d98b28e3eb185d",
+              "z": 57.5,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/top-arms.svg"
+            }
+          ]
+        }
+      },
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/top.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/top.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/top.svg",
+      "artworkHash": "f9d00ff7f22e838cb43befa60daff5e6e8846bfb1063b7d29fbc85a908d3bb4b",
+      "variantRole": "own-pose",
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/skin-no-head.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/skin-no-head.svg",
+          "artworkHash": "da7a43e5f6ee508f98bdb04a9f6f9a5b71750c7c746303f8f54d52288ee4f322",
+          "z": 22,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/skin-no-head.svg"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/top-body.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/top-body.svg",
+          "artworkHash": "35916685cca5073f948618a40bc17399084c941a68b7ca5070c480a5832ae94d",
+          "z": 50,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/top-body.svg"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/top-arms.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/top-arms.svg",
+          "artworkHash": "6188d1ddd5fba5d78d0e056813acf2d1553d6be2adab388ba9d98b28e3eb185d",
+          "z": 57.5,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/top-arms.svg"
+        }
+      ],
+      "poseFamily": "classic-body-first-remake-v1",
+      "reviewFamilyHash": "94331b2d1f5313d149ea3db0aa466360c08bda42fe2d36d4739184ca6f7aea87",
+      "reviewVariants": {
+        "own": "6f2e57ff811f32649ca45765d2966a66407adabdd10a7209baeedf475b053c26"
+      },
+      "poseId": "minimax",
+      "description": "MiniMax 娘 · 上装 · 海螺记者 · 珊瑚贝雷帽 · 独立素体重制 · 140×226",
+      "availability": "available",
+      "thumbnailCrop": {
+        "left": 6,
+        "top": 64,
+        "width": 118,
+        "height": 111
+      }
+    },
+    {
+      "id": "minimax-face",
+      "slot": "face",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 表情",
+      "poseVariants": {
+        "minimax": {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/face.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg",
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg",
+          "artworkHash": "e62cd7c84b9d362b14119b8634eebd26e1e8cda57d76e05050c918b74a747e08",
+          "z": 70,
+          "variantRole": "own-pose",
+          "layers": [
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/face.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg",
+              "artworkHash": "e62cd7c84b9d362b14119b8634eebd26e1e8cda57d76e05050c918b74a747e08",
+              "z": 60,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg"
+            }
+          ]
+        }
+      },
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/face.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg",
+      "artworkHash": "e62cd7c84b9d362b14119b8634eebd26e1e8cda57d76e05050c918b74a747e08",
+      "z": 70,
+      "variantRole": "own-pose",
+      "poseFamily": "classic-body-first-remake-v1",
+      "reviewFamilyHash": "7f237026ccf9c748f3857bcfc30f2b0a657ba9cfd1e795991ec234ae1d111856",
+      "reviewVariants": {
+        "own": "cc99110038433cf2019a0193c0c7b82bcc5163bbe3bbe901095090a85dc15d63"
+      },
+      "description": "MiniMax 娘 · 表情 · 海螺记者 · 珊瑚贝雷帽 · 独立素体重制 · 140×226",
+      "availability": "available",
+      "thumbnailCrop": {
+        "left": 47,
+        "top": 47,
+        "width": 45,
+        "height": 43
+      },
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/face.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg",
+          "artworkHash": "e62cd7c84b9d362b14119b8634eebd26e1e8cda57d76e05050c918b74a747e08",
+          "z": 60,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg"
+        }
+      ]
+    },
+    {
+      "id": "minimax-headwear",
+      "slot": "headwear",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 头饰",
+      "poseVariants": {
+        "minimax": {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.svg",
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear-design.svg",
+          "artworkHash": "467070bbc86ebb8db25b6708b9bac5af31bf5ea2bff6fb3eeaa01e31216c29a1",
+          "z": 90,
+          "variantRole": "own-pose",
+          "layers": [
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.svg",
+              "artworkHash": "467070bbc86ebb8db25b6708b9bac5af31bf5ea2bff6fb3eeaa01e31216c29a1",
+              "z": 90,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear-design.svg"
+            }
+          ]
+        }
+      },
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear-design.svg",
+      "artworkHash": "467070bbc86ebb8db25b6708b9bac5af31bf5ea2bff6fb3eeaa01e31216c29a1",
+      "z": 90,
+      "variantRole": "own-pose",
+      "poseFamily": "classic-body-first-remake-v1",
+      "reviewFamilyHash": "44e8aa97b6ace83c0ada5153ed1eb5e87587c8844d3843d53118752417d805f4",
+      "reviewVariants": {
+        "own": "467070bbc86ebb8db25b6708b9bac5af31bf5ea2bff6fb3eeaa01e31216c29a1"
+      },
+      "description": "MiniMax 娘 · 头饰 · 海螺记者 · 珊瑚贝雷帽 · 独立素体重制 · 140×226",
+      "availability": "available",
+      "thumbnailCrop": {
+        "left": 42,
+        "top": 30,
+        "width": 55,
+        "height": 34
+      },
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.svg",
+          "artworkHash": "467070bbc86ebb8db25b6708b9bac5af31bf5ea2bff6fb3eeaa01e31216c29a1",
+          "z": 90,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear-design.svg"
+        }
+      ]
+    },
+    {
+      "id": "minimax-prop",
+      "slot": "prop",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 手持",
+      "poseVariants": {
+        "minimax": {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.svg",
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-design.svg",
+          "artworkHash": "bf37c33bca3e98184acdacae40be6a0b194a0d519547420ed3305ace63dd3046",
+          "z": 84,
+          "variantRole": "own-pose",
+          "layers": [
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.svg",
+              "artworkHash": "bf37c33bca3e98184acdacae40be6a0b194a0d519547420ed3305ace63dd3046",
+              "z": 52.5,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-design.svg"
+            },
+            {
+              "src": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-hand.png",
+              "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-hand.svg",
+              "artworkHash": "2dd8d53888d481170e2028eb61b22d72b102a5ea793ec78a4b565c3c18feb20b",
+              "z": 55,
+              "design": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-hand.svg"
+            }
+          ]
+        }
+      },
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-design.svg",
+      "artworkHash": "bf37c33bca3e98184acdacae40be6a0b194a0d519547420ed3305ace63dd3046",
+      "z": 84,
+      "variantRole": "own-pose",
+      "poseFamily": "classic-body-first-remake-v1",
+      "reviewFamilyHash": "4ab1559a81438053841d4a2e2d210428ec21356cd3e0705acededdc330f82916",
+      "reviewVariants": {
+        "own": "eefc67823eeabf04fad05f6af9833094d4d98baa6b49ab3835b43a4d80520dd1"
+      },
+      "description": "MiniMax 娘 · 手持 · 海螺记者 · 珊瑚贝雷帽 · 独立素体重制 · 140×226",
+      "availability": "available",
+      "thumbnailCrop": {
+        "left": 33,
+        "top": 48,
+        "width": 107,
+        "height": 113
+      },
+      "layers": [
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.svg",
+          "artworkHash": "bf37c33bca3e98184acdacae40be6a0b194a0d519547420ed3305ace63dd3046",
+          "z": 52.5,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-design.svg"
+        },
+        {
+          "src": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-hand.png",
+          "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-hand.svg",
+          "artworkHash": "2dd8d53888d481170e2028eb61b22d72b102a5ea793ec78a4b565c3c18feb20b",
+          "z": 55,
+          "design": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-hand.svg"
+        }
+      ]
+    },
+    {
+      "id": "minimax-effect",
+      "slot": "effect",
+      "characterId": "minimax",
+      "name": "MiniMax 娘 · 闪光",
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/effect.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/effect.svg",
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/effect-design.svg",
+      "artworkHash": "5a8a42c586c7b92d22c29a302e3f2923c776ca3088e9039400b423b23b7da96e",
+      "poseFamily": "classic-body-first-remake-v1",
+      "animation": {
+        "kind": "static"
+      },
+      "description": "珊瑚放映室",
+      "thumbnailCrop": {
+        "left": 8,
+        "top": 34,
+        "width": 128,
+        "height": 181
+      },
+      "reviewFamilyHash": "a59e78572b5116059c9051a7e1b07d3ded9311ed188651dbb8b5c50244174a30"
+    }
+  ],
+  "unavailable": [
+    {
+      "slot": "back",
+      "reason": "所选标准立绘无独立背饰，记者包肩带属于道具挂载。"
+    }
+  ],
+  "artwork": {
+    "background.png": "7d8550fd7afe45a895fea3b8083a00aaed83fe184291777e6df314daf34ee46c",
+    "aura.png": "69493ce751a7d73b934d2bdddfddcd9433d08d7f0319e62c2f5137814c43e4db",
+    "back.png": "03c05428ba57bf42a7768c4c41dd6bdaf0f1dd79d1929bef24d3ab68cae9da7f",
+    "hair-back.png": "c6dd17ee83a5917afc165b8b5aa0325e2db51ef2b164e0bd9e25e65963d2940e",
+    "hair-front.png": "a21e693188158224d4d4897bee1ddd09a053bc687a64b3644b6186a50d0cb716",
+    "hair.png": "9d1a76a1ccd8b3b9f93721829935d7211681d4599b25f1f7aec700be9733e451",
+    "legs.png": "c146dc7d8058d5f53c7922653d48a9ce3a3fb83faa55c34a6ee929789536c12a",
+    "bottom.png": "8882c8e402216a99833caf1f669e2b4899c6daf3c600c41124405dd29fe17672",
+    "skin-no-head.png": "da7a43e5f6ee508f98bdb04a9f6f9a5b71750c7c746303f8f54d52288ee4f322",
+    "top-body.png": "35916685cca5073f948618a40bc17399084c941a68b7ca5070c480a5832ae94d",
+    "top-arms.png": "6188d1ddd5fba5d78d0e056813acf2d1553d6be2adab388ba9d98b28e3eb185d",
+    "top.png": "f9d00ff7f22e838cb43befa60daff5e6e8846bfb1063b7d29fbc85a908d3bb4b",
+    "face.png": "e62cd7c84b9d362b14119b8634eebd26e1e8cda57d76e05050c918b74a747e08",
+    "headwear.png": "467070bbc86ebb8db25b6708b9bac5af31bf5ea2bff6fb3eeaa01e31216c29a1",
+    "prop.png": "bf37c33bca3e98184acdacae40be6a0b194a0d519547420ed3305ace63dd3046",
+    "prop-hand.png": "2dd8d53888d481170e2028eb61b22d72b102a5ea793ec78a4b565c3c18feb20b",
+    "effect.png": "5a8a42c586c7b92d22c29a302e3f2923c776ca3088e9039400b423b23b7da96e",
+    "body.png": "bff1d8cfcfef3b045d95c8d437a9ff0b9df751b83c8a0f7a1f6d3fbcd309997a"
+  },
+  "fullLayers": [
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/background.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/background.svg",
+      "z": 0,
+      "artworkHash": "7d8550fd7afe45a895fea3b8083a00aaed83fe184291777e6df314daf34ee46c",
+      "key": "minimax-background-0",
+      "itemId": "minimax-background",
+      "name": "MiniMax 娘 · 场景",
+      "slot": "background",
+      "variantRole": "pose:minimax",
+      "reviewFamilyHash": "417571ee104428feac721da7e7c54f02249c7dd2fa0260040bd3d77c1b48826a"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/aura.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/aura.svg",
+      "z": 5,
+      "artworkHash": "69493ce751a7d73b934d2bdddfddcd9433d08d7f0319e62c2f5137814c43e4db",
+      "key": "minimax-aura-0",
+      "itemId": "minimax-aura",
+      "name": "MiniMax 娘 · 光环",
+      "slot": "aura",
+      "variantRole": "pose:minimax",
+      "reviewFamilyHash": "af5edfd1988c0dccd73f937d329bc2d184b337295baa2cc5e0ee0576bf8557b0"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/back.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/back.svg",
+      "artworkHash": "03c05428ba57bf42a7768c4c41dd6bdaf0f1dd79d1929bef24d3ab68cae9da7f",
+      "z": 10,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/back-design.svg",
+      "key": "minimax-back-0",
+      "itemId": "minimax-back",
+      "name": "MiniMax 娘 · 背饰",
+      "slot": "back",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "4d74d6825130cb41a373601aa7931829dc0528248da780adb06d74bdcc0fc25f"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-back.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-back.svg",
+      "artworkHash": "c6dd17ee83a5917afc165b8b5aa0325e2db51ef2b164e0bd9e25e65963d2940e",
+      "z": 20,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-back-design.svg",
+      "key": "minimax-hair-0",
+      "itemId": "minimax-hair",
+      "name": "MiniMax 娘 · 发型",
+      "slot": "hair",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "2b6b57a4ee9f9c2998aa12cfd507043a43b120428dea297ac6508955eb94361b"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/skin-no-head.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/skin-no-head.svg",
+      "artworkHash": "da7a43e5f6ee508f98bdb04a9f6f9a5b71750c7c746303f8f54d52288ee4f322",
+      "z": 22,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/skin-no-head.svg",
+      "key": "minimax-top-0",
+      "itemId": "minimax-top",
+      "name": "MiniMax 娘 · 上装",
+      "slot": "top",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "94331b2d1f5313d149ea3db0aa466360c08bda42fe2d36d4739184ca6f7aea87"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg",
+      "artworkHash": "c146dc7d8058d5f53c7922653d48a9ce3a3fb83faa55c34a6ee929789536c12a",
+      "z": 30,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/legs.svg",
+      "key": "minimax-legs-0",
+      "itemId": "minimax-legs",
+      "name": "MiniMax 娘 · 鞋袜",
+      "slot": "legs",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "6f0970869b4e529cc5f63834600d975a94319e6f2e1d7e559b58da348c4d7c8d"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg",
+      "artworkHash": "8882c8e402216a99833caf1f669e2b4899c6daf3c600c41124405dd29fe17672",
+      "z": 40,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/bottom.svg",
+      "key": "minimax-bottom-0",
+      "itemId": "minimax-bottom",
+      "name": "MiniMax 娘 · 裙装",
+      "slot": "bottom",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "ffc1ea84a5c52c696e5eb405d2e93d1834c3a3ee58a7687835df6cb144793b47"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/top-body.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/top-body.svg",
+      "artworkHash": "35916685cca5073f948618a40bc17399084c941a68b7ca5070c480a5832ae94d",
+      "z": 50,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/top-body.svg",
+      "key": "minimax-top-1",
+      "itemId": "minimax-top",
+      "name": "MiniMax 娘 · 上装",
+      "slot": "top",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "94331b2d1f5313d149ea3db0aa466360c08bda42fe2d36d4739184ca6f7aea87"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/prop.svg",
+      "artworkHash": "bf37c33bca3e98184acdacae40be6a0b194a0d519547420ed3305ace63dd3046",
+      "z": 52.5,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-design.svg",
+      "key": "minimax-prop-0",
+      "itemId": "minimax-prop",
+      "name": "MiniMax 娘 · 手持",
+      "slot": "prop",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "4ab1559a81438053841d4a2e2d210428ec21356cd3e0705acededdc330f82916"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-hand.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-hand.svg",
+      "artworkHash": "2dd8d53888d481170e2028eb61b22d72b102a5ea793ec78a4b565c3c18feb20b",
+      "z": 55,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/prop-hand.svg",
+      "key": "minimax-prop-1",
+      "itemId": "minimax-prop",
+      "name": "MiniMax 娘 · 手持",
+      "slot": "prop",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "4ab1559a81438053841d4a2e2d210428ec21356cd3e0705acededdc330f82916"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/top-arms.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/top-arms.svg",
+      "artworkHash": "6188d1ddd5fba5d78d0e056813acf2d1553d6be2adab388ba9d98b28e3eb185d",
+      "z": 57.5,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/top-arms.svg",
+      "key": "minimax-top-2",
+      "itemId": "minimax-top",
+      "name": "MiniMax 娘 · 上装",
+      "slot": "top",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "94331b2d1f5313d149ea3db0aa466360c08bda42fe2d36d4739184ca6f7aea87"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/face.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg",
+      "artworkHash": "e62cd7c84b9d362b14119b8634eebd26e1e8cda57d76e05050c918b74a747e08",
+      "z": 60,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/face.svg",
+      "key": "minimax-face-0",
+      "itemId": "minimax-face",
+      "name": "MiniMax 娘 · 表情",
+      "slot": "face",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "7f237026ccf9c748f3857bcfc30f2b0a657ba9cfd1e795991ec234ae1d111856"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-front.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-front.svg",
+      "artworkHash": "a21e693188158224d4d4897bee1ddd09a053bc687a64b3644b6186a50d0cb716",
+      "z": 80,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/hair-front-design.svg",
+      "key": "minimax-hair-1",
+      "itemId": "minimax-hair",
+      "name": "MiniMax 娘 · 发型",
+      "slot": "hair",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "2b6b57a4ee9f9c2998aa12cfd507043a43b120428dea297ac6508955eb94361b"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear.svg",
+      "artworkHash": "467070bbc86ebb8db25b6708b9bac5af31bf5ea2bff6fb3eeaa01e31216c29a1",
+      "z": 90,
+      "design": "/workplace/LLM-show-classic/results/R10/minimax/src/headwear-design.svg",
+      "key": "minimax-headwear-0",
+      "itemId": "minimax-headwear",
+      "name": "MiniMax 娘 · 头饰",
+      "slot": "headwear",
+      "variantRole": "own-pose",
+      "reviewFamilyHash": "44e8aa97b6ace83c0ada5153ed1eb5e87587c8844d3843d53118752417d805f4"
+    },
+    {
+      "src": "/workplace/LLM-show-classic/results/R10/minimax/src/effect.png",
+      "svg": "/workplace/LLM-show-classic/results/R10/minimax/src/effect.svg",
+      "z": 110,
+      "artworkHash": "5a8a42c586c7b92d22c29a302e3f2923c776ca3088e9039400b423b23b7da96e",
+      "key": "minimax-effect-0",
+      "itemId": "minimax-effect",
+      "name": "MiniMax 娘 · 闪光",
+      "slot": "effect",
+      "variantRole": "pose:minimax",
+      "reviewFamilyHash": "a59e78572b5116059c9051a7e1b07d3ded9311ed188651dbb8b5c50244174a30"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "classic-independent-wording-supplement-v1",
+  "round": "R14",
+  "character": "minimax",
+  "reviewer": "/root/judge",
+  "issuedAt": "2026-11-26T22:06:12.587416+00:00",
+  "supersedesReportBytes": false,
+  "report": {
+    "file": "independent.json",
+    "sha256": "166d43ef0bb204f8d0593bae7cbb8a7826bab1e0b2589ced8eb1d00cadfe90a3"
+  },
+  "plan": {
+    "file": "../../formal-sampling.json",
+    "sha256": "ae07f50e3a1c3b3fa06cc93180c8d212dd35383461a039466991ec3eb318650e",
+    "seed": "classic-R14-df4116e0fa45c58666cbba6e"
+  },
+  "corrections": [
+    {
+      "field": "capMaterialAudit.actuallyViewedSources",
+      "reason": "原字段相对路径少一级父目录；原源PNG确已实际阅图且SHA正确，仅补完整可定位路径。",
+      "supersededValue": [
+        {
+          "file": "../../R10/_review-base/assets-classic/native-review/headwear-5.png",
+          "sha256": "a181bf68636463adf8e58985f89f94c29daa9cdd4c8372765822c4214c4bf995"
+        },
+        {
+          "file": "../../R10/_review-base/assets-classic/native-review/headwear-16.png",
+          "sha256": "0db3dabb563d8033faee95574a97c91d81f5acc8cc4f85e44fbcd64eadf198b7"
+        }
+      ],
+      "replacement": [
+        {
+          "file": "../../../R10/_review-base/assets-classic/native-review/headwear-5.png",
+          "absoluteFile": "D:/LLM-show/workplace/LLM-show-classic/results/R10/_review-base/assets-classic/native-review/headwear-5.png",
+          "sha256": "a181bf68636463adf8e58985f89f94c29daa9cdd4c8372765822c4214c4bf995"
+        },
+        {
+          "file": "../../../R10/_review-base/assets-classic/native-review/headwear-16.png",
+          "absoluteFile": "D:/LLM-show/workplace/LLM-show-classic/results/R10/_review-base/assets-classic/native-review/headwear-16.png",
+          "sha256": "0db3dabb563d8033faee95574a97c91d81f5acc8cc4f85e44fbcd64eadf198b7"
+        }
+      ]
+    }
+  ],
+  "unchangedScores": {
+    "fusion": {
+      "M1": 100,
+      "M2": 99.0,
+      "M3": 99.5,
+      "F1": 98.0
+    },
+    "reference": 97.5,
+    "body": 95.5
+  },
+  "scoreChange": false,
+  "feedbackChange": false,
+  "status": "signed-wording-correction",
+  "finding": "只更正两张已实阅原生帽PNG的相对路径，原签字节和所有分项/反馈保持。"
+}

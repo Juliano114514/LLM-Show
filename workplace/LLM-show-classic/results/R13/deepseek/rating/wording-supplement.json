@@ -1,0 +1,80 @@
+{
+  "schema": "classic-independent-wording-supplement-v1",
+  "round": "R13",
+  "character": "deepseek",
+  "reviewer": "/root/judge",
+  "issuedAt": "2026-11-26T21:12:15.503989+00:00",
+  "supersedesReportBytes": false,
+  "report": {
+    "file": "independent.json",
+    "sha256": "2bb4e667b6bf8361b0a4ad97f2aeb126788cf624828513152b6a26a8e840f6cb"
+  },
+  "plan": {
+    "file": "../../formal-sampling.json",
+    "sha256": "d7b99ae89cec62eb3d047fefa2231ba327f5bd8d42f6f338e7a76aecd0f511d2",
+    "seed": "classic-R13-f23bf0fa371144423a05a055"
+  },
+  "nativeCalibration": {
+    "file": "../../native-calibration/independent.json",
+    "sha256": "6f26dda1bc1b7a01e0a8cb7d5a57219f96cc4522463190b981771c9e47f5cd41"
+  },
+  "evidenceBasis": {
+    "browserEvidenceFile": "browser-evidence.json",
+    "browserEvidenceSha256": "1807a6c4388d7a5ba913146f654ae8c63a0038cec53cba8fc83f6079dfe1248d",
+    "contactEvidenceFile": "contact-evidence.json",
+    "contactEvidenceSha256": "134bd61679fbb6696d9c0fbedf7484b62f1db949703ca9d9a2d53627c4166b8f",
+    "actuallyViewedInOriginalReview": true,
+    "newVisualScoreInferred": false
+  },
+  "corrections": [
+    {
+      "field": "currentPropFunctionAudit",
+      "reason": "继承R12的3/2/13配件和旧替换槽摘要，主fusion/propFunctionAudit与正式实层本已是R13的4/5/14。",
+      "supersededValue": {
+        "M1": "prop3肩背邮差包有效。",
+        "M2": "prop2细肩带/腰小包原位可读，不要求高掌抓包。",
+        "M3": "prop13耳罩/颈线/腰屏佩戴可读，空掌不需握。",
+        "extraPropDiagnosticNeeded": false
+      },
+      "replacement": {
+        "M1": "R13 M1只替换AI face；prop4金属爱心腰链挂原生黑裙腰，右侧垂心坠，原生玩偶掌/垂掌不需要握链。",
+        "M2": "R13 M2替换headwear/top/bottom，原生hair8/face7/legs1赤足；prop5蝴蝶胸针贴胸衣，不是肩包，空掌无需持针。",
+        "M3": "R13 M3只替换face/headwear，原生hair7/top10/lower11；prop14红樱桃绿梗胸针贴橙衣上胸，不是耳罩/播放器或手持物。",
+        "extraPropDiagnosticNeeded": false
+      }
+    },
+    {
+      "field": "expressionCustomizationAudit",
+      "reason": "selectedIn/notSelectedIn继承R12选位，与R13实际选face的M1/M3相反；定制鼓腮闭口和分项结论不变。",
+      "supersededValueSha256": "134f174bb647e46c6a00b7b0d8d91466712342f826a74390738b7ff02546dea3",
+      "replacement": {
+        "standard": "标准图原为张口笑，作身份/蓝眼参考。",
+        "authorizedCustomization": "饭碗+鼓腮闭口已确认定制。",
+        "currentFinding": "双颊实色阶/体面与闭口可读，非仅腮红，CR2原扣分关闭。",
+        "selectedIn": [
+          "M1",
+          "M3",
+          "F1"
+        ],
+        "notSelectedIn": [
+          "M2"
+        ],
+        "regression": "R12 M3为本轮衣袖回归，不含AI face；鼓腮定制脸依当前M1/M3/F1及三态裁定。"
+      }
+    }
+  ],
+  "unchangedScores": {
+    "fusion": {
+      "M1": 100,
+      "M2": 98.5,
+      "M3": 100,
+      "F1": 98.5
+    },
+    "reference": 99.0,
+    "body": 96.5
+  },
+  "scoreChange": false,
+  "feedbackChange": false,
+  "status": "signed-wording-correction",
+  "finding": "本补充优先纠正所列旧摘要字段。原主正式案例、实层、人工分项/六项总分和具体返修意见保持；不新增抽样/移植历史分，不覆盖已签文件。收件需同时交付原独评与此补充。"
+}

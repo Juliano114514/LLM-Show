@@ -1,0 +1,85 @@
+{
+  "scope": "author source/local resolver evidence only; no scores or formal browser acceptance",
+  "layers": {
+    "top-body": {
+      "size": [
+        140,
+        226
+      ],
+      "rawSvgPixelRowVsPngDifference": 0,
+      "alphaChanges": 0
+    },
+    "top-arms": {
+      "size": [
+        140,
+        226
+      ],
+      "rawSvgPixelRowVsPngDifference": 0,
+      "alphaChanges": 0
+    },
+    "top-native-prop-1-arms": {
+      "size": [
+        140,
+        226
+      ],
+      "rawSvgPixelRowVsPngDifference": 0,
+      "alphaChanges": 0
+    },
+    "bottom": {
+      "size": [
+        140,
+        226
+      ],
+      "rawSvgPixelRowVsPngDifference": 0,
+      "alphaChanges": 0
+    }
+  },
+  "protected": {
+    "topBodyNeckBowY0to102": true,
+    "buttonStrip": true,
+    "topBodyWaistY116to225": true,
+    "leftWristHand": true,
+    "rightWristHand": true,
+    "bouquetRightBentArmFingersRegion": true,
+    "bottomWaistY0to135": true,
+    "receiptMatchesPreRenderRecord": true,
+    "noNewHairHatFaceBodyLegSource": true,
+    "faceRestoreCompositeExact": true
+  },
+  "actualCompositeChangedPixels": {
+    "M1": 0,
+    "M2": 616,
+    "M3": 162,
+    "F1": 614,
+    "R14-F1-without-effect": 614,
+    "bouquet-regression-without-effect": 511
+  },
+  "receiptSha256": "c23de33ad1ae7aae8d688cea72b2e44f7601d656607b5092cfe794fb43722e39",
+  "svgRendererBoundary": "All SVG path rows reconstruct RGBA exactly (0 px). Real sharp/librsvg render has fractional-alpha RGB quantization also present in R14 baseline: top-body112 vs113, arms225 vs231, bouquet170 vs173, bottom461 vs462. Selected PNG artwork is preserved; these are not scored or claimed renderer-byte equality.",
+  "rendererChecks": [
+    {
+      "name": "top-body",
+      "renderer": "sharp/librsvg raw output; fractional-alpha premultiplication quantization",
+      "svgVsPngPixelDifference": 112,
+      "baselineSvgVsPngPixelDifference": 113
+    },
+    {
+      "name": "top-arms",
+      "renderer": "sharp/librsvg raw output; fractional-alpha premultiplication quantization",
+      "svgVsPngPixelDifference": 225,
+      "baselineSvgVsPngPixelDifference": 231
+    },
+    {
+      "name": "top-native-prop-1-arms",
+      "renderer": "sharp/librsvg raw output; fractional-alpha premultiplication quantization",
+      "svgVsPngPixelDifference": 170,
+      "baselineSvgVsPngPixelDifference": 173
+    },
+    {
+      "name": "bottom",
+      "renderer": "sharp/librsvg raw output; fractional-alpha premultiplication quantization",
+      "svgVsPngPixelDifference": 461,
+      "baselineSvgVsPngPixelDifference": 462
+    }
+  ]
+}

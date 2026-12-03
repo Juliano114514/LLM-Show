@@ -1,0 +1,73 @@
+{
+  "schema": "classic-independent-wording-supplement-v1",
+  "round": "R13",
+  "character": "hunyuan",
+  "reviewer": "/root/judge",
+  "issuedAt": "2026-11-26T21:12:15.593826+00:00",
+  "supersedesReportBytes": false,
+  "report": {
+    "file": "independent.json",
+    "sha256": "4c3eed6aafde1073052183dbf184c35555f34cda684cb8aa333d86ee69fcecd6"
+  },
+  "plan": {
+    "file": "../../formal-sampling.json",
+    "sha256": "d7b99ae89cec62eb3d047fefa2231ba327f5bd8d42f6f338e7a76aecd0f511d2",
+    "seed": "classic-R13-f23bf0fa371144423a05a055"
+  },
+  "nativeCalibration": {
+    "file": "../../native-calibration/independent.json",
+    "sha256": "6f26dda1bc1b7a01e0a8cb7d5a57219f96cc4522463190b981771c9e47f5cd41"
+  },
+  "evidenceBasis": {
+    "browserEvidenceFile": "browser-evidence.json",
+    "browserEvidenceSha256": "fe379941628ffa710d693a83c2da58f997d145ac7c44d3286e407156f7bb5e70",
+    "contactEvidenceFile": "contact-evidence.json",
+    "contactEvidenceSha256": "11346d6105ef380f9da3bca4254db1930ccbb9300fbbf3f8cd8301faf37fc848",
+    "actuallyViewedInOriginalReview": true,
+    "newVisualScoreInferred": false
+  },
+  "corrections": [
+    {
+      "field": "currentPropFunctionAudit",
+      "reason": "继承R12的3/2/13配件和旧替换槽摘要，主fusion/propFunctionAudit与正式实层本已是R13的4/5/14。",
+      "supersededValue": {
+        "M1": "prop3肩背邮差包，当前仅金夹替换，不要求握。",
+        "M2": "prop2细肩带和腰侧粉包与新围巾/袖掌前后关系可核。",
+        "M3": "prop13耳罩/颈线/腰蓝屏按穿戴挂载有效，不强求低掌持播放器。",
+        "extraPropDiagnosticNeeded": false
+      },
+      "replacement": {
+        "M1": "R13 M1只替换AI face；prop4金属爱心腰链挂原生黑裙腰，右侧垂心坠，原生玩偶掌/垂掌不需要握链。",
+        "M2": "R13 M2替换headwear/top/bottom，原生hair8/face7/legs1赤足；prop5蝴蝶胸针贴胸衣，不是肩包，空掌无需持针。",
+        "M3": "R13 M3只替换face/headwear，原生hair7/top10/lower11；prop14红樱桃绿梗胸针贴橙衣上胸，不是耳罩/播放器或手持物。",
+        "extraPropDiagnosticNeeded": false
+      }
+    },
+    {
+      "field": "backLayerCoverage",
+      "reason": "覆盖布尔本来正确，只澄清新暗面是R12历史保留，R13新绘为底裙。",
+      "supersededValueSha256": "e2adfd9ef59084802881ada1faa6b545667a3463ec8ec88f604b8c6315420646",
+      "replacement": {
+        "M1": false,
+        "M2": false,
+        "M3": false,
+        "F1": true,
+        "finding": "黑长袍back为R12保留件，R13只改bottom；仅当前F1可见处重阅，所选混搭均不含own back，不把旧back改动写作本轮新绘。"
+      }
+    }
+  ],
+  "unchangedScores": {
+    "fusion": {
+      "M1": 100,
+      "M2": 99.0,
+      "M3": 100,
+      "F1": 97.5
+    },
+    "reference": 97.0,
+    "body": 95.0
+  },
+  "scoreChange": false,
+  "feedbackChange": false,
+  "status": "signed-wording-correction",
+  "finding": "本补充优先纠正所列旧摘要字段。原主正式案例、实层、人工分项/六项总分和具体返修意见保持；不新增抽样/移植历史分，不覆盖已签文件。收件需同时交付原独评与此补充。"
+}

@@ -1,0 +1,726 @@
+{
+  "schema": "classic-native-lower-semantic-v3-candidate",
+  "revision": "candidate-03-awaiting-independent-QC",
+  "sourceName": "落日蛋糕短裙",
+  "source": "qq-show-classic/bottom/落日蛋糕短裙.gif",
+  "sourceFrame": 0,
+  "sourceRawHash": "87d00914f8d48d2ffe89bf8e69d3e3ffab1a358f9450471a2ddce5e054dd7d55",
+  "sourcePngHash": "aec7464fd2a4997070fe22a31cc0ebf4a043eaf529f1b6465283be11d79559e1",
+  "dimensions": [
+    140,
+    226
+  ],
+  "classification": "skirt",
+  "reason": "黄橙红三层蛋糕裙与最后一排深红波浪褶边完整保留；151、152行褶边凹口已露肤，需要颜色与空间同时分开。",
+  "method": "source-specific spatial mask + exact source skin palette; original RGBA pixels assigned once, followed by explicitly concealed native-pixel duplicates",
+  "mask": {
+    "hemBand": [
+      150,
+      152
+    ],
+    "crotchBoundary": null,
+    "attachedRibbon": null,
+    "skinSampleBoxes": [
+      [
+        54,
+        153,
+        84,
+        170
+      ]
+    ],
+    "skinColors": [
+      "df9045",
+      "df9146",
+      "e09248",
+      "f8cca1",
+      "fbdabb",
+      "fcb46d",
+      "fdc58e",
+      "fdc68f",
+      "fdc996",
+      "fdd9bb",
+      "fde7cf",
+      "fee8cf",
+      "ffc597",
+      "fffaf3"
+    ],
+    "explicitLegPixels": [],
+    "waistMaxY": 126,
+    "waistColors": [
+      "e09248",
+      "fdc68f",
+      "fbdabb",
+      "fee8cf",
+      "fffaf3",
+      "fde7cf",
+      "df9045",
+      "fdc58e",
+      "df9146",
+      "fdc996",
+      "ffc597"
+    ],
+    "maskHash": "8eee2294cbcd8c66b4f2167d145087234bd16e2852d916f583083354b1e53591",
+    "specHash": "5b0f7a5287d77c4dd31bf782a22ec6c4f8a75583ef2b857aa2b764bcf7a0189e"
+  },
+  "semantics": {
+    "bottom": "complete visible garment / waistband and hip panel for trousers",
+    "legs": "visible native waist skin, thighs, calves, hosiery, shoes and trouser legs; source-specific pose, plus explicitly concealed native-pixel assemblies",
+    "officialIndependentParts": false,
+    "nativeDerivedPartition": true,
+    "hiddenFill": true,
+    "hiddenSkinFill": true,
+    "externalPixelSources": [],
+    "limitations": [
+      "原件为同源下装合成图，本切分为原生像素派生，不是官方独立裙/腿/鞋。",
+      "不可见解剖没有真值；隐藏补片为同源原生肤色/网袜/裤料像素组装，按各自腿姿衔接，不宣称官方裸模。",
+      "不同源的胯宽、腿姿和裤裆并不自动兼容；同源0差不代表任意交叉混搭无接缝。",
+      "腰间可见肤色因当前11槽没有独立腰肤槽，保留在腿层；不冒充完整素体。"
+    ]
+  },
+  "concealedAssembly": {
+    "enabled": true,
+    "nativeDerivedAssembly": true,
+    "notAnatomicalGroundTruth": true,
+    "independentQC": {
+      "status": "pending; candidate-03 is not a 100-point native baseline",
+      "score": null,
+      "eligibleAsNativeBaseline": false
+    },
+    "defaultDonorUsed": false,
+    "donorSources": [
+      "qq-show-classic/bottom/落日蛋糕短裙.gif"
+    ],
+    "noRecolouring": true,
+    "noColourInterpolation": true,
+    "nearestNeighbourCoordinateRemapping": true,
+    "allPlacementPixelsOpaqueClothCovered": true,
+    "visibleSourcePixelsModified": 0,
+    "placedPixels": 376,
+    "placementHash": "ca298fd0b49003ef69104854b443ccfd5ec496f68a69c60456dece9e702e2233",
+    "patchRawHash": "64a8c0809fa91b6f94fc54abc9c99fe2afb25ded47086ef18308a0cf5e9b09be",
+    "maps": [
+      {
+        "leg": 0,
+        "donor": "same-source visible thigh pixels",
+        "donorBox": [
+          55,
+          154,
+          66,
+          163
+        ],
+        "trajectory": [
+          [
+            136,
+            57,
+            68
+          ],
+          [
+            154,
+            55,
+            66
+          ]
+        ],
+        "sourceRowControlPoints": null,
+        "sourceRowMapping": "full donor-strip axial mapping from lower visible thigh toward original join",
+        "reason": "逐行取真实色面与轮廓，不重复整条旧裙接触暗影。",
+        "transform": "nearest-neighbor rowwise affine width mapping with explicitly varying donor rows; no colour interpolation",
+        "rowMaps": [
+          {
+            "targetY": 136,
+            "targetSpan": [
+              57,
+              68
+            ],
+            "sourceY": 163,
+            "sourceSpan": [
+              60,
+              63
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 137,
+            "targetSpan": [
+              57,
+              68
+            ],
+            "sourceY": 163,
+            "sourceSpan": [
+              60,
+              63
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 138,
+            "targetSpan": [
+              57,
+              68
+            ],
+            "sourceY": 162,
+            "sourceSpan": [
+              60,
+              63
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 139,
+            "targetSpan": [
+              57,
+              68
+            ],
+            "sourceY": 162,
+            "sourceSpan": [
+              60,
+              63
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 140,
+            "targetSpan": [
+              57,
+              68
+            ],
+            "sourceY": 161,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 141,
+            "targetSpan": [
+              56,
+              67
+            ],
+            "sourceY": 161,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 142,
+            "targetSpan": [
+              56,
+              67
+            ],
+            "sourceY": 160,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 143,
+            "targetSpan": [
+              56,
+              67
+            ],
+            "sourceY": 160,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 144,
+            "targetSpan": [
+              56,
+              67
+            ],
+            "sourceY": 159,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 145,
+            "targetSpan": [
+              56,
+              67
+            ],
+            "sourceY": 159,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 146,
+            "targetSpan": [
+              56,
+              67
+            ],
+            "sourceY": 158,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 147,
+            "targetSpan": [
+              56,
+              67
+            ],
+            "sourceY": 158,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 148,
+            "targetSpan": [
+              56,
+              67
+            ],
+            "sourceY": 157,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 149,
+            "targetSpan": [
+              56,
+              67
+            ],
+            "sourceY": 157,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 150,
+            "targetSpan": [
+              55,
+              66
+            ],
+            "sourceY": 156,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 151,
+            "targetSpan": [
+              55,
+              66
+            ],
+            "sourceY": 156,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 9
+          },
+          {
+            "targetY": 152,
+            "targetSpan": [
+              55,
+              66
+            ],
+            "sourceY": 155,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 6
+          },
+          {
+            "targetY": 153,
+            "targetSpan": [
+              55,
+              66
+            ],
+            "sourceY": 155,
+            "sourceSpan": [
+              55,
+              64
+            ],
+            "placedPixels": 0
+          },
+          {
+            "targetY": 154,
+            "targetSpan": [
+              55,
+              66
+            ],
+            "sourceY": 154,
+            "sourceSpan": [
+              55,
+              65
+            ],
+            "placedPixels": 0
+          }
+        ]
+      },
+      {
+        "leg": 1,
+        "donor": "same-source visible thigh pixels",
+        "donorBox": [
+          73,
+          154,
+          82,
+          163
+        ],
+        "trajectory": [
+          [
+            136,
+            70,
+            81
+          ],
+          [
+            154,
+            73,
+            82
+          ]
+        ],
+        "sourceRowControlPoints": null,
+        "sourceRowMapping": "full donor-strip axial mapping from lower visible thigh toward original join",
+        "reason": "逐行取真实色面与轮廓，不重复整条旧裙接触暗影。",
+        "transform": "nearest-neighbor rowwise affine width mapping with explicitly varying donor rows; no colour interpolation",
+        "rowMaps": [
+          {
+            "targetY": 136,
+            "targetSpan": [
+              70,
+              81
+            ],
+            "sourceY": 163,
+            "sourceSpan": [
+              73,
+              76
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 137,
+            "targetSpan": [
+              70,
+              81
+            ],
+            "sourceY": 163,
+            "sourceSpan": [
+              73,
+              76
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 138,
+            "targetSpan": [
+              70,
+              81
+            ],
+            "sourceY": 162,
+            "sourceSpan": [
+              73,
+              76
+            ],
+            "placedPixels": 12
+          },
+          {
+            "targetY": 139,
+            "targetSpan": [
+              71,
+              81
+            ],
+            "sourceY": 162,
+            "sourceSpan": [
+              73,
+              76
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 140,
+            "targetSpan": [
+              71,
+              81
+            ],
+            "sourceY": 161,
+            "sourceSpan": [
+              73,
+              77
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 141,
+            "targetSpan": [
+              71,
+              81
+            ],
+            "sourceY": 161,
+            "sourceSpan": [
+              73,
+              77
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 142,
+            "targetSpan": [
+              71,
+              81
+            ],
+            "sourceY": 160,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 143,
+            "targetSpan": [
+              71,
+              81
+            ],
+            "sourceY": 160,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 144,
+            "targetSpan": [
+              71,
+              81
+            ],
+            "sourceY": 159,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 145,
+            "targetSpan": [
+              72,
+              82
+            ],
+            "sourceY": 159,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 146,
+            "targetSpan": [
+              72,
+              82
+            ],
+            "sourceY": 158,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 147,
+            "targetSpan": [
+              72,
+              82
+            ],
+            "sourceY": 158,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 148,
+            "targetSpan": [
+              72,
+              82
+            ],
+            "sourceY": 157,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 149,
+            "targetSpan": [
+              72,
+              82
+            ],
+            "sourceY": 157,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 150,
+            "targetSpan": [
+              72,
+              82
+            ],
+            "sourceY": 156,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 11
+          },
+          {
+            "targetY": 151,
+            "targetSpan": [
+              73,
+              82
+            ],
+            "sourceY": 156,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 8
+          },
+          {
+            "targetY": 152,
+            "targetSpan": [
+              73,
+              82
+            ],
+            "sourceY": 155,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 5
+          },
+          {
+            "targetY": 153,
+            "targetSpan": [
+              73,
+              82
+            ],
+            "sourceY": 155,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 0
+          },
+          {
+            "targetY": 154,
+            "targetSpan": [
+              73,
+              82
+            ],
+            "sourceY": 154,
+            "sourceSpan": [
+              73,
+              82
+            ],
+            "placedPixels": 0
+          }
+        ]
+      }
+    ],
+    "limitation": "补片是可否决的原生像素派生体块，不继承原生100分；新露区域仍需独立QC。原源可见阴影不能在同源0差约束下擦掉，须与新增过渡区别审查。"
+  },
+  "waistContext": {
+    "method": "exact original unfilled-leg waist pixels at y<=126; no generated fill",
+    "source": "qq-show-classic/bottom/落日蛋糕短裙.gif",
+    "pixels": 57,
+    "artworkHash": "63be816676836aa731225709bd123e0e570eb516c258ef7875c21c2f1519b33d",
+    "generatedInterface": false
+  },
+  "preservedOriginalDeepInterface": null,
+  "measurement": {
+    "bottomPixels": 993,
+    "legsPixelsBeforeFill": 1135,
+    "legsPixelsAfterFill": 1511,
+    "waistSkinPixels": 57,
+    "movedFromLegacyLegsToBottom": 272,
+    "movedFromLegacyBottomToLegs": 57,
+    "changedVisiblePixels": 0,
+    "maxChannelError": 0,
+    "assignmentOverlapPixelsBeforeFill": 0,
+    "fullyConcealedOverlapPixelsAfterFill": 376,
+    "missingPixels": 0,
+    "filledCompositeChangedPixels": 0,
+    "bottomHash": "8b3e2b9774b606d73176ae08118cc80463535b30e33529be483188772cd8dc9f",
+    "legsHash": "83e3ce863b4178e1ac23034a13dc97b303037c3814d55f6268cfc2a7f1be710f",
+    "unfilledLegsHash": "caa3196473caa8f11634e144db2119ca1386ea2897e1a1155d9116757c3830ca",
+    "hiddenPatchHash": "da485f4ee1a05e0ad32169399e679accea5e4c58b76415b1cb241d5cd2ff9b15",
+    "recomposedVisibleHash": "87d00914f8d48d2ffe89bf8e69d3e3ffab1a358f9450471a2ddce5e054dd7d55"
+  },
+  "provenance": {
+    "policy": "native-lower-provenance-v1",
+    "sourceKey": "native-lower-11",
+    "source": "qq-show-classic/bottom/落日蛋糕短裙.gif",
+    "sourceFileHash": "efe4c6baa52d269193189b0c86f3952ac521d41a1ecb1068f4b3228d4f3c8bd2",
+    "sourceRawHash": "87d00914f8d48d2ffe89bf8e69d3e3ffab1a358f9450471a2ddce5e054dd7d55",
+    "originalFull": {
+      "src": "/assets-classic/native-review/lower-11-original-full.png",
+      "svg": "/assets-classic/native-review/lower-11-original-full.svg",
+      "artworkHash": "aec7464fd2a4997070fe22a31cc0ebf4a043eaf529f1b6465283be11d79559e1"
+    },
+    "originalFullSrc": "/assets-classic/native-review/lower-11-original-full.png",
+    "originalFullHash": "aec7464fd2a4997070fe22a31cc0ebf4a043eaf529f1b6465283be11d79559e1",
+    "visibleBottom": {
+      "src": "/assets-classic/native-review/bottom-11.png",
+      "svg": "/assets-classic/native-review/bottom-11.svg",
+      "artworkHash": "8b3e2b9774b606d73176ae08118cc80463535b30e33529be483188772cd8dc9f"
+    },
+    "visibleLegs": {
+      "src": "/assets-classic/native-review/legs-11.png",
+      "svg": "/assets-classic/native-review/legs-11.svg",
+      "artworkHash": "caa3196473caa8f11634e144db2119ca1386ea2897e1a1155d9116757c3830ca"
+    },
+    "hiddenPatch": {
+      "src": "/assets-classic/native-review/lower-11-interface-patch.png",
+      "svg": "/assets-classic/native-review/lower-11-interface-patch.svg",
+      "artworkHash": "da485f4ee1a05e0ad32169399e679accea5e4c58b76415b1cb241d5cd2ff9b15",
+      "pixels": 376,
+      "generatedInterface": true,
+      "reviewScope": "AI bottom replacement interface; fusion>=98; not native100"
+    },
+    "waistContext": {
+      "src": "/assets-classic/native-review/lower-11-waist-context.png",
+      "svg": "/assets-classic/native-review/lower-11-waist-context.svg",
+      "artworkHash": "63be816676836aa731225709bd123e0e570eb516c258ef7875c21c2f1519b33d",
+      "pixels": 57,
+      "nativeOriginal": true
+    },
+    "metadataSrc": "/assets-classic/native-review/partitions/lower-11.json",
+    "qcReport": "ai-workspace/previews/native-lower-audit/revision-03/independent-review.json",
+    "qcReportHash": "7c151e487bcc9f9956825159efb03a6a4e7107c0adbed0499db25c95faa1b568",
+    "qcScope": "Eligible derived reference inputs with documented limits; generated interfaces remain subject to AI fusion review",
+    "officialSeparateShoes": false
+  }
+}
