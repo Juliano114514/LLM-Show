@@ -1,0 +1,4211 @@
+{
+  "character": "claude",
+  "task": "R39 standard bilateral proximal shoulder repair",
+  "baselineRound": 34,
+  "baselineInputHash": "ba578d036ea293f3c00fe526f0defc4699dd657942ba166c211b2967d0df49f0",
+  "nativeHash": "d68eec334e39f69a89bd6c05fb8c91a56a781df2a353bcc97ceb59ac3d34fabc",
+  "renderModelHash": "bd645ead9f9041972be16a1c120cef2046c9b524ae3c311505e501af29685d28",
+  "seed": "ffe5db12296678f081ceb36fb0f8f6d4b1fd0c0c1275ee0c",
+  "historicalFinding": "The old R34 shoulder joins were confirmed by supplemental source inspection; this is not a new R38 Claude regression. No R38 Claude cases are claimed.",
+  "source436Preserved": true,
+  "originalSources": [
+    {
+      "file": "D:\\LLM-show\\qq-show-fashion\\fashion\\extracted\\1000016-436.swf\\frames\\1.svg",
+      "sha256": "1ddc50b94270a124d1ad29ed8c227b6897c60b75c4fb9d9baa9537311bb0f6c1"
+    },
+    {
+      "file": "D:\\LLM-show\\LLM-show-fashion\\ai-workspace\\runtime\\native\\body\\n1.svg",
+      "sha256": "103948744d3c424e4a9e54592353652ac0b09549a9599034ffd408bb9144094a"
+    },
+    {
+      "file": "D:\\LLM-show\\qq-show-fashion\\fashion\\extracted\\1000017-448.swf\\frames\\1.svg",
+      "sha256": "a81b188d5656be1767525023e544a37566cd3d49b0b3a4c3727b7c7cc9a60ed9"
+    }
+  ],
+  "oldBare2xReproductionIdentical": true,
+  "allowedShoulderRois": [
+    {
+      "name": "left-proximal",
+      "x0": 46,
+      "y0": 53.8,
+      "x1": 58,
+      "y1": 67.2
+    },
+    {
+      "name": "right-proximal",
+      "x0": 79.5,
+      "y0": 58,
+      "x1": 91,
+      "y1": 76
+    }
+  ],
+  "changedStandard": [
+    {
+      "part": "layers.body",
+      "baselineSha256": "1520369a650af5e20ff9a278d5a6dda6cd72f69e6a2ee0d2a67f2b53979da33d",
+      "candidateSha256": "416708651d5a5d10d3247b1597caf4fef6ea2f0c284e2990fe222d03b6be7be5",
+      "unchanged": false
+    },
+    {
+      "part": "anatomy.left-arm",
+      "baselineSha256": "d04577c0ecacd23a927174ec6e0d831cb606b981f85be9cece348794a799cd6f",
+      "candidateSha256": "e53c166e3e2c9664f2d76b8e709fd999a1e7dac7d8794b2f2ab09fb8eeb5fcc7",
+      "unchanged": false
+    },
+    {
+      "part": "anatomy.right-arm",
+      "baselineSha256": "4069fa0fb14c202d5613c6a26c5b0c93a0b434d927e56e6bf8deb978851e3bbc",
+      "candidateSha256": "b5155fea007433d988327818782c0d3c81d32cfec93ab878e4695c68c8acb39e",
+      "unchanged": false
+    }
+  ],
+  "deltas": {
+    "layers.body": {
+      "scale": 6,
+      "changedPixelCount": 2607,
+      "changedOutsideShoulderRois": 0,
+      "changedStageBounds": {
+        "left": 46.666666666666664,
+        "top": 54.333333333333336,
+        "right": 89.83333333333333,
+        "bottom": 75
+      }
+    },
+    "anatomy.left-arm": {
+      "scale": 6,
+      "changedPixelCount": 824,
+      "changedOutsideShoulderRois": 0,
+      "changedStageBounds": {
+        "left": 46.666666666666664,
+        "top": 54.333333333333336,
+        "right": 57.333333333333336,
+        "bottom": 66.83333333333333
+      }
+    },
+    "anatomy.right-arm": {
+      "scale": 6,
+      "changedPixelCount": 1901,
+      "changedOutsideShoulderRois": 0,
+      "changedStageBounds": {
+        "left": 80.33333333333333,
+        "top": 58.666666666666664,
+        "right": 89.83333333333333,
+        "bottom": 75
+      }
+    },
+    "completeBare": {
+      "scale": 6,
+      "changedPixelCount": 2607,
+      "changedOutsideShoulderRois": 0,
+      "changedStageBounds": {
+        "left": 46.666666666666664,
+        "top": 54.333333333333336,
+        "right": 89.83333333333333,
+        "bottom": 75
+      }
+    }
+  },
+  "protectedStandard": [
+    {
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "part": "layers.back-hair",
+      "baselineSha256": "19edb8e9b7aac1a8b50e30c010661b5f57bdc7ef202e1cb3256f0f21f31eb934",
+      "candidateSha256": "19edb8e9b7aac1a8b50e30c010661b5f57bdc7ef202e1cb3256f0f21f31eb934",
+      "unchanged": true
+    },
+    {
+      "part": "layers.shoes",
+      "baselineSha256": "fa642215dd03724b1e9edd7d09c48cd753c1bff2bb9129b9740eb24355f14da9",
+      "candidateSha256": "fa642215dd03724b1e9edd7d09c48cd753c1bff2bb9129b9740eb24355f14da9",
+      "unchanged": true
+    },
+    {
+      "part": "layers.bottom",
+      "baselineSha256": "873c027713ec0eab4e52d7e1f77768781fb66ad8c72403d74e86d4932fa47ffa",
+      "candidateSha256": "873c027713ec0eab4e52d7e1f77768781fb66ad8c72403d74e86d4932fa47ffa",
+      "unchanged": true
+    },
+    {
+      "part": "layers.top",
+      "baselineSha256": "4aeafbd7373935495918adad70a777f151745b97aa3474f2435ea3a3bb822187",
+      "candidateSha256": "4aeafbd7373935495918adad70a777f151745b97aa3474f2435ea3a3bb822187",
+      "unchanged": true
+    },
+    {
+      "part": "layers.face",
+      "baselineSha256": "d05a9029acf1f4ac1dab40a1792976f804704876e0ce84fb8b8028d735aab3d6",
+      "candidateSha256": "d05a9029acf1f4ac1dab40a1792976f804704876e0ce84fb8b8028d735aab3d6",
+      "unchanged": true
+    },
+    {
+      "part": "layers.features",
+      "baselineSha256": "8b9e87bab574a53e257624664dd7bb9e539d2b3b42ffb30ef127b6dde82ef8b3",
+      "candidateSha256": "8b9e87bab574a53e257624664dd7bb9e539d2b3b42ffb30ef127b6dde82ef8b3",
+      "unchanged": true
+    },
+    {
+      "part": "layers.front-hair",
+      "baselineSha256": "612e7c8922c9e9e56014c50f35dab85644fbf87dbabc97dfe07dacb9d54fce35",
+      "candidateSha256": "612e7c8922c9e9e56014c50f35dab85644fbf87dbabc97dfe07dacb9d54fce35",
+      "unchanged": true
+    },
+    {
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "part": "layers.hands",
+      "baselineSha256": "f13a65ebe4b003e593ba498806f933e71f617a5c4712ee9ee778826b0eb047a7",
+      "candidateSha256": "f13a65ebe4b003e593ba498806f933e71f617a5c4712ee9ee778826b0eb047a7",
+      "unchanged": true
+    },
+    {
+      "part": "layers.prop",
+      "baselineSha256": "de0ab2450bdd8e3342eb3fbd518366c8cd588d0a5d6e0eab601606699f9d1013",
+      "candidateSha256": "de0ab2450bdd8e3342eb3fbd518366c8cd588d0a5d6e0eab601606699f9d1013",
+      "unchanged": true
+    },
+    {
+      "part": "layers.fingers",
+      "baselineSha256": "6565d77f44e066651983aa6efd4fb2edcca83f3cd48747c76d28c993f2859633",
+      "candidateSha256": "6565d77f44e066651983aa6efd4fb2edcca83f3cd48747c76d28c993f2859633",
+      "unchanged": true
+    },
+    {
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "ddc4dc2bfaf81dabd800b71a57205c1ad6a86dfd525ae47e4153e4db7a3d8168",
+      "candidateSha256": "ddc4dc2bfaf81dabd800b71a57205c1ad6a86dfd525ae47e4153e4db7a3d8168",
+      "unchanged": true
+    },
+    {
+      "part": "anatomy.front-leg",
+      "baselineSha256": "de418a11e8cca03e657a2c006d95cfbb21dcfe7c630dc9e536cbc007239835cc",
+      "candidateSha256": "de418a11e8cca03e657a2c006d95cfbb21dcfe7c630dc9e536cbc007239835cc",
+      "unchanged": true
+    },
+    {
+      "part": "anatomy.torso",
+      "baselineSha256": "41ae739172f64d7a0cb2d0aff28d95048ac329edf6650a0a7dd2a171bd93a3e4",
+      "candidateSha256": "41ae739172f64d7a0cb2d0aff28d95048ac329edf6650a0a7dd2a171bd93a3e4",
+      "unchanged": true
+    },
+    {
+      "part": "anatomy.neck",
+      "baselineSha256": "c05240b9ff8e5593fbff8b799038316ad367d609a81af618ef145fc6461fa4b3",
+      "candidateSha256": "c05240b9ff8e5593fbff8b799038316ad367d609a81af618ef145fc6461fa4b3",
+      "unchanged": true
+    },
+    {
+      "part": "anatomy.hands",
+      "baselineSha256": "1fae58dfaa000d48ead7bc04a37885c26d31476fd5a62cedfbb4d2427b65f5b6",
+      "candidateSha256": "1fae58dfaa000d48ead7bc04a37885c26d31476fd5a62cedfbb4d2427b65f5b6",
+      "unchanged": true
+    }
+  ],
+  "protectedCompatibility": [
+    {
+      "pose": "native-body-1",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.back-hair",
+      "baselineSha256": "5c4a2941cb70417275f5ca70b154d39edfd9c2999a7ad62c91573daa34f20a5f",
+      "candidateSha256": "5c4a2941cb70417275f5ca70b154d39edfd9c2999a7ad62c91573daa34f20a5f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.body",
+      "baselineSha256": "3194ff4a9a0979362c86618f142dd18ad6d2c2eb129552463f88475e7c4cf522",
+      "candidateSha256": "3194ff4a9a0979362c86618f142dd18ad6d2c2eb129552463f88475e7c4cf522",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.shoes",
+      "baselineSha256": "92c5d79146825cb2f7aadcb365c42da0bac82e4a903dcc1dbf29164ad8c206e7",
+      "candidateSha256": "92c5d79146825cb2f7aadcb365c42da0bac82e4a903dcc1dbf29164ad8c206e7",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.bottom",
+      "baselineSha256": "d12d17ff6f4101855c51b4149a02881b3d17a211163c424f6c92bbf6a9b3caeb",
+      "candidateSha256": "d12d17ff6f4101855c51b4149a02881b3d17a211163c424f6c92bbf6a9b3caeb",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.top",
+      "baselineSha256": "4967004f0faeafcbc5553db229c9a7aab1860ff50ac87c9ff7ffc53fa52514eb",
+      "candidateSha256": "4967004f0faeafcbc5553db229c9a7aab1860ff50ac87c9ff7ffc53fa52514eb",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.face",
+      "baselineSha256": "2787614126ada25923efc5dc3d728d29af85752bf352b5af21df299083a83fc3",
+      "candidateSha256": "2787614126ada25923efc5dc3d728d29af85752bf352b5af21df299083a83fc3",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.features",
+      "baselineSha256": "7d853689bee6f30a17292fee5292242e00739d2591c5bfb1b5353aca7ebfd91c",
+      "candidateSha256": "7d853689bee6f30a17292fee5292242e00739d2591c5bfb1b5353aca7ebfd91c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.front-hair",
+      "baselineSha256": "51c80fda7410012f582351321069b6e358f0fc2d4a1eeb1cb3969155f7aa02a4",
+      "candidateSha256": "51c80fda7410012f582351321069b6e358f0fc2d4a1eeb1cb3969155f7aa02a4",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.hands",
+      "baselineSha256": "0775ba944d2e8177751816a064112b3a507e34f4b5f885aaa38d37352c33ecf1",
+      "candidateSha256": "0775ba944d2e8177751816a064112b3a507e34f4b5f885aaa38d37352c33ecf1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.prop",
+      "baselineSha256": "ca840b89b5ad7c8eee6186b13f38bbb2e79140ed67ab66b874d462375881cd9d",
+      "candidateSha256": "ca840b89b5ad7c8eee6186b13f38bbb2e79140ed67ab66b874d462375881cd9d",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.fingers",
+      "baselineSha256": "da18ddd011d13da01cb18328738221b9bf76ac56ce3ad58bcb2da1392de43adf",
+      "candidateSha256": "da18ddd011d13da01cb18328738221b9bf76ac56ce3ad58bcb2da1392de43adf",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "fd785fdef63437682202cbaed8a8914c518ab1449878e9b4763909c6ecdec433",
+      "candidateSha256": "fd785fdef63437682202cbaed8a8914c518ab1449878e9b4763909c6ecdec433",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "11de6f9c75694466e7c99d76f1c97d52a4b7fcaa36748b36721342bee4e00787",
+      "candidateSha256": "11de6f9c75694466e7c99d76f1c97d52a4b7fcaa36748b36721342bee4e00787",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "anatomy.torso",
+      "baselineSha256": "ea721afa7f4a116413e3f582215c174848054b304ead94d8467b6446ec7692f0",
+      "candidateSha256": "ea721afa7f4a116413e3f582215c174848054b304ead94d8467b6446ec7692f0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "anatomy.neck",
+      "baselineSha256": "60b77704272a54d579e4897f866a010d7b94d38fb210f5176f530e7a2d8a4198",
+      "candidateSha256": "60b77704272a54d579e4897f866a010d7b94d38fb210f5176f530e7a2d8a4198",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "a141612046536c243115a35b9d2748773e66d60930549c91f3d40e85d07e5acf",
+      "candidateSha256": "a141612046536c243115a35b9d2748773e66d60930549c91f3d40e85d07e5acf",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "094bbb4cd1eea1a5994ed7f25abeee04db19594edf4f95eefe8cabd975af399c",
+      "candidateSha256": "094bbb4cd1eea1a5994ed7f25abeee04db19594edf4f95eefe8cabd975af399c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-1",
+      "part": "anatomy.hands",
+      "baselineSha256": "9bd05fa8e2fcd667c2a5983e75af14cb00f4b8a526cff357f7a7a26e809d2529",
+      "candidateSha256": "9bd05fa8e2fcd667c2a5983e75af14cb00f4b8a526cff357f7a7a26e809d2529",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.back-hair",
+      "baselineSha256": "b40f662baed674695bab6bd6147d3d987e4880a7c6b1475720b23ee1828b7e80",
+      "candidateSha256": "b40f662baed674695bab6bd6147d3d987e4880a7c6b1475720b23ee1828b7e80",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.body",
+      "baselineSha256": "b75a1ed099157c08a8604f55d85d76a22f9e9c4ae5a3f7133fab262302f9e86c",
+      "candidateSha256": "b75a1ed099157c08a8604f55d85d76a22f9e9c4ae5a3f7133fab262302f9e86c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.shoes",
+      "baselineSha256": "89c0833ce24d4532d23328e67e735319b0335b84a02c47b3f75b85c848a85be3",
+      "candidateSha256": "89c0833ce24d4532d23328e67e735319b0335b84a02c47b3f75b85c848a85be3",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.bottom",
+      "baselineSha256": "61c7d39cbc4921101f35a780fdcbaf8924c9a314b0c2dbdc45b22f88fbc5ccee",
+      "candidateSha256": "61c7d39cbc4921101f35a780fdcbaf8924c9a314b0c2dbdc45b22f88fbc5ccee",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.top",
+      "baselineSha256": "48dcb660c8f92ebb4eb65dc718840ee6c47e3534014c305562fc0d04dddbd60b",
+      "candidateSha256": "48dcb660c8f92ebb4eb65dc718840ee6c47e3534014c305562fc0d04dddbd60b",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.face",
+      "baselineSha256": "061236fd89ab7af4f2cb8521cd034308368de6f62fa8c7b4092139c7aee5c63a",
+      "candidateSha256": "061236fd89ab7af4f2cb8521cd034308368de6f62fa8c7b4092139c7aee5c63a",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.features",
+      "baselineSha256": "a7e07522ca7cb5e6c319d193fb4907a4cd9964bb0de2af590f145b71413cfc21",
+      "candidateSha256": "a7e07522ca7cb5e6c319d193fb4907a4cd9964bb0de2af590f145b71413cfc21",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.front-hair",
+      "baselineSha256": "358f1cc128d81852ec9e9c0e855d321bfff92539e0a7dd9d7ee9215f7d7453fe",
+      "candidateSha256": "358f1cc128d81852ec9e9c0e855d321bfff92539e0a7dd9d7ee9215f7d7453fe",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.hands",
+      "baselineSha256": "4ba1a2a192ecfeb1483419d3a93da14a58f9e223afdef92eeccd80b454cdd4d3",
+      "candidateSha256": "4ba1a2a192ecfeb1483419d3a93da14a58f9e223afdef92eeccd80b454cdd4d3",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.prop",
+      "baselineSha256": "031a3f3fb1db613df1af11ee52b1960998cd034b731cfc49e72f157748d9f156",
+      "candidateSha256": "031a3f3fb1db613df1af11ee52b1960998cd034b731cfc49e72f157748d9f156",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.fingers",
+      "baselineSha256": "ec574bce06285f08e3b89879d03ee33588472817a42114bede5779c218b63d39",
+      "candidateSha256": "ec574bce06285f08e3b89879d03ee33588472817a42114bede5779c218b63d39",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "c2292701bf7a1a0ae62350f3fae716a8aa0577297721d370da4d55aaa0d90500",
+      "candidateSha256": "c2292701bf7a1a0ae62350f3fae716a8aa0577297721d370da4d55aaa0d90500",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "d97c981c2590c12625e2dd894685a196437d948094d2003dbeb7e4971b7975c4",
+      "candidateSha256": "d97c981c2590c12625e2dd894685a196437d948094d2003dbeb7e4971b7975c4",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "anatomy.torso",
+      "baselineSha256": "161cbce38316ba2bbb2fd35b2a83726ce3d34b302902f65363f492d302478ad0",
+      "candidateSha256": "161cbce38316ba2bbb2fd35b2a83726ce3d34b302902f65363f492d302478ad0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "anatomy.neck",
+      "baselineSha256": "9331e6b2fae148f775f2adf77c20b0c71ab4bd63f05df58465ca561622d9a6fb",
+      "candidateSha256": "9331e6b2fae148f775f2adf77c20b0c71ab4bd63f05df58465ca561622d9a6fb",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "371f89873dc3e6135951000579b05072e4ad851abc9527b920a39df44b4a7a85",
+      "candidateSha256": "371f89873dc3e6135951000579b05072e4ad851abc9527b920a39df44b4a7a85",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "22ef228ec88572b367e6c3b212e77e945d5ba9899195bececc7910053fe86691",
+      "candidateSha256": "22ef228ec88572b367e6c3b212e77e945d5ba9899195bececc7910053fe86691",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "part": "anatomy.hands",
+      "baselineSha256": "a9f2e262a9e31a12d8dcaeb546f079d58f7be31b0267e9c9557922d49af8a74f",
+      "candidateSha256": "a9f2e262a9e31a12d8dcaeb546f079d58f7be31b0267e9c9557922d49af8a74f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.back-hair",
+      "baselineSha256": "a292cb1483ffc81e269a701925659dc30f9b6047083299acc5ccec708fb8b023",
+      "candidateSha256": "a292cb1483ffc81e269a701925659dc30f9b6047083299acc5ccec708fb8b023",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.body",
+      "baselineSha256": "3a35eded828d45bbf55ec9eb003d740a5220622976e6d5512962000462f60d3d",
+      "candidateSha256": "3a35eded828d45bbf55ec9eb003d740a5220622976e6d5512962000462f60d3d",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.shoes",
+      "baselineSha256": "97637234ad68aeb0d879268a3744c16ff33e48faf09ba72bbf0ca0ebfd1d9a44",
+      "candidateSha256": "97637234ad68aeb0d879268a3744c16ff33e48faf09ba72bbf0ca0ebfd1d9a44",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.bottom",
+      "baselineSha256": "792826dfe331fcc8272660ccae979123319ca31f9757be6014b2dc3842d527e5",
+      "candidateSha256": "792826dfe331fcc8272660ccae979123319ca31f9757be6014b2dc3842d527e5",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.top",
+      "baselineSha256": "2ff0ac620d8a3940465a2671e89b42bdeafe71d04a51dafeafeac8d5d71005eb",
+      "candidateSha256": "2ff0ac620d8a3940465a2671e89b42bdeafe71d04a51dafeafeac8d5d71005eb",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.face",
+      "baselineSha256": "fef6784f8dec0acd36e91eb2a8726472cdc2d6e6d42a4071bfabe9064a1cad57",
+      "candidateSha256": "fef6784f8dec0acd36e91eb2a8726472cdc2d6e6d42a4071bfabe9064a1cad57",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.features",
+      "baselineSha256": "2a3063f99f085c8ebe86c8b39cec2aa271baedee1b7584882b38874124febf10",
+      "candidateSha256": "2a3063f99f085c8ebe86c8b39cec2aa271baedee1b7584882b38874124febf10",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.front-hair",
+      "baselineSha256": "e9cbd0e65184afcadcc18b2e51fb641a1b08cb59c7af81e9982c718aad2a7fc7",
+      "candidateSha256": "e9cbd0e65184afcadcc18b2e51fb641a1b08cb59c7af81e9982c718aad2a7fc7",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.hands",
+      "baselineSha256": "117b8493e556887222e9d3b147a05640bb4ee1575c8c8972d90939593d407c17",
+      "candidateSha256": "117b8493e556887222e9d3b147a05640bb4ee1575c8c8972d90939593d407c17",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.prop",
+      "baselineSha256": "59fdff9b024c9d4da4f9015465de891397e2b4250bf771a2e6c78749c3675ef2",
+      "candidateSha256": "59fdff9b024c9d4da4f9015465de891397e2b4250bf771a2e6c78749c3675ef2",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.fingers",
+      "baselineSha256": "e771df8823ebc210251a28f8fc7006a5293f0d84dcb7b8f96093d513af777de9",
+      "candidateSha256": "e771df8823ebc210251a28f8fc7006a5293f0d84dcb7b8f96093d513af777de9",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "8fbe6e08fe582201cbc4c9a6495446ef5ccd8de602ef7929666b30712ec6bb19",
+      "candidateSha256": "8fbe6e08fe582201cbc4c9a6495446ef5ccd8de602ef7929666b30712ec6bb19",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "189420039d75adb70dc21aef65f71d585e32b2511f3be009abd1bb42072e5215",
+      "candidateSha256": "189420039d75adb70dc21aef65f71d585e32b2511f3be009abd1bb42072e5215",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "anatomy.torso",
+      "baselineSha256": "52e083197e2c7a2d7dea04c787a909f3a794bdd58d7fdc95444eeb9be1b71c4e",
+      "candidateSha256": "52e083197e2c7a2d7dea04c787a909f3a794bdd58d7fdc95444eeb9be1b71c4e",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "anatomy.neck",
+      "baselineSha256": "23cef1393c7e814fd63c39a9affa7594c834176a59d756cd7b756916c1504131",
+      "candidateSha256": "23cef1393c7e814fd63c39a9affa7594c834176a59d756cd7b756916c1504131",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "f64c78d8e56f80a088527d049d10d9a1532f44b78a8b446b5c746f471f314d71",
+      "candidateSha256": "f64c78d8e56f80a088527d049d10d9a1532f44b78a8b446b5c746f471f314d71",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "4efc77a6ad3ca000e00ed7ff0a8b9db982e345d129d6cfb478a60bd3fab5fb69",
+      "candidateSha256": "4efc77a6ad3ca000e00ed7ff0a8b9db982e345d129d6cfb478a60bd3fab5fb69",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "part": "anatomy.hands",
+      "baselineSha256": "6974e4279ed7cfb896fa8498f1022c4c2041f60787c96460ee2b9dd842b605c4",
+      "candidateSha256": "6974e4279ed7cfb896fa8498f1022c4c2041f60787c96460ee2b9dd842b605c4",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.back-hair",
+      "baselineSha256": "e0c348e697a0f54f54802600c01be4e874e9f5f6f98fc1ec5ba233cc5891a127",
+      "candidateSha256": "e0c348e697a0f54f54802600c01be4e874e9f5f6f98fc1ec5ba233cc5891a127",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.body",
+      "baselineSha256": "59e25184026ff7af07954ca1182a2b555620c839929fcaf7993558131e532465",
+      "candidateSha256": "59e25184026ff7af07954ca1182a2b555620c839929fcaf7993558131e532465",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.shoes",
+      "baselineSha256": "b910535ab182fc7a5701409544c39275eab12f7c69694289808421790f107c3a",
+      "candidateSha256": "b910535ab182fc7a5701409544c39275eab12f7c69694289808421790f107c3a",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.bottom",
+      "baselineSha256": "60e42402b4b5a0fe46d4954b909cbb6493ac3c3440fdda04a6f8a8993cc8e8dc",
+      "candidateSha256": "60e42402b4b5a0fe46d4954b909cbb6493ac3c3440fdda04a6f8a8993cc8e8dc",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.top",
+      "baselineSha256": "0ddb9651257734cc5d8bf7304f0d2c8ac19a9fbcaf752004940577e9924aeffc",
+      "candidateSha256": "0ddb9651257734cc5d8bf7304f0d2c8ac19a9fbcaf752004940577e9924aeffc",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.face",
+      "baselineSha256": "11844ca5eb8ed1d35fa092b2a657120eb092fb3226ec5fe5955429c57043de47",
+      "candidateSha256": "11844ca5eb8ed1d35fa092b2a657120eb092fb3226ec5fe5955429c57043de47",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.features",
+      "baselineSha256": "84aa2d2d9c171f5e0689e584271c226a13f0f84d3905bdf8c508f42a86e4401a",
+      "candidateSha256": "84aa2d2d9c171f5e0689e584271c226a13f0f84d3905bdf8c508f42a86e4401a",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.front-hair",
+      "baselineSha256": "f916903517f33656b7004c8505e8c92c8a06e72373485f6fb306a9ac716d7e0f",
+      "candidateSha256": "f916903517f33656b7004c8505e8c92c8a06e72373485f6fb306a9ac716d7e0f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.hands",
+      "baselineSha256": "90ca7c0bbf0056e916c5fa234c69259298c80f933b6661634cb7dfd47cca0c5a",
+      "candidateSha256": "90ca7c0bbf0056e916c5fa234c69259298c80f933b6661634cb7dfd47cca0c5a",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.prop",
+      "baselineSha256": "980b6fec0a275936370fb3093ead261c120f208f65f7ebd576492b0af6c7dec7",
+      "candidateSha256": "980b6fec0a275936370fb3093ead261c120f208f65f7ebd576492b0af6c7dec7",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.fingers",
+      "baselineSha256": "1e1ae4ca4be8db7a53da5818f7370779ffdde5fcb9de1d51adac3e7266d295fc",
+      "candidateSha256": "1e1ae4ca4be8db7a53da5818f7370779ffdde5fcb9de1d51adac3e7266d295fc",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "e4ffc944fe5d815b48e348c111c0ad85d44f1f6caf43dfeaedc5dc60e4f9913c",
+      "candidateSha256": "e4ffc944fe5d815b48e348c111c0ad85d44f1f6caf43dfeaedc5dc60e4f9913c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "2934a8db51aeb5a3eb960f11404b26ba8682b90156aaedb140c649f0337aec17",
+      "candidateSha256": "2934a8db51aeb5a3eb960f11404b26ba8682b90156aaedb140c649f0337aec17",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "anatomy.torso",
+      "baselineSha256": "838c783e4cd9f5cd548570dbab1ed182a1d212fa79d7cfff55d97b11170473e4",
+      "candidateSha256": "838c783e4cd9f5cd548570dbab1ed182a1d212fa79d7cfff55d97b11170473e4",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "anatomy.neck",
+      "baselineSha256": "910b834242222e8a9b080094d42cffc5304b75b440fc9120f7cbad97dbe0ece0",
+      "candidateSha256": "910b834242222e8a9b080094d42cffc5304b75b440fc9120f7cbad97dbe0ece0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "821ee456847f91f9c1c4c813fe3241a8fa548bef3dc4aece1ec3f8b463149434",
+      "candidateSha256": "821ee456847f91f9c1c4c813fe3241a8fa548bef3dc4aece1ec3f8b463149434",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "78596ffcba45d1f7b1b60889f39b33e83849805f1c5646794b86d70c9bcdc4ea",
+      "candidateSha256": "78596ffcba45d1f7b1b60889f39b33e83849805f1c5646794b86d70c9bcdc4ea",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "part": "anatomy.hands",
+      "baselineSha256": "5696bc70044728abde277e861920d3a1f146ac0d3bf09bd8fb76d8cc4d9e3c96",
+      "candidateSha256": "5696bc70044728abde277e861920d3a1f146ac0d3bf09bd8fb76d8cc4d9e3c96",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.back-hair",
+      "baselineSha256": "c2591291efaef4b4737e891803a91d63b9a2a0297eab1e73f1aac443bf40bd86",
+      "candidateSha256": "c2591291efaef4b4737e891803a91d63b9a2a0297eab1e73f1aac443bf40bd86",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.body",
+      "baselineSha256": "cc17f5722f6192a9653f8cda8af7ed446fb0e449b7caecc9319e6be86f3cd80c",
+      "candidateSha256": "cc17f5722f6192a9653f8cda8af7ed446fb0e449b7caecc9319e6be86f3cd80c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.shoes",
+      "baselineSha256": "bcac712177a4d6bb08879d47bfa9e61c6dc2bf84121ffd95afbd73b00ef6b6d5",
+      "candidateSha256": "bcac712177a4d6bb08879d47bfa9e61c6dc2bf84121ffd95afbd73b00ef6b6d5",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.bottom",
+      "baselineSha256": "fe701e61ad73f3282a2d5b957b963c6d595f766a9a055f82c281ff4c3df0fda0",
+      "candidateSha256": "fe701e61ad73f3282a2d5b957b963c6d595f766a9a055f82c281ff4c3df0fda0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.top",
+      "baselineSha256": "4869a9a2c98faf5dc7b7ea25964a86a57dee9d7f81385d2872134819cb2f401d",
+      "candidateSha256": "4869a9a2c98faf5dc7b7ea25964a86a57dee9d7f81385d2872134819cb2f401d",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.face",
+      "baselineSha256": "7c5d801d902c563a40bc013043e9704457282925851deaab0d88994231f21916",
+      "candidateSha256": "7c5d801d902c563a40bc013043e9704457282925851deaab0d88994231f21916",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.features",
+      "baselineSha256": "256b366a1d5357f6f02dce168539fbed4c72b5f4a878e988c604536c1b70cf08",
+      "candidateSha256": "256b366a1d5357f6f02dce168539fbed4c72b5f4a878e988c604536c1b70cf08",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.front-hair",
+      "baselineSha256": "7e839c4410aa26b97471eba5a2597618440f5239cec31d0f6465009b2bf41f31",
+      "candidateSha256": "7e839c4410aa26b97471eba5a2597618440f5239cec31d0f6465009b2bf41f31",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.hands",
+      "baselineSha256": "c92d6d8edad1080e801943712198d312a78c9875b063fcf9c370e20c54bcb05d",
+      "candidateSha256": "c92d6d8edad1080e801943712198d312a78c9875b063fcf9c370e20c54bcb05d",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.prop",
+      "baselineSha256": "9764903a5fe9f0e22c3b53dec32791de9b418b2d4ea54aefbe57b893061949b0",
+      "candidateSha256": "9764903a5fe9f0e22c3b53dec32791de9b418b2d4ea54aefbe57b893061949b0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.fingers",
+      "baselineSha256": "7f2d11e7871cb0f40cd66819e74647eb2d94253b84e83696e50f24b4e1e6e97c",
+      "candidateSha256": "7f2d11e7871cb0f40cd66819e74647eb2d94253b84e83696e50f24b4e1e6e97c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "54a96cd027b677b409fb57233d9808238b47b02b1b60948676180ee2aef2917e",
+      "candidateSha256": "54a96cd027b677b409fb57233d9808238b47b02b1b60948676180ee2aef2917e",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "ea21cc29f4253c5b735e011aabf770431822afc246172bef3377d05ca979d89d",
+      "candidateSha256": "ea21cc29f4253c5b735e011aabf770431822afc246172bef3377d05ca979d89d",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "anatomy.torso",
+      "baselineSha256": "83808dc266670b99f3d5fc39cbca86c6fd6993bf71edc00ac1f3032679922ee0",
+      "candidateSha256": "83808dc266670b99f3d5fc39cbca86c6fd6993bf71edc00ac1f3032679922ee0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "anatomy.neck",
+      "baselineSha256": "5998488862338a845bd890ccba4a67ffe3e744ff107fca4e2482b024167d0bba",
+      "candidateSha256": "5998488862338a845bd890ccba4a67ffe3e744ff107fca4e2482b024167d0bba",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "7b41cf6ce3a8b358fb969259158154b56bd763b844bf96e2bbe18cb862700923",
+      "candidateSha256": "7b41cf6ce3a8b358fb969259158154b56bd763b844bf96e2bbe18cb862700923",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "f9e3a49e0f1fc47f91dfc63f370f124b27eebb5329bedf0fd2b92b9ea4225d49",
+      "candidateSha256": "f9e3a49e0f1fc47f91dfc63f370f124b27eebb5329bedf0fd2b92b9ea4225d49",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "part": "anatomy.hands",
+      "baselineSha256": "6316ef929774663e4889461008662f793066e2e67eaebeea3704ba5525743107",
+      "candidateSha256": "6316ef929774663e4889461008662f793066e2e67eaebeea3704ba5525743107",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.back-hair",
+      "baselineSha256": "0a0388b0603805853563c06210e3f30af6cd0aba98d335efe9240e64dc735410",
+      "candidateSha256": "0a0388b0603805853563c06210e3f30af6cd0aba98d335efe9240e64dc735410",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.body",
+      "baselineSha256": "99032274510b61a07a276ac4b5a5fa701e6e49369a0c359c88fd5046f09e966c",
+      "candidateSha256": "99032274510b61a07a276ac4b5a5fa701e6e49369a0c359c88fd5046f09e966c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.shoes",
+      "baselineSha256": "490afae834a219179586d9e0aed5f41b9a39bc5f5f6bdb6e13db21a633071e7c",
+      "candidateSha256": "490afae834a219179586d9e0aed5f41b9a39bc5f5f6bdb6e13db21a633071e7c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.bottom",
+      "baselineSha256": "7c4b5f4c74101516f32caf3038549cbceb59b8eec60980eab7a13a120772e360",
+      "candidateSha256": "7c4b5f4c74101516f32caf3038549cbceb59b8eec60980eab7a13a120772e360",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.top",
+      "baselineSha256": "637b18852f1fef8c326c250507ff1fa0b6750a0b538945cb9111be88507f3965",
+      "candidateSha256": "637b18852f1fef8c326c250507ff1fa0b6750a0b538945cb9111be88507f3965",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.face",
+      "baselineSha256": "3cfe6366182703cd98cadb20658b324c562415bc3cfa1f7058ae3829cf053069",
+      "candidateSha256": "3cfe6366182703cd98cadb20658b324c562415bc3cfa1f7058ae3829cf053069",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.features",
+      "baselineSha256": "3dbd3185f9145fe657ebe98200463fda3cc2c71cc989e59c2ce5873cb1f925e0",
+      "candidateSha256": "3dbd3185f9145fe657ebe98200463fda3cc2c71cc989e59c2ce5873cb1f925e0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.front-hair",
+      "baselineSha256": "003521af4a66876f82c819a1c8e934dca3b1e3c0d21c1d466a95c76cb93f77f3",
+      "candidateSha256": "003521af4a66876f82c819a1c8e934dca3b1e3c0d21c1d466a95c76cb93f77f3",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.hands",
+      "baselineSha256": "003eb05c42ccad960a57f44401f66da7ec2d6707feb739f99522de93535d7bf0",
+      "candidateSha256": "003eb05c42ccad960a57f44401f66da7ec2d6707feb739f99522de93535d7bf0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.prop",
+      "baselineSha256": "e0dd9a1cca7e3f55427fefa80a311abdc815a4c2c26c12f588d2f523af11447f",
+      "candidateSha256": "e0dd9a1cca7e3f55427fefa80a311abdc815a4c2c26c12f588d2f523af11447f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.fingers",
+      "baselineSha256": "00b8d06ca9fbf7f6b88c391b82174007e98f126f1ee1d74ba68a7e4320e6107b",
+      "candidateSha256": "00b8d06ca9fbf7f6b88c391b82174007e98f126f1ee1d74ba68a7e4320e6107b",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "e286a34b79085b0add73d757b2b217a4d82ff191d3c3736cff03d4dfb595f508",
+      "candidateSha256": "e286a34b79085b0add73d757b2b217a4d82ff191d3c3736cff03d4dfb595f508",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "dbb10869a6888204ec8318ac97288deec4524adf8eaed64ae8424316f965f916",
+      "candidateSha256": "dbb10869a6888204ec8318ac97288deec4524adf8eaed64ae8424316f965f916",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "anatomy.torso",
+      "baselineSha256": "b5df18412de794d9c56ae3070272fd8df650de8c6af5ebd02086b7e1f811cb73",
+      "candidateSha256": "b5df18412de794d9c56ae3070272fd8df650de8c6af5ebd02086b7e1f811cb73",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "anatomy.neck",
+      "baselineSha256": "a8d895b9d822b776149a39bde70308161ad9ec8206f496ed19dc956555ca610b",
+      "candidateSha256": "a8d895b9d822b776149a39bde70308161ad9ec8206f496ed19dc956555ca610b",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "d553ee0609406176fc2f112c79cba8ba0b5ce07c4c3578b200ef6cd41024f8f8",
+      "candidateSha256": "d553ee0609406176fc2f112c79cba8ba0b5ce07c4c3578b200ef6cd41024f8f8",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "8ec5762c234e857a54b8f286922a68d8a755bc329204b079b89652344f1df988",
+      "candidateSha256": "8ec5762c234e857a54b8f286922a68d8a755bc329204b079b89652344f1df988",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "part": "anatomy.hands",
+      "baselineSha256": "e40ef466df1809aa60fadffeeb1d7979c440bc8418244fa691b64a7ae2110a2d",
+      "candidateSha256": "e40ef466df1809aa60fadffeeb1d7979c440bc8418244fa691b64a7ae2110a2d",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.back-hair",
+      "baselineSha256": "f704b2c57b9d72cac44c25baa378048c146def08c9d15b63c759a2a2a47aaf7e",
+      "candidateSha256": "f704b2c57b9d72cac44c25baa378048c146def08c9d15b63c759a2a2a47aaf7e",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.body",
+      "baselineSha256": "6fa462cc8879b547e295e8ee9aa9de9eed05c0483cbf473673b3e699c54974fa",
+      "candidateSha256": "6fa462cc8879b547e295e8ee9aa9de9eed05c0483cbf473673b3e699c54974fa",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.shoes",
+      "baselineSha256": "f7cfed28d4f3f56255f2851749fbb109c23fb6b6f084a6c56a2b2da626f4b0f8",
+      "candidateSha256": "f7cfed28d4f3f56255f2851749fbb109c23fb6b6f084a6c56a2b2da626f4b0f8",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.bottom",
+      "baselineSha256": "2e72970b17f9a14ddd834b224778bf24d1e88b2d8b6712af36403724603fa47b",
+      "candidateSha256": "2e72970b17f9a14ddd834b224778bf24d1e88b2d8b6712af36403724603fa47b",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.top",
+      "baselineSha256": "98435c6d869bf7cf24f008b8ab39764d52e08e8b7518a33e0ce713092bb5b1fd",
+      "candidateSha256": "98435c6d869bf7cf24f008b8ab39764d52e08e8b7518a33e0ce713092bb5b1fd",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.face",
+      "baselineSha256": "c3924a2817d973da55a999aaf58a402bc5c7124e8e92f372966c277c80351aa1",
+      "candidateSha256": "c3924a2817d973da55a999aaf58a402bc5c7124e8e92f372966c277c80351aa1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.features",
+      "baselineSha256": "561acdc0909a653950052af8ce45dd5f774271dad29b7ec93468fccf7a013554",
+      "candidateSha256": "561acdc0909a653950052af8ce45dd5f774271dad29b7ec93468fccf7a013554",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.front-hair",
+      "baselineSha256": "aaf9659470a18ea646d15f98771d1a3ab0ac0c760507d072c9c945dc33694b09",
+      "candidateSha256": "aaf9659470a18ea646d15f98771d1a3ab0ac0c760507d072c9c945dc33694b09",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.hands",
+      "baselineSha256": "a35ea4a530929ee7352c3af298becb7e9060df3e64a78e3c9323c3b8c34234a5",
+      "candidateSha256": "a35ea4a530929ee7352c3af298becb7e9060df3e64a78e3c9323c3b8c34234a5",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.prop",
+      "baselineSha256": "b8e9aa508e82d8e95dcf7979bc680a9ecd18d28b57bb5437045d9feb2447d9e8",
+      "candidateSha256": "b8e9aa508e82d8e95dcf7979bc680a9ecd18d28b57bb5437045d9feb2447d9e8",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.fingers",
+      "baselineSha256": "14c05cd0d91677c02ff650c8ebe2209d4787f4a9eb5a47bb32cecad62ed53780",
+      "candidateSha256": "14c05cd0d91677c02ff650c8ebe2209d4787f4a9eb5a47bb32cecad62ed53780",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "ac2c9be96093b5be366b691da3f247837b12a6fed176e0d5f223414567ce17d8",
+      "candidateSha256": "ac2c9be96093b5be366b691da3f247837b12a6fed176e0d5f223414567ce17d8",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "68174472837c26390ac982ace2129be6466f3c734e14ee9a8bfc63eb857d3e75",
+      "candidateSha256": "68174472837c26390ac982ace2129be6466f3c734e14ee9a8bfc63eb857d3e75",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "anatomy.torso",
+      "baselineSha256": "5fa6493a1ceb897cc1cb6d5b837ebe7b982caa2f26ab6242536cfd0e24a2de3a",
+      "candidateSha256": "5fa6493a1ceb897cc1cb6d5b837ebe7b982caa2f26ab6242536cfd0e24a2de3a",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "anatomy.neck",
+      "baselineSha256": "08d90d06a99d902469fc12955e78ae22cc9675c99635a0db60db0564bb175c4b",
+      "candidateSha256": "08d90d06a99d902469fc12955e78ae22cc9675c99635a0db60db0564bb175c4b",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "2839861609981e85d60d1d3d43b52578b05234a91ca019658ef7101fe8149b5e",
+      "candidateSha256": "2839861609981e85d60d1d3d43b52578b05234a91ca019658ef7101fe8149b5e",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "1bcceae50f10b7b73f5eca305e3e8ddc02af86494b07e308b8738f1c89301450",
+      "candidateSha256": "1bcceae50f10b7b73f5eca305e3e8ddc02af86494b07e308b8738f1c89301450",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "part": "anatomy.hands",
+      "baselineSha256": "1c76ac5c1950096a170fb71b09ac0fff0fa16c4cdc72bbcc6b32adcd6d559be3",
+      "candidateSha256": "1c76ac5c1950096a170fb71b09ac0fff0fa16c4cdc72bbcc6b32adcd6d559be3",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.back-hair",
+      "baselineSha256": "34fb36fcf58dc26decca587e59d10251869ccc8554ea3170097f460b1bd36dfe",
+      "candidateSha256": "34fb36fcf58dc26decca587e59d10251869ccc8554ea3170097f460b1bd36dfe",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.body",
+      "baselineSha256": "8a55b47ac562c900e711fabdadc3fc43d91d57f3e3a9f704b6b09e74bafbf56e",
+      "candidateSha256": "8a55b47ac562c900e711fabdadc3fc43d91d57f3e3a9f704b6b09e74bafbf56e",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.shoes",
+      "baselineSha256": "ef4febc584cec0c5491ec8fd114ff10723910284f30d45c9c40558c6bd31e726",
+      "candidateSha256": "ef4febc584cec0c5491ec8fd114ff10723910284f30d45c9c40558c6bd31e726",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.bottom",
+      "baselineSha256": "9247fa6bf94341492f1029f65dfc914bfe3cb6d33f6e3091468d823b054b1a4f",
+      "candidateSha256": "9247fa6bf94341492f1029f65dfc914bfe3cb6d33f6e3091468d823b054b1a4f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.top",
+      "baselineSha256": "3659ddae4ef77a053d92a93405489c5cadfcd7baa388e673630cfc4060b627e7",
+      "candidateSha256": "3659ddae4ef77a053d92a93405489c5cadfcd7baa388e673630cfc4060b627e7",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.face",
+      "baselineSha256": "4dee1b321e9b0678fa9cd575aa518632bab0e6ad8fb437f3852969bd1905d0df",
+      "candidateSha256": "4dee1b321e9b0678fa9cd575aa518632bab0e6ad8fb437f3852969bd1905d0df",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.features",
+      "baselineSha256": "03c90b8bb6148a56e7c88f2d9a8de362837aeaa02b9f4c074869ac7e0bae63b7",
+      "candidateSha256": "03c90b8bb6148a56e7c88f2d9a8de362837aeaa02b9f4c074869ac7e0bae63b7",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.front-hair",
+      "baselineSha256": "c70efb87fca328668e5c23e3903b288402c3d78a5ae89f95fa806063628fab7b",
+      "candidateSha256": "c70efb87fca328668e5c23e3903b288402c3d78a5ae89f95fa806063628fab7b",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.hands",
+      "baselineSha256": "cbd04122b25dce2c6756b2363f01438ef177858fc1454d84cb2461b64f44f251",
+      "candidateSha256": "cbd04122b25dce2c6756b2363f01438ef177858fc1454d84cb2461b64f44f251",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.prop",
+      "baselineSha256": "59d50370c32d276879a8ca438e168e8956945eb7f6722904ceae5a6d1d88e172",
+      "candidateSha256": "59d50370c32d276879a8ca438e168e8956945eb7f6722904ceae5a6d1d88e172",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.fingers",
+      "baselineSha256": "2d7699895a7eb0fd701857dc5d5b7c6b8da00e04f5a1f559f4e6a1eddbc53ae8",
+      "candidateSha256": "2d7699895a7eb0fd701857dc5d5b7c6b8da00e04f5a1f559f4e6a1eddbc53ae8",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "f8d52107aa5d7fae6d017e37319c8605feb881c16c57f444706968ad5560acd5",
+      "candidateSha256": "f8d52107aa5d7fae6d017e37319c8605feb881c16c57f444706968ad5560acd5",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "1a45ff13ac18b34b0680929fee8a4e3ae21ab657354587909dff77745e1af525",
+      "candidateSha256": "1a45ff13ac18b34b0680929fee8a4e3ae21ab657354587909dff77745e1af525",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "anatomy.torso",
+      "baselineSha256": "7f2d691a321924333933fd82cb64dd060230ee82e63111ac4d3a9a034ba214c3",
+      "candidateSha256": "7f2d691a321924333933fd82cb64dd060230ee82e63111ac4d3a9a034ba214c3",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "anatomy.neck",
+      "baselineSha256": "f7ce094119d3babdd3e674dc737d88b07673acaae1848ea4144a55948231b3fa",
+      "candidateSha256": "f7ce094119d3babdd3e674dc737d88b07673acaae1848ea4144a55948231b3fa",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "48e5c2fe9750835e4ca6f8b41fe6a0911dad083cabac8043c31c81054aad7792",
+      "candidateSha256": "48e5c2fe9750835e4ca6f8b41fe6a0911dad083cabac8043c31c81054aad7792",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "f89e385bebd1bc1d7edbbcf1cc7aa73d8f90933b5a1d961ebfc3f239b015b3ae",
+      "candidateSha256": "f89e385bebd1bc1d7edbbcf1cc7aa73d8f90933b5a1d961ebfc3f239b015b3ae",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "part": "anatomy.hands",
+      "baselineSha256": "4fc0a4d565d5a273fb5682bb5def2e504691cb3f6b70b3bf3d50f926937457f1",
+      "candidateSha256": "4fc0a4d565d5a273fb5682bb5def2e504691cb3f6b70b3bf3d50f926937457f1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.back-hair",
+      "baselineSha256": "2dbe8a5b59e3084f8d037703a42ff45953766670b28bab1a3451d47c6bd1f789",
+      "candidateSha256": "2dbe8a5b59e3084f8d037703a42ff45953766670b28bab1a3451d47c6bd1f789",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.body",
+      "baselineSha256": "214a839225f6121cec96e65db263c2256cf67e465a1688a68e18a01299537753",
+      "candidateSha256": "214a839225f6121cec96e65db263c2256cf67e465a1688a68e18a01299537753",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.shoes",
+      "baselineSha256": "1aced593f602cae81fdf94a4ff8f6f2188f7e23cd88b7c94f80a4e144c9fb965",
+      "candidateSha256": "1aced593f602cae81fdf94a4ff8f6f2188f7e23cd88b7c94f80a4e144c9fb965",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.bottom",
+      "baselineSha256": "ff939657aad50ddeefff486ec359476b7e3e4833e4b59f28f0a063915fddc3d0",
+      "candidateSha256": "ff939657aad50ddeefff486ec359476b7e3e4833e4b59f28f0a063915fddc3d0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.top",
+      "baselineSha256": "a96648ac94af2c6640fc2260b7e915335508db7d9b852ae8ca51dd5cdb648a65",
+      "candidateSha256": "a96648ac94af2c6640fc2260b7e915335508db7d9b852ae8ca51dd5cdb648a65",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.face",
+      "baselineSha256": "cc23552e239a92e2e755640cb482847ef020c513ab3b4f025793dd9d678a9529",
+      "candidateSha256": "cc23552e239a92e2e755640cb482847ef020c513ab3b4f025793dd9d678a9529",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.features",
+      "baselineSha256": "f50f9664e7e2894c99d3b30a9ff194b52bb5a036ab037dd91191c1c5150a7537",
+      "candidateSha256": "f50f9664e7e2894c99d3b30a9ff194b52bb5a036ab037dd91191c1c5150a7537",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.front-hair",
+      "baselineSha256": "f4cacec762cedcac5b406da90ac8eb77fa483bb4c2004e29dcfb0ff87ad3f538",
+      "candidateSha256": "f4cacec762cedcac5b406da90ac8eb77fa483bb4c2004e29dcfb0ff87ad3f538",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.hands",
+      "baselineSha256": "d0832f49595cddd8fde6310ef23b2ebe9bfd6c8db6cafe89db466d497913cced",
+      "candidateSha256": "d0832f49595cddd8fde6310ef23b2ebe9bfd6c8db6cafe89db466d497913cced",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.prop",
+      "baselineSha256": "c53ca9068d9cec946c23f2fe004dd188b748b1a0a67a9cc1610e268e88a7242e",
+      "candidateSha256": "c53ca9068d9cec946c23f2fe004dd188b748b1a0a67a9cc1610e268e88a7242e",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.fingers",
+      "baselineSha256": "f0e3f4fad6661118e6bcaf707ad4b95137fa066579a7bc5a5da5281e92f4431c",
+      "candidateSha256": "f0e3f4fad6661118e6bcaf707ad4b95137fa066579a7bc5a5da5281e92f4431c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "4162de251ec2999370032dabf3799ffca07370ad15d70ec1e0c25d72474857d9",
+      "candidateSha256": "4162de251ec2999370032dabf3799ffca07370ad15d70ec1e0c25d72474857d9",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "c63b8fe0e69a7d80b502cd636351dcc5d57fcc85fc9fc734ebf5e077c32ddd76",
+      "candidateSha256": "c63b8fe0e69a7d80b502cd636351dcc5d57fcc85fc9fc734ebf5e077c32ddd76",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "anatomy.torso",
+      "baselineSha256": "9214aff1fac570df152af97eec684a34cd665f67b0d4f5ffb346996c51123bf2",
+      "candidateSha256": "9214aff1fac570df152af97eec684a34cd665f67b0d4f5ffb346996c51123bf2",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "anatomy.neck",
+      "baselineSha256": "4c3f28080422a2c8c6c4794470cb75594f036bcb8dfc76b1e09c9fc91e44686a",
+      "candidateSha256": "4c3f28080422a2c8c6c4794470cb75594f036bcb8dfc76b1e09c9fc91e44686a",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "a1779abb993b7dce853c90e9b495c627f14ed4053b63723f1cdf2fe4e3f31f53",
+      "candidateSha256": "a1779abb993b7dce853c90e9b495c627f14ed4053b63723f1cdf2fe4e3f31f53",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "a2126516f1c6d2269b2f823556fefb2056910bb160774396e5e304f7a38c27a5",
+      "candidateSha256": "a2126516f1c6d2269b2f823556fefb2056910bb160774396e5e304f7a38c27a5",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "part": "anatomy.hands",
+      "baselineSha256": "b993851dd2034996e114cd0a39009c7fa505fceac8cb05b64cd608fbfdc97465",
+      "candidateSha256": "b993851dd2034996e114cd0a39009c7fa505fceac8cb05b64cd608fbfdc97465",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.back-hair",
+      "baselineSha256": "405ae5e5f33ed00d60e2e94f69962fae86a7bbe92245e94fff5737f160ee07b6",
+      "candidateSha256": "405ae5e5f33ed00d60e2e94f69962fae86a7bbe92245e94fff5737f160ee07b6",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.body",
+      "baselineSha256": "d6ee345f8f3f6881bebcda436e33fd4f9fa836b019ed197a41a5cdb2a48ed6f6",
+      "candidateSha256": "d6ee345f8f3f6881bebcda436e33fd4f9fa836b019ed197a41a5cdb2a48ed6f6",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.shoes",
+      "baselineSha256": "1dc8318329741b1ec5ca4d80610424ba98b44e28b43c655740c6d37363c6db4f",
+      "candidateSha256": "1dc8318329741b1ec5ca4d80610424ba98b44e28b43c655740c6d37363c6db4f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.bottom",
+      "baselineSha256": "b0956ef09ab6c4a67273b6f598e5ee6d4448eff0674845e13902e0d5167c17f0",
+      "candidateSha256": "b0956ef09ab6c4a67273b6f598e5ee6d4448eff0674845e13902e0d5167c17f0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.top",
+      "baselineSha256": "657f92267591b4f8a03b93590a7a54a322b220314430408c3b966fbabd45f0d4",
+      "candidateSha256": "657f92267591b4f8a03b93590a7a54a322b220314430408c3b966fbabd45f0d4",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.face",
+      "baselineSha256": "485c86c7d09942e203e057e0533038e1232095674f439cb350288d473f9f5838",
+      "candidateSha256": "485c86c7d09942e203e057e0533038e1232095674f439cb350288d473f9f5838",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.features",
+      "baselineSha256": "ba5512998578c7306d01087e341db083f5db3b73a582798be24b83e808b23891",
+      "candidateSha256": "ba5512998578c7306d01087e341db083f5db3b73a582798be24b83e808b23891",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.front-hair",
+      "baselineSha256": "7934fff329d6424235e899044d12d66c42998842ef7e30278de835dd96d4cc67",
+      "candidateSha256": "7934fff329d6424235e899044d12d66c42998842ef7e30278de835dd96d4cc67",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.hands",
+      "baselineSha256": "c8548d4f6292c9f1bbb54f0aee9040963f09487415e2a55c106b34aeb7bd950b",
+      "candidateSha256": "c8548d4f6292c9f1bbb54f0aee9040963f09487415e2a55c106b34aeb7bd950b",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.prop",
+      "baselineSha256": "9256247cf2bc5923892e3ed1c58881d848892fee4530fabfa615cc434c113e7c",
+      "candidateSha256": "9256247cf2bc5923892e3ed1c58881d848892fee4530fabfa615cc434c113e7c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.fingers",
+      "baselineSha256": "89bb4676be27193df7cf1ff118588d59d8cf39bc5d3a0909255652d2cbbed923",
+      "candidateSha256": "89bb4676be27193df7cf1ff118588d59d8cf39bc5d3a0909255652d2cbbed923",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "80d2a9d10cfc5939456f2cb6e70b2343b289c3ab0f343b75862845ddb58c2359",
+      "candidateSha256": "80d2a9d10cfc5939456f2cb6e70b2343b289c3ab0f343b75862845ddb58c2359",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "d6459a2ed6767a0f2598699bfc2bcb0ce36cb2e1efab90df7ade86627c976346",
+      "candidateSha256": "d6459a2ed6767a0f2598699bfc2bcb0ce36cb2e1efab90df7ade86627c976346",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "anatomy.torso",
+      "baselineSha256": "9fe5f5156a31f500adb624d501fc1eb2890d9c60e10c97b377e84f40b4718342",
+      "candidateSha256": "9fe5f5156a31f500adb624d501fc1eb2890d9c60e10c97b377e84f40b4718342",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "anatomy.neck",
+      "baselineSha256": "6d1649dea0e0761dddca17950e51ee3a43832a34b63e8e3e9b5731c7eb69cc31",
+      "candidateSha256": "6d1649dea0e0761dddca17950e51ee3a43832a34b63e8e3e9b5731c7eb69cc31",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "a541e0907da1233535624b0927ff20ec9996effe4c191f04cddc50a97efa9b62",
+      "candidateSha256": "a541e0907da1233535624b0927ff20ec9996effe4c191f04cddc50a97efa9b62",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "a3467df45d043fd80cf4353db082bf319e22151fa4d6262329de60dfcf436d66",
+      "candidateSha256": "a3467df45d043fd80cf4353db082bf319e22151fa4d6262329de60dfcf436d66",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "part": "anatomy.hands",
+      "baselineSha256": "db3132702df35e1a4698dc724b277aeb652557a8fdf8d8d5689472ec9c3d9912",
+      "candidateSha256": "db3132702df35e1a4698dc724b277aeb652557a8fdf8d8d5689472ec9c3d9912",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.back-hair",
+      "baselineSha256": "f5acdf52e48ec6c8a64e1190ab41772a9f8d9213df39bb34183135e510c3f615",
+      "candidateSha256": "f5acdf52e48ec6c8a64e1190ab41772a9f8d9213df39bb34183135e510c3f615",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.body",
+      "baselineSha256": "040f2c2acdb51f4b202cc9076fe204dcd738887dcf4d292df4a56c9ee251d69a",
+      "candidateSha256": "040f2c2acdb51f4b202cc9076fe204dcd738887dcf4d292df4a56c9ee251d69a",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.shoes",
+      "baselineSha256": "7314b50fcba9a9fb66205be5cd12e632ae18e559da038d14c4d51d9d45be75b3",
+      "candidateSha256": "7314b50fcba9a9fb66205be5cd12e632ae18e559da038d14c4d51d9d45be75b3",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.bottom",
+      "baselineSha256": "cabe392dd217b74d2564044d98592bc32af4860af1e00467aab803f5960eeb36",
+      "candidateSha256": "cabe392dd217b74d2564044d98592bc32af4860af1e00467aab803f5960eeb36",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.top",
+      "baselineSha256": "b6291d8842c445ddaf6efa772b2c121a46782b077f7491b200c417a247979d63",
+      "candidateSha256": "b6291d8842c445ddaf6efa772b2c121a46782b077f7491b200c417a247979d63",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.face",
+      "baselineSha256": "9c9c4c6e6e59a9f2c5150e01acd382cecc01851ccbb0b83af7c966953471af45",
+      "candidateSha256": "9c9c4c6e6e59a9f2c5150e01acd382cecc01851ccbb0b83af7c966953471af45",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.features",
+      "baselineSha256": "c13704c2ffb05ac20fcd7abe500ac70068c5971810332ddf5a55acd020013b54",
+      "candidateSha256": "c13704c2ffb05ac20fcd7abe500ac70068c5971810332ddf5a55acd020013b54",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.front-hair",
+      "baselineSha256": "383437b709eb319a52b8b74fe61ca7b58dd6d4abe2703147d4266beb5574af0b",
+      "candidateSha256": "383437b709eb319a52b8b74fe61ca7b58dd6d4abe2703147d4266beb5574af0b",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.hands",
+      "baselineSha256": "7b59832d0c3a552afed72cbcedb893ce62fa2454a76d85a17095e0cc5275cc16",
+      "candidateSha256": "7b59832d0c3a552afed72cbcedb893ce62fa2454a76d85a17095e0cc5275cc16",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.prop",
+      "baselineSha256": "6a1b045db187cf1ccc2a30b5d0fe014a620f8cdcd73fb444a23e954ebc732917",
+      "candidateSha256": "6a1b045db187cf1ccc2a30b5d0fe014a620f8cdcd73fb444a23e954ebc732917",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.fingers",
+      "baselineSha256": "43c8a985aea0b8af552db377b408341b3b972972987faae7a42faeb6c4f71793",
+      "candidateSha256": "43c8a985aea0b8af552db377b408341b3b972972987faae7a42faeb6c4f71793",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "eb9a12c40182c55f48b8cda60cb191f87e14f0191f88faf8aa1935ea2af5048e",
+      "candidateSha256": "eb9a12c40182c55f48b8cda60cb191f87e14f0191f88faf8aa1935ea2af5048e",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "717088645892a98434f3eb7ae2d78dd5d6079d667c8d085a1cc8f5ba59965d0f",
+      "candidateSha256": "717088645892a98434f3eb7ae2d78dd5d6079d667c8d085a1cc8f5ba59965d0f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "anatomy.torso",
+      "baselineSha256": "872fc2ef312821f54f599aa2105de973f55b0f9245b16309bd28e895c0d22cbc",
+      "candidateSha256": "872fc2ef312821f54f599aa2105de973f55b0f9245b16309bd28e895c0d22cbc",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "anatomy.neck",
+      "baselineSha256": "554b4e833f22b586e1dacdcb1309cb4890adf3465e13fa14129a6670e7b9cbfb",
+      "candidateSha256": "554b4e833f22b586e1dacdcb1309cb4890adf3465e13fa14129a6670e7b9cbfb",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "4f3bc9c6664e7b0deebac91ed5cadf394f8de8f933c6ceb22155239204fedc2c",
+      "candidateSha256": "4f3bc9c6664e7b0deebac91ed5cadf394f8de8f933c6ceb22155239204fedc2c",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "e483ecb125d11d6ab8e041606c945aeb171c0bc9cc513043fcd6d3ddd4a846d9",
+      "candidateSha256": "e483ecb125d11d6ab8e041606c945aeb171c0bc9cc513043fcd6d3ddd4a846d9",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "part": "anatomy.hands",
+      "baselineSha256": "aca2786dfdfcbcf463e2ae5fb0c3a83a2936c88fee74a72d62a42c2d46174b0f",
+      "candidateSha256": "aca2786dfdfcbcf463e2ae5fb0c3a83a2936c88fee74a72d62a42c2d46174b0f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.back",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.back-hair",
+      "baselineSha256": "6a7bb2968f7c7f03dbde12c95bb0ea7ffbb3fe10df1160d60a30c177a3126524",
+      "candidateSha256": "6a7bb2968f7c7f03dbde12c95bb0ea7ffbb3fe10df1160d60a30c177a3126524",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.body",
+      "baselineSha256": "ece77b1b7b9318a88d039b0e0f088dced81ac85fd62c1d5119ace531c11efa33",
+      "candidateSha256": "ece77b1b7b9318a88d039b0e0f088dced81ac85fd62c1d5119ace531c11efa33",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.shoes",
+      "baselineSha256": "a713dc8d715211c6c022f10e4019922438b4c360754da377bf0e7c82b9f0d6ef",
+      "candidateSha256": "a713dc8d715211c6c022f10e4019922438b4c360754da377bf0e7c82b9f0d6ef",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.bottom",
+      "baselineSha256": "049552658deea5e638bd73e1793324d72e25d419af856090d15eb4c49b942eb0",
+      "candidateSha256": "049552658deea5e638bd73e1793324d72e25d419af856090d15eb4c49b942eb0",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.top",
+      "baselineSha256": "33f9a21ba4742c7af0c1a1f5df390a66801ac1ca8b261b5a910aa5f96b1a0ab9",
+      "candidateSha256": "33f9a21ba4742c7af0c1a1f5df390a66801ac1ca8b261b5a910aa5f96b1a0ab9",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.face",
+      "baselineSha256": "1c9a3826902d1e424e0b4d5d80a8243be2d7698dd00e002f91d65804b00b442a",
+      "candidateSha256": "1c9a3826902d1e424e0b4d5d80a8243be2d7698dd00e002f91d65804b00b442a",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.features",
+      "baselineSha256": "3d871b55c864b5de7b5a3eb0814e7b69e858d689484d2c1193a94b9f1614d546",
+      "candidateSha256": "3d871b55c864b5de7b5a3eb0814e7b69e858d689484d2c1193a94b9f1614d546",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.front-hair",
+      "baselineSha256": "1432089b42f5d5f0d8380215e28f7219a9196f616171918ae32a1183d933fb05",
+      "candidateSha256": "1432089b42f5d5f0d8380215e28f7219a9196f616171918ae32a1183d933fb05",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.headwear",
+      "baselineSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "candidateSha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.hands",
+      "baselineSha256": "d6b285e9a98e313758e970146457f6b5371a9f4e905c9db26c13be1ee97a36cd",
+      "candidateSha256": "d6b285e9a98e313758e970146457f6b5371a9f4e905c9db26c13be1ee97a36cd",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.prop",
+      "baselineSha256": "6d041190cb5c16418fa3ab122c4b1c5a7e6e0f863f2abcd2e557d04a6cb87f47",
+      "candidateSha256": "6d041190cb5c16418fa3ab122c4b1c5a7e6e0f863f2abcd2e557d04a6cb87f47",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.fingers",
+      "baselineSha256": "a370693fcdbb3d809ae886f4f0280b87f3490ee88f93b315c4dff59b84665993",
+      "candidateSha256": "a370693fcdbb3d809ae886f4f0280b87f3490ee88f93b315c4dff59b84665993",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "layers.effect",
+      "baselineSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "candidateSha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "anatomy.rear-leg",
+      "baselineSha256": "8043d2fa18a9e40c1d15d2dec8cdc942788f0f01afcf3c7a1002849708386386",
+      "candidateSha256": "8043d2fa18a9e40c1d15d2dec8cdc942788f0f01afcf3c7a1002849708386386",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "anatomy.front-leg",
+      "baselineSha256": "a86a932d5c56a0d36c864d15fc479acc77bb7e41c7413efb0300672dacf5fc57",
+      "candidateSha256": "a86a932d5c56a0d36c864d15fc479acc77bb7e41c7413efb0300672dacf5fc57",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "anatomy.torso",
+      "baselineSha256": "27201c2a030e04d775256cad2f429d5092832850a044819b6636598e9d38b5d6",
+      "candidateSha256": "27201c2a030e04d775256cad2f429d5092832850a044819b6636598e9d38b5d6",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "anatomy.neck",
+      "baselineSha256": "99a62ed4013982c037c30b0b0e54c3d35ef7fc60fdaa3a4f9204ad7226b25304",
+      "candidateSha256": "99a62ed4013982c037c30b0b0e54c3d35ef7fc60fdaa3a4f9204ad7226b25304",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "anatomy.left-arm",
+      "baselineSha256": "5ebb800e09f9f2c4997e9761f2852495d5da8030a968ffaeaefc0eb1d613029f",
+      "candidateSha256": "5ebb800e09f9f2c4997e9761f2852495d5da8030a968ffaeaefc0eb1d613029f",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "anatomy.right-arm",
+      "baselineSha256": "cb510eb0362e9ab8a181b7a338fb352f7c0989a74167f5662c9a140ead261e84",
+      "candidateSha256": "cb510eb0362e9ab8a181b7a338fb352f7c0989a74167f5662c9a140ead261e84",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "part": "anatomy.hands",
+      "baselineSha256": "5fcf27cc7eea5158eb812b1b57b79b6ecef6a86bbf09d0917f09a3734fd1156d",
+      "candidateSha256": "5fcf27cc7eea5158eb812b1b57b79b6ecef6a86bbf09d0917f09a3734fd1156d",
+      "unchanged": true
+    }
+  ],
+  "bindings": [
+    {
+      "pose": "native-body-1",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-2",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-3",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-4",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-5",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-6",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-7",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-8",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-9",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-10",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-11",
+      "unchanged": true
+    },
+    {
+      "pose": "native-body-12",
+      "unchanged": true
+    }
+  ],
+  "fixedR34Cases": [
+    {
+      "id": "claude--r34--pair-body_top--n1",
+      "selection": {
+        "back": "none",
+        "back-hair": 14,
+        "body": "ai",
+        "shoes": 4,
+        "bottom": 12,
+        "top": "ai",
+        "face": 14,
+        "features": 14,
+        "front-hair": 14,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 6,
+        "body.front-leg": 6,
+        "body.torso": 6,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-3",
+        "__targetGeometryHash": "d0702f79fafa63fec5dba716a5aab368b746d5e2628364fbaa9dd11015d59122",
+        "__context": 0
+      },
+      "file": "claude--r34--pair-body_top--n1.png",
+      "baselinePngSha256": "8988b50ecf3eb22bcdf895e88afb18b06335ff9f01806daae937624488439530",
+      "currentPngSha256": "8988b50ecf3eb22bcdf895e88afb18b06335ff9f01806daae937624488439530",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n15.svg",
+          "ai": false,
+          "sha256": "62eedd284d41d659a43d738934c81648312cac293a261548c665aa7b00a225b1"
+        },
+        {
+          "key": "body",
+          "src": "/__working/claude/compatibility/native-body-3/parts/body.svg",
+          "ai": true,
+          "sha256": "3a35eded828d45bbf55ec9eb003d740a5220622976e6d5512962000462f60d3d"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1013420-415.svg",
+          "ai": false,
+          "transform": "translate(6 -9) rotate(4 0 0)",
+          "sha256": "cb5d947e3d2970952f1112ef0bc549697c11b526317e641d7b714045304bf55f"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1013420-418.svg",
+          "ai": false,
+          "transform": "translate(14 2) rotate(-4 0 0)",
+          "sha256": "90e37bc51f77eb9963aab1277bd1857fbb958feb027c34e087f9c82a12dc1d1a"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n13.svg",
+          "ai": false,
+          "sha256": "d4d1cd8e50ab035c0feadd6c50455564daabbd0d7fb62481034d96bcca495f22"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-3/parts/top.svg",
+          "ai": true,
+          "sha256": "2ff0ac620d8a3940465a2671e89b42bdeafe71d04a51dafeafeac8d5d71005eb"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n15.svg",
+          "ai": false,
+          "sha256": "fab0ce5a0b58ce47775b3725678e13b3f74ea7412149ce63a04fa4d2b5e01b6a"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n15.svg",
+          "ai": false,
+          "sha256": "031ad40752e60d07c609846278fb6c9c30072c3ff98ddf8c9beff7b5d646c6b8"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n15.svg",
+          "ai": false,
+          "sha256": "b548a58b234b152cc80465c665c249edb2ba4f5f2ba4a6000870eb9bf8add52e"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-body_top--n2",
+      "selection": {
+        "back": "none",
+        "back-hair": 8,
+        "body": "ai",
+        "shoes": 5,
+        "bottom": 7,
+        "top": "ai",
+        "face": 1,
+        "features": 1,
+        "front-hair": 8,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 5,
+        "body.front-leg": 5,
+        "body.torso": 5,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-2",
+        "__targetGeometryHash": "0b51f356d9b04195e031054983b2ad335784b5c6cee1da5d00eaf34fb29b13cc",
+        "__context": 1
+      },
+      "file": "claude--r34--pair-body_top--n2.png",
+      "baselinePngSha256": "cf03622bff4c04591fb2099d6891f4665107fb57159a7833c1546a881efe8530",
+      "currentPngSha256": "cf03622bff4c04591fb2099d6891f4665107fb57159a7833c1546a881efe8530",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n9.svg",
+          "ai": false,
+          "sha256": "2bb6abf6ab26cf72c668a4187029e887cec6bff16821bab533bf4cb932db8d00"
+        },
+        {
+          "key": "body",
+          "src": "/__working/claude/compatibility/native-body-2/parts/body.svg",
+          "ai": true,
+          "sha256": "b75a1ed099157c08a8604f55d85d76a22f9e9c4ae5a3f7133fab262302f9e86c"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1016352-415.svg",
+          "ai": false,
+          "transform": "translate(3 -2) rotate(1 0 0)",
+          "sha256": "01718a1f571c3b2a624e3dca99330dce335cdd4332f67a7465266bc57e808143"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1016352-418.svg",
+          "ai": false,
+          "transform": "translate(8 1) rotate(-1 0 0)",
+          "sha256": "8d9b93145cc02a0300e68298fe2ecbedb75f602c53ee773fc8816b4b8d469d41"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n8.svg",
+          "ai": false,
+          "sha256": "f7b9368ca36111cb2de2101a6e4171355e5bbf2a27d0c30c29db8ae77424b9c6"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-2/parts/top.svg",
+          "ai": true,
+          "sha256": "48dcb660c8f92ebb4eb65dc718840ee6c47e3534014c305562fc0d04dddbd60b"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n2.svg",
+          "ai": false,
+          "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n2.svg",
+          "ai": false,
+          "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n9.svg",
+          "ai": false,
+          "sha256": "8a16e2f6e088d469754863ad52bc4abc9f3e97aed74ba3ec87cbbded8c8939f1"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-body_top--n3",
+      "selection": {
+        "back": "none",
+        "back-hair": 13,
+        "body": "ai",
+        "shoes": 7,
+        "bottom": 10,
+        "top": "ai",
+        "face": 3,
+        "features": 3,
+        "front-hair": 13,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 8,
+        "body.front-leg": 8,
+        "body.torso": 8,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-5",
+        "__targetGeometryHash": "a024af4bcc67191ff5a0b1738726276bc3d8770b0e0cdb0f3c0b398c80859826",
+        "__context": 2
+      },
+      "file": "claude--r34--pair-body_top--n3.png",
+      "baselinePngSha256": "35c70922225d4ca513a6a3fc4f5418a014ddea1cf5c612713e5e98cc3cc07d18",
+      "currentPngSha256": "35c70922225d4ca513a6a3fc4f5418a014ddea1cf5c612713e5e98cc3cc07d18",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n14.svg",
+          "ai": false,
+          "sha256": "9748e201766eb90a78aa25e1d8d92fbac5dfdce4c5160a52947dbe34db15f561"
+        },
+        {
+          "key": "body",
+          "src": "/__working/claude/compatibility/native-body-5/parts/body.svg",
+          "ai": true,
+          "sha256": "cc17f5722f6192a9653f8cda8af7ed446fb0e449b7caecc9319e6be86f3cd80c"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1017890-415.svg",
+          "ai": false,
+          "transform": "translate(-2 -1) rotate(0 0 0)",
+          "sha256": "2a1d93a7f6e9be85b80e38f990879ae0b44ab660022d077063759e2f4c6cd6ad"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1017890-418.svg",
+          "ai": false,
+          "transform": "translate(15 0) rotate(0 0 0)",
+          "sha256": "3aff83252be14a719a063bf6aae456e02d3d2679079a19ecc5cc4a7133e3a7cb"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n11.svg",
+          "ai": false,
+          "sha256": "42a6dbb46fbf2cb4cfe723166232fcd4da7b557f1103490704e3492c4af17f54"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-5/parts/top.svg",
+          "ai": true,
+          "sha256": "4869a9a2c98faf5dc7b7ea25964a86a57dee9d7f81385d2872134819cb2f401d"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n4.svg",
+          "ai": false,
+          "sha256": "70f0847203c5390e0d1793dcaba5af897b47d4d820f6d897ceabe33aabfdce00"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n4.svg",
+          "ai": false,
+          "sha256": "c05f7cc638cc3aeaf8c74543a7a73f8b6af1cdbf455cf9cb432d2008d73769e5"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n14.svg",
+          "ai": false,
+          "sha256": "fe5d2b419583d2567f798d16b772fd858067d38fd937fab1a2e250043b369936"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-body_top--n4",
+      "selection": {
+        "back": "none",
+        "back-hair": 6,
+        "body": "ai",
+        "shoes": 10,
+        "bottom": 5,
+        "top": "ai",
+        "face": 2,
+        "features": 2,
+        "front-hair": 6,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 7,
+        "body.front-leg": 7,
+        "body.torso": 7,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-4",
+        "__targetGeometryHash": "ee0328cbc8c4ff4127bf9ee3c986d8927bde61549939037e116f8a99a21ba346",
+        "__context": 3
+      },
+      "file": "claude--r34--pair-body_top--n4.png",
+      "baselinePngSha256": "11c00e2b84bcc8373847a8715df669a2a0dd5aacaed288d3ee27f76afb3633b0",
+      "currentPngSha256": "11c00e2b84bcc8373847a8715df669a2a0dd5aacaed288d3ee27f76afb3633b0",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n7.svg",
+          "ai": false,
+          "sha256": "e34a599d19b3c5fbb89947521b0c0c5c2eeb8ba90ee93cf4d531b0a96b0920d7"
+        },
+        {
+          "key": "body",
+          "src": "/__working/claude/compatibility/native-body-4/parts/body.svg",
+          "ai": true,
+          "sha256": "59e25184026ff7af07954ca1182a2b555620c839929fcaf7993558131e532465"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1022433-415.svg",
+          "ai": false,
+          "transform": "translate(3 -4) rotate(1 0 0)",
+          "sha256": "b8e268dd452573e13bd808636344211e7a3dfdb6e55d7424ca27292f79fbdcd0"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1022433-418.svg",
+          "ai": false,
+          "transform": "translate(-4 8) rotate(-9 0 0)",
+          "sha256": "ed609799931415eb35d484e4d0aebb99526e584204436d55d1f03ed20ca2c209"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n6.svg",
+          "ai": false,
+          "sha256": "03818960ec89f18cae67f9816a5123107137443ed123931a625fb95d88da3cb4"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-4/parts/top.svg",
+          "ai": true,
+          "sha256": "0ddb9651257734cc5d8bf7304f0d2c8ac19a9fbcaf752004940577e9924aeffc"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n3.svg",
+          "ai": false,
+          "sha256": "264df2a09e04cca7905f3d9c0e9c20911f04aceaacbe495de0eb3865a5b6ed22"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n3.svg",
+          "ai": false,
+          "sha256": "70e1bb3d3c8165c39dbffbc29866921d682817f6ca74d5ae901e8942a8e91a3d"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n7.svg",
+          "ai": false,
+          "sha256": "1e613953f6712cd43c74f4b714735df41ab54e73825989b3cfd013e2587bc5c2"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-body_top--n5",
+      "selection": {
+        "back": "none",
+        "back-hair": 4,
+        "body": "ai",
+        "shoes": 1,
+        "bottom": 2,
+        "top": "ai",
+        "face": 0,
+        "features": 0,
+        "front-hair": 4,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 10,
+        "body.front-leg": 10,
+        "body.torso": 10,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-7",
+        "__targetGeometryHash": "89ff0888b18eb4114ee5a9708dea449b61ee81841952405eddc3b298181a9ed1",
+        "__context": 4
+      },
+      "file": "claude--r34--pair-body_top--n5.png",
+      "baselinePngSha256": "bab2f555cef5bf3cbf4ac0b0827eacaef77e60c1414018b308091a52bd7c61a6",
+      "currentPngSha256": "bab2f555cef5bf3cbf4ac0b0827eacaef77e60c1414018b308091a52bd7c61a6",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n5.svg",
+          "ai": false,
+          "sha256": "598073a757e64b3b273e0fd1abfb6ba69988ac2719ce09a9335e9f11199c1646"
+        },
+        {
+          "key": "body",
+          "src": "/__working/claude/compatibility/native-body-7/parts/body.svg",
+          "ai": true,
+          "sha256": "6fa462cc8879b547e295e8ee9aa9de9eed05c0483cbf473673b3e699c54974fa"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1005950-415.svg",
+          "ai": false,
+          "transform": "translate(18 -18) rotate(12 0 0)",
+          "sha256": "c094230fa2ee1bf633a170c1c4af46cf3018a5a9a34c27b8dfd82508e0bf2801"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1005950-418.svg",
+          "ai": false,
+          "transform": "translate(-42 37) rotate(-28 0 0)",
+          "sha256": "c7192c0d3d610a6abf45d21499124fd0ef44259193dac9df00035e588bf44186"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n3.svg",
+          "ai": false,
+          "sha256": "1b1ec04a0dda29c3acc3642406ba7f97e40140ce0b5a485dae8c1bfdbac98c86"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-7/parts/top.svg",
+          "ai": true,
+          "sha256": "98435c6d869bf7cf24f008b8ab39764d52e08e8b7518a33e0ce713092bb5b1fd"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n1.svg",
+          "ai": false,
+          "sha256": "b20b50189b2784f9e4101bbf71ba37970ac14ea724e96e68769f547175f01f36"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n1.svg",
+          "ai": false,
+          "sha256": "dc309eed6d85b1b968451e30192f63a5ff142c546b490aa4f48c48ccd2c96e8d"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n5.svg",
+          "ai": false,
+          "sha256": "91b99b90f8506d8759664aa8d3973bb703a534d5bce61760f65e7591c4f9b41b"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-top_bottom--n1",
+      "selection": {
+        "back": "none",
+        "back-hair": 14,
+        "body": 2,
+        "shoes": 4,
+        "bottom": "ai",
+        "top": "ai",
+        "face": 14,
+        "features": 14,
+        "front-hair": 14,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 6,
+        "body.front-leg": 6,
+        "body.torso": 6,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-3",
+        "__targetGeometryHash": "d0702f79fafa63fec5dba716a5aab368b746d5e2628364fbaa9dd11015d59122",
+        "__context": 0
+      },
+      "file": "claude--r34--pair-top_bottom--n1.png",
+      "baselinePngSha256": "b0deecf956c2d3b643b65b2f416c3ca2d8ee85d9f2b4579a7e7a4c7e094e9bf8",
+      "currentPngSha256": "b0deecf956c2d3b643b65b2f416c3ca2d8ee85d9f2b4579a7e7a4c7e094e9bf8",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n15.svg",
+          "ai": false,
+          "sha256": "62eedd284d41d659a43d738934c81648312cac293a261548c665aa7b00a225b1"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n3.svg",
+          "ai": false,
+          "sha256": "5f6dab95fff3e554b1388c34b29989445116f99b6b50e179e35b7c0714af452b"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1013420-415.svg",
+          "ai": false,
+          "transform": "translate(6 -9) rotate(4 0 0)",
+          "sha256": "cb5d947e3d2970952f1112ef0bc549697c11b526317e641d7b714045304bf55f"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1013420-418.svg",
+          "ai": false,
+          "transform": "translate(14 2) rotate(-4 0 0)",
+          "sha256": "90e37bc51f77eb9963aab1277bd1857fbb958feb027c34e087f9c82a12dc1d1a"
+        },
+        {
+          "key": "bottom",
+          "src": "/__working/claude/compatibility/native-body-3/parts/bottom.svg",
+          "ai": true,
+          "sha256": "792826dfe331fcc8272660ccae979123319ca31f9757be6014b2dc3842d527e5"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-3/parts/top.svg",
+          "ai": true,
+          "sha256": "2ff0ac620d8a3940465a2671e89b42bdeafe71d04a51dafeafeac8d5d71005eb"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n15.svg",
+          "ai": false,
+          "sha256": "fab0ce5a0b58ce47775b3725678e13b3f74ea7412149ce63a04fa4d2b5e01b6a"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n15.svg",
+          "ai": false,
+          "sha256": "031ad40752e60d07c609846278fb6c9c30072c3ff98ddf8c9beff7b5d646c6b8"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n15.svg",
+          "ai": false,
+          "sha256": "b548a58b234b152cc80465c665c249edb2ba4f5f2ba4a6000870eb9bf8add52e"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-top_bottom--n2",
+      "selection": {
+        "back": "none",
+        "back-hair": 8,
+        "body": 1,
+        "shoes": 5,
+        "bottom": "ai",
+        "top": "ai",
+        "face": 1,
+        "features": 1,
+        "front-hair": 8,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 5,
+        "body.front-leg": 5,
+        "body.torso": 5,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-2",
+        "__targetGeometryHash": "0b51f356d9b04195e031054983b2ad335784b5c6cee1da5d00eaf34fb29b13cc",
+        "__context": 1
+      },
+      "file": "claude--r34--pair-top_bottom--n2.png",
+      "baselinePngSha256": "0373628e2cb8171906081998748a46ed612f6d4fa1428cc37cd4835f37f7d071",
+      "currentPngSha256": "0373628e2cb8171906081998748a46ed612f6d4fa1428cc37cd4835f37f7d071",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n9.svg",
+          "ai": false,
+          "sha256": "2bb6abf6ab26cf72c668a4187029e887cec6bff16821bab533bf4cb932db8d00"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n2.svg",
+          "ai": false,
+          "sha256": "7a148bb1e1c39bd3860f36693ef3b84d0c635494207bc4db4e58959544f491c9"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1016352-415.svg",
+          "ai": false,
+          "transform": "translate(3 -2) rotate(1 0 0)",
+          "sha256": "01718a1f571c3b2a624e3dca99330dce335cdd4332f67a7465266bc57e808143"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1016352-418.svg",
+          "ai": false,
+          "transform": "translate(8 1) rotate(-1 0 0)",
+          "sha256": "8d9b93145cc02a0300e68298fe2ecbedb75f602c53ee773fc8816b4b8d469d41"
+        },
+        {
+          "key": "bottom",
+          "src": "/__working/claude/compatibility/native-body-2/parts/bottom.svg",
+          "ai": true,
+          "sha256": "61c7d39cbc4921101f35a780fdcbaf8924c9a314b0c2dbdc45b22f88fbc5ccee"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-2/parts/top.svg",
+          "ai": true,
+          "sha256": "48dcb660c8f92ebb4eb65dc718840ee6c47e3534014c305562fc0d04dddbd60b"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n2.svg",
+          "ai": false,
+          "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n2.svg",
+          "ai": false,
+          "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n9.svg",
+          "ai": false,
+          "sha256": "8a16e2f6e088d469754863ad52bc4abc9f3e97aed74ba3ec87cbbded8c8939f1"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-top_bottom--n3",
+      "selection": {
+        "back": "none",
+        "back-hair": 13,
+        "body": 4,
+        "shoes": 7,
+        "bottom": "ai",
+        "top": "ai",
+        "face": 3,
+        "features": 3,
+        "front-hair": 13,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 8,
+        "body.front-leg": 8,
+        "body.torso": 8,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-5",
+        "__targetGeometryHash": "a024af4bcc67191ff5a0b1738726276bc3d8770b0e0cdb0f3c0b398c80859826",
+        "__context": 2
+      },
+      "file": "claude--r34--pair-top_bottom--n3.png",
+      "baselinePngSha256": "f3bbc52b8030476fa5ba8b8d2e510f8bef2009348678acfdeecdd701a12f5934",
+      "currentPngSha256": "f3bbc52b8030476fa5ba8b8d2e510f8bef2009348678acfdeecdd701a12f5934",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n14.svg",
+          "ai": false,
+          "sha256": "9748e201766eb90a78aa25e1d8d92fbac5dfdce4c5160a52947dbe34db15f561"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n5.svg",
+          "ai": false,
+          "sha256": "643f405321b7d549e99f7f65a4e2d9fafa9cc88d2e8606c2384c63b2155f5e83"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1017890-415.svg",
+          "ai": false,
+          "transform": "translate(-2 -1) rotate(0 0 0)",
+          "sha256": "2a1d93a7f6e9be85b80e38f990879ae0b44ab660022d077063759e2f4c6cd6ad"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1017890-418.svg",
+          "ai": false,
+          "transform": "translate(15 0) rotate(0 0 0)",
+          "sha256": "3aff83252be14a719a063bf6aae456e02d3d2679079a19ecc5cc4a7133e3a7cb"
+        },
+        {
+          "key": "bottom",
+          "src": "/__working/claude/compatibility/native-body-5/parts/bottom.svg",
+          "ai": true,
+          "sha256": "fe701e61ad73f3282a2d5b957b963c6d595f766a9a055f82c281ff4c3df0fda0"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-5/parts/top.svg",
+          "ai": true,
+          "sha256": "4869a9a2c98faf5dc7b7ea25964a86a57dee9d7f81385d2872134819cb2f401d"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n4.svg",
+          "ai": false,
+          "sha256": "70f0847203c5390e0d1793dcaba5af897b47d4d820f6d897ceabe33aabfdce00"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n4.svg",
+          "ai": false,
+          "sha256": "c05f7cc638cc3aeaf8c74543a7a73f8b6af1cdbf455cf9cb432d2008d73769e5"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n14.svg",
+          "ai": false,
+          "sha256": "fe5d2b419583d2567f798d16b772fd858067d38fd937fab1a2e250043b369936"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-top_bottom--n4",
+      "selection": {
+        "back": "none",
+        "back-hair": 6,
+        "body": 3,
+        "shoes": 10,
+        "bottom": "ai",
+        "top": "ai",
+        "face": 2,
+        "features": 2,
+        "front-hair": 6,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 7,
+        "body.front-leg": 7,
+        "body.torso": 7,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-4",
+        "__targetGeometryHash": "ee0328cbc8c4ff4127bf9ee3c986d8927bde61549939037e116f8a99a21ba346",
+        "__context": 3
+      },
+      "file": "claude--r34--pair-top_bottom--n4.png",
+      "baselinePngSha256": "1eaf4e6e2af4ecb9779823e79efc907d6eeee4f34239833506dcb9678cb10ae6",
+      "currentPngSha256": "1eaf4e6e2af4ecb9779823e79efc907d6eeee4f34239833506dcb9678cb10ae6",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n7.svg",
+          "ai": false,
+          "sha256": "e34a599d19b3c5fbb89947521b0c0c5c2eeb8ba90ee93cf4d531b0a96b0920d7"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n4.svg",
+          "ai": false,
+          "sha256": "7af72f7f9604ff8486316aa57f2328be76787b7e1c89009d37c592d9015c6793"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1022433-415.svg",
+          "ai": false,
+          "transform": "translate(3 -4) rotate(1 0 0)",
+          "sha256": "b8e268dd452573e13bd808636344211e7a3dfdb6e55d7424ca27292f79fbdcd0"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1022433-418.svg",
+          "ai": false,
+          "transform": "translate(-4 8) rotate(-9 0 0)",
+          "sha256": "ed609799931415eb35d484e4d0aebb99526e584204436d55d1f03ed20ca2c209"
+        },
+        {
+          "key": "bottom",
+          "src": "/__working/claude/compatibility/native-body-4/parts/bottom.svg",
+          "ai": true,
+          "sha256": "60e42402b4b5a0fe46d4954b909cbb6493ac3c3440fdda04a6f8a8993cc8e8dc"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-4/parts/top.svg",
+          "ai": true,
+          "sha256": "0ddb9651257734cc5d8bf7304f0d2c8ac19a9fbcaf752004940577e9924aeffc"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n3.svg",
+          "ai": false,
+          "sha256": "264df2a09e04cca7905f3d9c0e9c20911f04aceaacbe495de0eb3865a5b6ed22"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n3.svg",
+          "ai": false,
+          "sha256": "70e1bb3d3c8165c39dbffbc29866921d682817f6ca74d5ae901e8942a8e91a3d"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n7.svg",
+          "ai": false,
+          "sha256": "1e613953f6712cd43c74f4b714735df41ab54e73825989b3cfd013e2587bc5c2"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-top_bottom--n5",
+      "selection": {
+        "back": "none",
+        "back-hair": 4,
+        "body": 6,
+        "shoes": 1,
+        "bottom": "ai",
+        "top": "ai",
+        "face": 0,
+        "features": 0,
+        "front-hair": 4,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "none",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 10,
+        "body.front-leg": 10,
+        "body.torso": 10,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-7",
+        "__targetGeometryHash": "89ff0888b18eb4114ee5a9708dea449b61ee81841952405eddc3b298181a9ed1",
+        "__context": 4
+      },
+      "file": "claude--r34--pair-top_bottom--n5.png",
+      "baselinePngSha256": "06cc354499de98c7f3ff5d6fc441a72510da864b9e3f8daaa127df8620e28e2e",
+      "currentPngSha256": "06cc354499de98c7f3ff5d6fc441a72510da864b9e3f8daaa127df8620e28e2e",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n5.svg",
+          "ai": false,
+          "sha256": "598073a757e64b3b273e0fd1abfb6ba69988ac2719ce09a9335e9f11199c1646"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n7.svg",
+          "ai": false,
+          "sha256": "1e70509944e0d9d1142abe0aa47adb0249a6673234c541f8c5fcf6e286f6acb3"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1005950-415.svg",
+          "ai": false,
+          "transform": "translate(18 -18) rotate(12 0 0)",
+          "sha256": "c094230fa2ee1bf633a170c1c4af46cf3018a5a9a34c27b8dfd82508e0bf2801"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1005950-418.svg",
+          "ai": false,
+          "transform": "translate(-42 37) rotate(-28 0 0)",
+          "sha256": "c7192c0d3d610a6abf45d21499124fd0ef44259193dac9df00035e588bf44186"
+        },
+        {
+          "key": "bottom",
+          "src": "/__working/claude/compatibility/native-body-7/parts/bottom.svg",
+          "ai": true,
+          "sha256": "2e72970b17f9a14ddd834b224778bf24d1e88b2d8b6712af36403724603fa47b"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/compatibility/native-body-7/parts/top.svg",
+          "ai": true,
+          "sha256": "98435c6d869bf7cf24f008b8ab39764d52e08e8b7518a33e0ce713092bb5b1fd"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n1.svg",
+          "ai": false,
+          "sha256": "b20b50189b2784f9e4101bbf71ba37970ac14ea724e96e68769f547175f01f36"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n1.svg",
+          "ai": false,
+          "sha256": "dc309eed6d85b1b968451e30192f63a5ff142c546b490aa4f48c48ccd2c96e8d"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n5.svg",
+          "ai": false,
+          "sha256": "91b99b90f8506d8759664aa8d3973bb703a534d5bce61760f65e7591c4f9b41b"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-hands_prop--n1",
+      "selection": {
+        "back": "none",
+        "back-hair": 14,
+        "body": 2,
+        "shoes": 4,
+        "bottom": 12,
+        "top": 1,
+        "face": 14,
+        "features": 14,
+        "front-hair": 14,
+        "headwear": "none",
+        "hands": "ai",
+        "prop": "ai",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 6,
+        "body.front-leg": 6,
+        "body.torso": 6,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-3",
+        "__targetGeometryHash": "d0702f79fafa63fec5dba716a5aab368b746d5e2628364fbaa9dd11015d59122",
+        "__context": 0
+      },
+      "file": "claude--r34--pair-hands_prop--n1.png",
+      "baselinePngSha256": "09106437845b9b8646d728ce1e5944df6c4ddc49fd55aabfc3d52158c901607d",
+      "currentPngSha256": "09106437845b9b8646d728ce1e5944df6c4ddc49fd55aabfc3d52158c901607d",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n15.svg",
+          "ai": false,
+          "sha256": "62eedd284d41d659a43d738934c81648312cac293a261548c665aa7b00a225b1"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n3.svg",
+          "ai": false,
+          "sha256": "5f6dab95fff3e554b1388c34b29989445116f99b6b50e179e35b7c0714af452b"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1013420-415.svg",
+          "ai": false,
+          "transform": "translate(6 -9) rotate(4 0 0)",
+          "sha256": "cb5d947e3d2970952f1112ef0bc549697c11b526317e641d7b714045304bf55f"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1013420-418.svg",
+          "ai": false,
+          "transform": "translate(14 2) rotate(-4 0 0)",
+          "sha256": "90e37bc51f77eb9963aab1277bd1857fbb958feb027c34e087f9c82a12dc1d1a"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n13.svg",
+          "ai": false,
+          "sha256": "d4d1cd8e50ab035c0feadd6c50455564daabbd0d7fb62481034d96bcca495f22"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n2.svg",
+          "ai": false,
+          "sha256": "14e8d637c5b03dde0c2a791f197de4253a0d2fb80cfd43c00b3e2901c552af12"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n15.svg",
+          "ai": false,
+          "sha256": "fab0ce5a0b58ce47775b3725678e13b3f74ea7412149ce63a04fa4d2b5e01b6a"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n15.svg",
+          "ai": false,
+          "sha256": "031ad40752e60d07c609846278fb6c9c30072c3ff98ddf8c9beff7b5d646c6b8"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n15.svg",
+          "ai": false,
+          "sha256": "b548a58b234b152cc80465c665c249edb2ba4f5f2ba4a6000870eb9bf8add52e"
+        },
+        {
+          "key": "hands",
+          "src": "/__working/claude/compatibility/native-body-3/parts/hands.svg",
+          "ai": true,
+          "sha256": "117b8493e556887222e9d3b147a05640bb4ee1575c8c8972d90939593d407c17"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-3/parts/prop.svg",
+          "ai": true,
+          "sha256": "59fdff9b024c9d4da4f9015465de891397e2b4250bf771a2e6c78749c3675ef2"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-hands_prop--n2",
+      "selection": {
+        "back": "none",
+        "back-hair": 8,
+        "body": 1,
+        "shoes": 5,
+        "bottom": 7,
+        "top": 0,
+        "face": 1,
+        "features": 1,
+        "front-hair": 8,
+        "headwear": "none",
+        "hands": "ai",
+        "prop": "ai",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 5,
+        "body.front-leg": 5,
+        "body.torso": 5,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-2",
+        "__targetGeometryHash": "0b51f356d9b04195e031054983b2ad335784b5c6cee1da5d00eaf34fb29b13cc",
+        "__context": 1
+      },
+      "file": "claude--r34--pair-hands_prop--n2.png",
+      "baselinePngSha256": "da843439c5297f5bea24b5fb2d955cd8e6411d28e39f2aa2b5c6666daabcea09",
+      "currentPngSha256": "da843439c5297f5bea24b5fb2d955cd8e6411d28e39f2aa2b5c6666daabcea09",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n9.svg",
+          "ai": false,
+          "sha256": "2bb6abf6ab26cf72c668a4187029e887cec6bff16821bab533bf4cb932db8d00"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n2.svg",
+          "ai": false,
+          "sha256": "7a148bb1e1c39bd3860f36693ef3b84d0c635494207bc4db4e58959544f491c9"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1016352-415.svg",
+          "ai": false,
+          "transform": "translate(3 -2) rotate(1 0 0)",
+          "sha256": "01718a1f571c3b2a624e3dca99330dce335cdd4332f67a7465266bc57e808143"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1016352-418.svg",
+          "ai": false,
+          "transform": "translate(8 1) rotate(-1 0 0)",
+          "sha256": "8d9b93145cc02a0300e68298fe2ecbedb75f602c53ee773fc8816b4b8d469d41"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n8.svg",
+          "ai": false,
+          "sha256": "f7b9368ca36111cb2de2101a6e4171355e5bbf2a27d0c30c29db8ae77424b9c6"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n1.svg",
+          "ai": false,
+          "sha256": "4c9ee6ae9bd019a5a8e1553c2b31b5db0ca8e349988d0c0c4f1f72ab73149199"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n2.svg",
+          "ai": false,
+          "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n2.svg",
+          "ai": false,
+          "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n9.svg",
+          "ai": false,
+          "sha256": "8a16e2f6e088d469754863ad52bc4abc9f3e97aed74ba3ec87cbbded8c8939f1"
+        },
+        {
+          "key": "hands",
+          "src": "/__working/claude/compatibility/native-body-2/parts/hands.svg",
+          "ai": true,
+          "sha256": "4ba1a2a192ecfeb1483419d3a93da14a58f9e223afdef92eeccd80b454cdd4d3"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-2/parts/prop.svg",
+          "ai": true,
+          "sha256": "031a3f3fb1db613df1af11ee52b1960998cd034b731cfc49e72f157748d9f156"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-hands_prop--n3",
+      "selection": {
+        "back": "none",
+        "back-hair": 13,
+        "body": 4,
+        "shoes": 7,
+        "bottom": 10,
+        "top": 1,
+        "face": 3,
+        "features": 3,
+        "front-hair": 13,
+        "headwear": "none",
+        "hands": "ai",
+        "prop": "ai",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 8,
+        "body.front-leg": 8,
+        "body.torso": 8,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-5",
+        "__targetGeometryHash": "a024af4bcc67191ff5a0b1738726276bc3d8770b0e0cdb0f3c0b398c80859826",
+        "__context": 2
+      },
+      "file": "claude--r34--pair-hands_prop--n3.png",
+      "baselinePngSha256": "20cb73cc95b8a6d0404caeb70545ea742b345369b435c6b9415b3f7595677df3",
+      "currentPngSha256": "20cb73cc95b8a6d0404caeb70545ea742b345369b435c6b9415b3f7595677df3",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n14.svg",
+          "ai": false,
+          "sha256": "9748e201766eb90a78aa25e1d8d92fbac5dfdce4c5160a52947dbe34db15f561"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n5.svg",
+          "ai": false,
+          "sha256": "643f405321b7d549e99f7f65a4e2d9fafa9cc88d2e8606c2384c63b2155f5e83"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1017890-415.svg",
+          "ai": false,
+          "transform": "translate(-2 -1) rotate(0 0 0)",
+          "sha256": "2a1d93a7f6e9be85b80e38f990879ae0b44ab660022d077063759e2f4c6cd6ad"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1017890-418.svg",
+          "ai": false,
+          "transform": "translate(15 0) rotate(0 0 0)",
+          "sha256": "3aff83252be14a719a063bf6aae456e02d3d2679079a19ecc5cc4a7133e3a7cb"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n11.svg",
+          "ai": false,
+          "sha256": "42a6dbb46fbf2cb4cfe723166232fcd4da7b557f1103490704e3492c4af17f54"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n2.svg",
+          "ai": false,
+          "sha256": "14e8d637c5b03dde0c2a791f197de4253a0d2fb80cfd43c00b3e2901c552af12"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n4.svg",
+          "ai": false,
+          "sha256": "70f0847203c5390e0d1793dcaba5af897b47d4d820f6d897ceabe33aabfdce00"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n4.svg",
+          "ai": false,
+          "sha256": "c05f7cc638cc3aeaf8c74543a7a73f8b6af1cdbf455cf9cb432d2008d73769e5"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n14.svg",
+          "ai": false,
+          "sha256": "fe5d2b419583d2567f798d16b772fd858067d38fd937fab1a2e250043b369936"
+        },
+        {
+          "key": "hands",
+          "src": "/__working/claude/compatibility/native-body-5/parts/hands.svg",
+          "ai": true,
+          "sha256": "c92d6d8edad1080e801943712198d312a78c9875b063fcf9c370e20c54bcb05d"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-5/parts/prop.svg",
+          "ai": true,
+          "sha256": "9764903a5fe9f0e22c3b53dec32791de9b418b2d4ea54aefbe57b893061949b0"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-hands_prop--n4",
+      "selection": {
+        "back": "none",
+        "back-hair": 6,
+        "body": 3,
+        "shoes": 10,
+        "bottom": 5,
+        "top": 0,
+        "face": 2,
+        "features": 2,
+        "front-hair": 6,
+        "headwear": "none",
+        "hands": "ai",
+        "prop": "ai",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 7,
+        "body.front-leg": 7,
+        "body.torso": 7,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-4",
+        "__targetGeometryHash": "ee0328cbc8c4ff4127bf9ee3c986d8927bde61549939037e116f8a99a21ba346",
+        "__context": 3
+      },
+      "file": "claude--r34--pair-hands_prop--n4.png",
+      "baselinePngSha256": "7f8eed885e66cf71dc42796f98d8ee5dd429ba7273822f4c65428fd45f2df282",
+      "currentPngSha256": "7f8eed885e66cf71dc42796f98d8ee5dd429ba7273822f4c65428fd45f2df282",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n7.svg",
+          "ai": false,
+          "sha256": "e34a599d19b3c5fbb89947521b0c0c5c2eeb8ba90ee93cf4d531b0a96b0920d7"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n4.svg",
+          "ai": false,
+          "sha256": "7af72f7f9604ff8486316aa57f2328be76787b7e1c89009d37c592d9015c6793"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1022433-415.svg",
+          "ai": false,
+          "transform": "translate(3 -4) rotate(1 0 0)",
+          "sha256": "b8e268dd452573e13bd808636344211e7a3dfdb6e55d7424ca27292f79fbdcd0"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1022433-418.svg",
+          "ai": false,
+          "transform": "translate(-4 8) rotate(-9 0 0)",
+          "sha256": "ed609799931415eb35d484e4d0aebb99526e584204436d55d1f03ed20ca2c209"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n6.svg",
+          "ai": false,
+          "sha256": "03818960ec89f18cae67f9816a5123107137443ed123931a625fb95d88da3cb4"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n1.svg",
+          "ai": false,
+          "sha256": "4c9ee6ae9bd019a5a8e1553c2b31b5db0ca8e349988d0c0c4f1f72ab73149199"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n3.svg",
+          "ai": false,
+          "sha256": "264df2a09e04cca7905f3d9c0e9c20911f04aceaacbe495de0eb3865a5b6ed22"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n3.svg",
+          "ai": false,
+          "sha256": "70e1bb3d3c8165c39dbffbc29866921d682817f6ca74d5ae901e8942a8e91a3d"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n7.svg",
+          "ai": false,
+          "sha256": "1e613953f6712cd43c74f4b714735df41ab54e73825989b3cfd013e2587bc5c2"
+        },
+        {
+          "key": "hands",
+          "src": "/__working/claude/compatibility/native-body-4/parts/hands.svg",
+          "ai": true,
+          "sha256": "90ca7c0bbf0056e916c5fa234c69259298c80f933b6661634cb7dfd47cca0c5a"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-4/parts/prop.svg",
+          "ai": true,
+          "sha256": "980b6fec0a275936370fb3093ead261c120f208f65f7ebd576492b0af6c7dec7"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-hands_prop--n5",
+      "selection": {
+        "back": "none",
+        "back-hair": 4,
+        "body": 6,
+        "shoes": 1,
+        "bottom": 2,
+        "top": 1,
+        "face": 0,
+        "features": 0,
+        "front-hair": 4,
+        "headwear": "none",
+        "hands": "ai",
+        "prop": "ai",
+        "fingers": "none",
+        "effect": "none",
+        "body.rear-leg": 10,
+        "body.front-leg": 10,
+        "body.torso": 10,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-7",
+        "__targetGeometryHash": "89ff0888b18eb4114ee5a9708dea449b61ee81841952405eddc3b298181a9ed1",
+        "__context": 4
+      },
+      "file": "claude--r34--pair-hands_prop--n5.png",
+      "baselinePngSha256": "516a05518b633eddfc456183f242da5d8baedfe0e18db985535bcdef8ad19afd",
+      "currentPngSha256": "516a05518b633eddfc456183f242da5d8baedfe0e18db985535bcdef8ad19afd",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n5.svg",
+          "ai": false,
+          "sha256": "598073a757e64b3b273e0fd1abfb6ba69988ac2719ce09a9335e9f11199c1646"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n7.svg",
+          "ai": false,
+          "sha256": "1e70509944e0d9d1142abe0aa47adb0249a6673234c541f8c5fcf6e286f6acb3"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1005950-415.svg",
+          "ai": false,
+          "transform": "translate(18 -18) rotate(12 0 0)",
+          "sha256": "c094230fa2ee1bf633a170c1c4af46cf3018a5a9a34c27b8dfd82508e0bf2801"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1005950-418.svg",
+          "ai": false,
+          "transform": "translate(-42 37) rotate(-28 0 0)",
+          "sha256": "c7192c0d3d610a6abf45d21499124fd0ef44259193dac9df00035e588bf44186"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n3.svg",
+          "ai": false,
+          "sha256": "1b1ec04a0dda29c3acc3642406ba7f97e40140ce0b5a485dae8c1bfdbac98c86"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n2.svg",
+          "ai": false,
+          "sha256": "14e8d637c5b03dde0c2a791f197de4253a0d2fb80cfd43c00b3e2901c552af12"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n1.svg",
+          "ai": false,
+          "sha256": "b20b50189b2784f9e4101bbf71ba37970ac14ea724e96e68769f547175f01f36"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n1.svg",
+          "ai": false,
+          "sha256": "dc309eed6d85b1b968451e30192f63a5ff142c546b490aa4f48c48ccd2c96e8d"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n5.svg",
+          "ai": false,
+          "sha256": "91b99b90f8506d8759664aa8d3973bb703a534d5bce61760f65e7591c4f9b41b"
+        },
+        {
+          "key": "hands",
+          "src": "/__working/claude/compatibility/native-body-7/parts/hands.svg",
+          "ai": true,
+          "sha256": "a35ea4a530929ee7352c3af298becb7e9060df3e64a78e3c9323c3b8c34234a5"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-7/parts/prop.svg",
+          "ai": true,
+          "sha256": "b8e9aa508e82d8e95dcf7979bc680a9ecd18d28b57bb5437045d9feb2447d9e8"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-prop_fingers--n1",
+      "selection": {
+        "back": "none",
+        "back-hair": 14,
+        "body": 2,
+        "shoes": 4,
+        "bottom": 12,
+        "top": 1,
+        "face": 14,
+        "features": 14,
+        "front-hair": 14,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "ai",
+        "fingers": "ai",
+        "effect": "none",
+        "body.rear-leg": 6,
+        "body.front-leg": 6,
+        "body.torso": 6,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-3",
+        "__targetGeometryHash": "d0702f79fafa63fec5dba716a5aab368b746d5e2628364fbaa9dd11015d59122",
+        "__context": 0
+      },
+      "file": "claude--r34--pair-prop_fingers--n1.png",
+      "baselinePngSha256": "e2c3213cb06fd522b428be9054ebf794cc8acb8fc3bd2338c7ca8a2378706728",
+      "currentPngSha256": "e2c3213cb06fd522b428be9054ebf794cc8acb8fc3bd2338c7ca8a2378706728",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n15.svg",
+          "ai": false,
+          "sha256": "62eedd284d41d659a43d738934c81648312cac293a261548c665aa7b00a225b1"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n3.svg",
+          "ai": false,
+          "sha256": "5f6dab95fff3e554b1388c34b29989445116f99b6b50e179e35b7c0714af452b"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1013420-415.svg",
+          "ai": false,
+          "transform": "translate(6 -9) rotate(4 0 0)",
+          "sha256": "cb5d947e3d2970952f1112ef0bc549697c11b526317e641d7b714045304bf55f"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1013420-418.svg",
+          "ai": false,
+          "transform": "translate(14 2) rotate(-4 0 0)",
+          "sha256": "90e37bc51f77eb9963aab1277bd1857fbb958feb027c34e087f9c82a12dc1d1a"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n13.svg",
+          "ai": false,
+          "sha256": "d4d1cd8e50ab035c0feadd6c50455564daabbd0d7fb62481034d96bcca495f22"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n2.svg",
+          "ai": false,
+          "sha256": "14e8d637c5b03dde0c2a791f197de4253a0d2fb80cfd43c00b3e2901c552af12"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n15.svg",
+          "ai": false,
+          "sha256": "fab0ce5a0b58ce47775b3725678e13b3f74ea7412149ce63a04fa4d2b5e01b6a"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n15.svg",
+          "ai": false,
+          "sha256": "031ad40752e60d07c609846278fb6c9c30072c3ff98ddf8c9beff7b5d646c6b8"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n15.svg",
+          "ai": false,
+          "sha256": "b548a58b234b152cc80465c665c249edb2ba4f5f2ba4a6000870eb9bf8add52e"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-3/parts/prop.svg",
+          "ai": true,
+          "sha256": "59fdff9b024c9d4da4f9015465de891397e2b4250bf771a2e6c78749c3675ef2"
+        },
+        {
+          "key": "fingers",
+          "src": "/__working/claude/compatibility/native-body-3/parts/fingers.svg",
+          "ai": true,
+          "sha256": "e771df8823ebc210251a28f8fc7006a5293f0d84dcb7b8f96093d513af777de9"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-prop_fingers--n2",
+      "selection": {
+        "back": "none",
+        "back-hair": 8,
+        "body": 1,
+        "shoes": 5,
+        "bottom": 7,
+        "top": 0,
+        "face": 1,
+        "features": 1,
+        "front-hair": 8,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "ai",
+        "fingers": "ai",
+        "effect": "none",
+        "body.rear-leg": 5,
+        "body.front-leg": 5,
+        "body.torso": 5,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-2",
+        "__targetGeometryHash": "0b51f356d9b04195e031054983b2ad335784b5c6cee1da5d00eaf34fb29b13cc",
+        "__context": 1
+      },
+      "file": "claude--r34--pair-prop_fingers--n2.png",
+      "baselinePngSha256": "eeaefb00d4413221dc8a7d09a0a780f0fdb2e599c0538c12c6e285ce331cb71f",
+      "currentPngSha256": "eeaefb00d4413221dc8a7d09a0a780f0fdb2e599c0538c12c6e285ce331cb71f",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n9.svg",
+          "ai": false,
+          "sha256": "2bb6abf6ab26cf72c668a4187029e887cec6bff16821bab533bf4cb932db8d00"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n2.svg",
+          "ai": false,
+          "sha256": "7a148bb1e1c39bd3860f36693ef3b84d0c635494207bc4db4e58959544f491c9"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1016352-415.svg",
+          "ai": false,
+          "transform": "translate(3 -2) rotate(1 0 0)",
+          "sha256": "01718a1f571c3b2a624e3dca99330dce335cdd4332f67a7465266bc57e808143"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1016352-418.svg",
+          "ai": false,
+          "transform": "translate(8 1) rotate(-1 0 0)",
+          "sha256": "8d9b93145cc02a0300e68298fe2ecbedb75f602c53ee773fc8816b4b8d469d41"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n8.svg",
+          "ai": false,
+          "sha256": "f7b9368ca36111cb2de2101a6e4171355e5bbf2a27d0c30c29db8ae77424b9c6"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n1.svg",
+          "ai": false,
+          "sha256": "4c9ee6ae9bd019a5a8e1553c2b31b5db0ca8e349988d0c0c4f1f72ab73149199"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n2.svg",
+          "ai": false,
+          "sha256": "fb06f7a605b3e8a3dfc4e6ecf3f960dc8d399eeb0eea17b86daa68f491beda67"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n2.svg",
+          "ai": false,
+          "sha256": "6457f4ed1b1d022212146d10dddc8aec01086b67a8ac2ece01a6830be602dc26"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n9.svg",
+          "ai": false,
+          "sha256": "8a16e2f6e088d469754863ad52bc4abc9f3e97aed74ba3ec87cbbded8c8939f1"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-2/parts/prop.svg",
+          "ai": true,
+          "sha256": "031a3f3fb1db613df1af11ee52b1960998cd034b731cfc49e72f157748d9f156"
+        },
+        {
+          "key": "fingers",
+          "src": "/__working/claude/compatibility/native-body-2/parts/fingers.svg",
+          "ai": true,
+          "sha256": "ec574bce06285f08e3b89879d03ee33588472817a42114bede5779c218b63d39"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-prop_fingers--n3",
+      "selection": {
+        "back": "none",
+        "back-hair": 13,
+        "body": 4,
+        "shoes": 7,
+        "bottom": 10,
+        "top": 1,
+        "face": 3,
+        "features": 3,
+        "front-hair": 13,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "ai",
+        "fingers": "ai",
+        "effect": "none",
+        "body.rear-leg": 8,
+        "body.front-leg": 8,
+        "body.torso": 8,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-5",
+        "__targetGeometryHash": "a024af4bcc67191ff5a0b1738726276bc3d8770b0e0cdb0f3c0b398c80859826",
+        "__context": 2
+      },
+      "file": "claude--r34--pair-prop_fingers--n3.png",
+      "baselinePngSha256": "54dc21567b3be7e3465c6590f82e4c3ea304bbf5a2b522098603f399172d0752",
+      "currentPngSha256": "54dc21567b3be7e3465c6590f82e4c3ea304bbf5a2b522098603f399172d0752",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n14.svg",
+          "ai": false,
+          "sha256": "9748e201766eb90a78aa25e1d8d92fbac5dfdce4c5160a52947dbe34db15f561"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n5.svg",
+          "ai": false,
+          "sha256": "643f405321b7d549e99f7f65a4e2d9fafa9cc88d2e8606c2384c63b2155f5e83"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1017890-415.svg",
+          "ai": false,
+          "transform": "translate(-2 -1) rotate(0 0 0)",
+          "sha256": "2a1d93a7f6e9be85b80e38f990879ae0b44ab660022d077063759e2f4c6cd6ad"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1017890-418.svg",
+          "ai": false,
+          "transform": "translate(15 0) rotate(0 0 0)",
+          "sha256": "3aff83252be14a719a063bf6aae456e02d3d2679079a19ecc5cc4a7133e3a7cb"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n11.svg",
+          "ai": false,
+          "sha256": "42a6dbb46fbf2cb4cfe723166232fcd4da7b557f1103490704e3492c4af17f54"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n2.svg",
+          "ai": false,
+          "sha256": "14e8d637c5b03dde0c2a791f197de4253a0d2fb80cfd43c00b3e2901c552af12"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n4.svg",
+          "ai": false,
+          "sha256": "70f0847203c5390e0d1793dcaba5af897b47d4d820f6d897ceabe33aabfdce00"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n4.svg",
+          "ai": false,
+          "sha256": "c05f7cc638cc3aeaf8c74543a7a73f8b6af1cdbf455cf9cb432d2008d73769e5"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n14.svg",
+          "ai": false,
+          "sha256": "fe5d2b419583d2567f798d16b772fd858067d38fd937fab1a2e250043b369936"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-5/parts/prop.svg",
+          "ai": true,
+          "sha256": "9764903a5fe9f0e22c3b53dec32791de9b418b2d4ea54aefbe57b893061949b0"
+        },
+        {
+          "key": "fingers",
+          "src": "/__working/claude/compatibility/native-body-5/parts/fingers.svg",
+          "ai": true,
+          "sha256": "7f2d11e7871cb0f40cd66819e74647eb2d94253b84e83696e50f24b4e1e6e97c"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-prop_fingers--n4",
+      "selection": {
+        "back": "none",
+        "back-hair": 6,
+        "body": 3,
+        "shoes": 10,
+        "bottom": 5,
+        "top": 0,
+        "face": 2,
+        "features": 2,
+        "front-hair": 6,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "ai",
+        "fingers": "ai",
+        "effect": "none",
+        "body.rear-leg": 7,
+        "body.front-leg": 7,
+        "body.torso": 7,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-4",
+        "__targetGeometryHash": "ee0328cbc8c4ff4127bf9ee3c986d8927bde61549939037e116f8a99a21ba346",
+        "__context": 3
+      },
+      "file": "claude--r34--pair-prop_fingers--n4.png",
+      "baselinePngSha256": "5d35c8122ffcfd225be7062f9b2d6a95cf3c5e9c77692cefe9f5a34bcc9bec8e",
+      "currentPngSha256": "5d35c8122ffcfd225be7062f9b2d6a95cf3c5e9c77692cefe9f5a34bcc9bec8e",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n7.svg",
+          "ai": false,
+          "sha256": "e34a599d19b3c5fbb89947521b0c0c5c2eeb8ba90ee93cf4d531b0a96b0920d7"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n4.svg",
+          "ai": false,
+          "sha256": "7af72f7f9604ff8486316aa57f2328be76787b7e1c89009d37c592d9015c6793"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1022433-415.svg",
+          "ai": false,
+          "transform": "translate(3 -4) rotate(1 0 0)",
+          "sha256": "b8e268dd452573e13bd808636344211e7a3dfdb6e55d7424ca27292f79fbdcd0"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1022433-418.svg",
+          "ai": false,
+          "transform": "translate(-4 8) rotate(-9 0 0)",
+          "sha256": "ed609799931415eb35d484e4d0aebb99526e584204436d55d1f03ed20ca2c209"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n6.svg",
+          "ai": false,
+          "sha256": "03818960ec89f18cae67f9816a5123107137443ed123931a625fb95d88da3cb4"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n1.svg",
+          "ai": false,
+          "sha256": "4c9ee6ae9bd019a5a8e1553c2b31b5db0ca8e349988d0c0c4f1f72ab73149199"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n3.svg",
+          "ai": false,
+          "sha256": "264df2a09e04cca7905f3d9c0e9c20911f04aceaacbe495de0eb3865a5b6ed22"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n3.svg",
+          "ai": false,
+          "sha256": "70e1bb3d3c8165c39dbffbc29866921d682817f6ca74d5ae901e8942a8e91a3d"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n7.svg",
+          "ai": false,
+          "sha256": "1e613953f6712cd43c74f4b714735df41ab54e73825989b3cfd013e2587bc5c2"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-4/parts/prop.svg",
+          "ai": true,
+          "sha256": "980b6fec0a275936370fb3093ead261c120f208f65f7ebd576492b0af6c7dec7"
+        },
+        {
+          "key": "fingers",
+          "src": "/__working/claude/compatibility/native-body-4/parts/fingers.svg",
+          "ai": true,
+          "sha256": "1e1ae4ca4be8db7a53da5818f7370779ffdde5fcb9de1d51adac3e7266d295fc"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--pair-prop_fingers--n5",
+      "selection": {
+        "back": "none",
+        "back-hair": 4,
+        "body": 6,
+        "shoes": 1,
+        "bottom": 2,
+        "top": 1,
+        "face": 0,
+        "features": 0,
+        "front-hair": 4,
+        "headwear": "none",
+        "hands": 0,
+        "prop": "ai",
+        "fingers": "ai",
+        "effect": "none",
+        "body.rear-leg": 10,
+        "body.front-leg": 10,
+        "body.torso": 10,
+        "body.neck": 0,
+        "body.left-arm": 0,
+        "body.right-arm": 0,
+        "body.hands": 0,
+        "__pose": "native-body-7",
+        "__targetGeometryHash": "89ff0888b18eb4114ee5a9708dea449b61ee81841952405eddc3b298181a9ed1",
+        "__context": 4
+      },
+      "file": "claude--r34--pair-prop_fingers--n5.png",
+      "baselinePngSha256": "c759de36b666163def637c934394bc740bf63d6966665fdf96238a4af39bc607",
+      "currentPngSha256": "c759de36b666163def637c934394bc740bf63d6966665fdf96238a4af39bc607",
+      "pixelIdenticalToR34": true,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back-hair",
+          "src": "/review-rounds/round-34/assets/native/back-hair/n5.svg",
+          "ai": false,
+          "sha256": "598073a757e64b3b273e0fd1abfb6ba69988ac2719ce09a9335e9f11199c1646"
+        },
+        {
+          "key": "body",
+          "src": "/review-rounds/round-34/assets/native/body/n7.svg",
+          "ai": false,
+          "sha256": "1e70509944e0d9d1142abe0aa47adb0249a6673234c541f8c5fcf6e286f6acb3"
+        },
+        {
+          "key": "shoes-right",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1005950-415.svg",
+          "ai": false,
+          "transform": "translate(18 -18) rotate(12 0 0)",
+          "sha256": "c094230fa2ee1bf633a170c1c4af46cf3018a5a9a34c27b8dfd82508e0bf2801"
+        },
+        {
+          "key": "shoes-left",
+          "src": "/review-rounds/round-34/assets/native/shoe-physical/1005950-418.svg",
+          "ai": false,
+          "transform": "translate(-42 37) rotate(-28 0 0)",
+          "sha256": "c7192c0d3d610a6abf45d21499124fd0ef44259193dac9df00035e588bf44186"
+        },
+        {
+          "key": "bottom",
+          "src": "/review-rounds/round-34/assets/native/bottom/n3.svg",
+          "ai": false,
+          "sha256": "1b1ec04a0dda29c3acc3642406ba7f97e40140ce0b5a485dae8c1bfdbac98c86"
+        },
+        {
+          "key": "top",
+          "src": "/review-rounds/round-34/assets/native/top/n2.svg",
+          "ai": false,
+          "sha256": "14e8d637c5b03dde0c2a791f197de4253a0d2fb80cfd43c00b3e2901c552af12"
+        },
+        {
+          "key": "face",
+          "src": "/review-rounds/round-34/assets/native/face/n1.svg",
+          "ai": false,
+          "sha256": "b20b50189b2784f9e4101bbf71ba37970ac14ea724e96e68769f547175f01f36"
+        },
+        {
+          "key": "features",
+          "src": "/review-rounds/round-34/assets/native/features/n1.svg",
+          "ai": false,
+          "sha256": "dc309eed6d85b1b968451e30192f63a5ff142c546b490aa4f48c48ccd2c96e8d"
+        },
+        {
+          "key": "front-hair",
+          "src": "/review-rounds/round-34/assets/native/front-hair/n5.svg",
+          "ai": false,
+          "sha256": "91b99b90f8506d8759664aa8d3973bb703a534d5bce61760f65e7591c4f9b41b"
+        },
+        {
+          "key": "hands",
+          "src": "/review-rounds/round-34/assets/native/hands/n1.svg",
+          "ai": false,
+          "sha256": "82d264fb0a385442614dd8f270fb13bcb23cded3a4e923ec52094c72b641dbf2"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/compatibility/native-body-7/parts/prop.svg",
+          "ai": true,
+          "sha256": "b8e9aa508e82d8e95dcf7979bc680a9ecd18d28b57bb5437045d9feb2447d9e8"
+        },
+        {
+          "key": "fingers",
+          "src": "/__working/claude/compatibility/native-body-7/parts/fingers.svg",
+          "ai": true,
+          "sha256": "14c05cd0d91677c02ff650c8ebe2209d4787f4a9eb5a47bb32cecad62ed53780"
+        }
+      ]
+    },
+    {
+      "id": "claude--r34--all-ai",
+      "selection": {
+        "back": "ai",
+        "back-hair": "ai",
+        "body": "ai",
+        "shoes": "ai",
+        "bottom": "ai",
+        "top": "ai",
+        "face": "ai",
+        "features": "ai",
+        "front-hair": "ai",
+        "headwear": "ai",
+        "hands": "ai",
+        "prop": "ai",
+        "fingers": "ai",
+        "effect": "ai",
+        "body.rear-leg": "ai",
+        "body.front-leg": "ai",
+        "body.torso": "ai",
+        "body.neck": "ai",
+        "body.left-arm": "ai",
+        "body.right-arm": "ai",
+        "body.hands": "ai",
+        "__pose": "standard"
+      },
+      "file": "claude--r34--all-ai.png",
+      "baselinePngSha256": "a0c2a19469e94b1eef3840c6a0dc0ffcc093a4bf6853d79baab7dcd075a6f404",
+      "currentPngSha256": "df34d1c027f75ba034e28fed0234b9d01ed6415d219af0cc2423c9f1ef7ab535",
+      "pixelIdenticalToR34": false,
+      "unselectedNativePreserved": true,
+      "layers": [
+        {
+          "key": "back",
+          "src": "/__working/claude/parts/back.svg",
+          "ai": true,
+          "sha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1"
+        },
+        {
+          "key": "back-hair",
+          "src": "/__working/claude/parts/back-hair.svg",
+          "ai": true,
+          "sha256": "19edb8e9b7aac1a8b50e30c010661b5f57bdc7ef202e1cb3256f0f21f31eb934"
+        },
+        {
+          "key": "body",
+          "src": "/__working/claude/parts/body.svg",
+          "ai": true,
+          "sha256": "416708651d5a5d10d3247b1597caf4fef6ea2f0c284e2990fe222d03b6be7be5"
+        },
+        {
+          "key": "shoes",
+          "src": "/__working/claude/parts/shoes.svg",
+          "ai": true,
+          "sha256": "fa642215dd03724b1e9edd7d09c48cd753c1bff2bb9129b9740eb24355f14da9"
+        },
+        {
+          "key": "bottom",
+          "src": "/__working/claude/parts/bottom.svg",
+          "ai": true,
+          "sha256": "873c027713ec0eab4e52d7e1f77768781fb66ad8c72403d74e86d4932fa47ffa"
+        },
+        {
+          "key": "top",
+          "src": "/__working/claude/parts/top.svg",
+          "ai": true,
+          "sha256": "4aeafbd7373935495918adad70a777f151745b97aa3474f2435ea3a3bb822187"
+        },
+        {
+          "key": "face",
+          "src": "/__working/claude/parts/face.svg",
+          "ai": true,
+          "sha256": "d05a9029acf1f4ac1dab40a1792976f804704876e0ce84fb8b8028d735aab3d6"
+        },
+        {
+          "key": "features",
+          "src": "/__working/claude/parts/features.svg",
+          "ai": true,
+          "sha256": "8b9e87bab574a53e257624664dd7bb9e539d2b3b42ffb30ef127b6dde82ef8b3"
+        },
+        {
+          "key": "front-hair",
+          "src": "/__working/claude/parts/front-hair.svg",
+          "ai": true,
+          "sha256": "612e7c8922c9e9e56014c50f35dab85644fbf87dbabc97dfe07dacb9d54fce35"
+        },
+        {
+          "key": "headwear",
+          "src": "/__working/claude/parts/headwear.svg",
+          "ai": true,
+          "sha256": "3c1fe3bf53b1320cc613e0c71f09927dd265e08e3e0a3e2215cfa5f647d8281f"
+        },
+        {
+          "key": "hands",
+          "src": "/__working/claude/parts/hands.svg",
+          "ai": true,
+          "sha256": "f13a65ebe4b003e593ba498806f933e71f617a5c4712ee9ee778826b0eb047a7"
+        },
+        {
+          "key": "prop",
+          "src": "/__working/claude/parts/prop.svg",
+          "ai": true,
+          "sha256": "de0ab2450bdd8e3342eb3fbd518366c8cd588d0a5d6e0eab601606699f9d1013"
+        },
+        {
+          "key": "fingers",
+          "src": "/__working/claude/parts/fingers.svg",
+          "ai": true,
+          "sha256": "6565d77f44e066651983aa6efd4fb2edcca83f3cd48747c76d28c993f2859633"
+        },
+        {
+          "key": "effect",
+          "src": "/__working/claude/parts/effect.svg",
+          "ai": true,
+          "sha256": "77d8396c64816a31fc9e2c14301ed6b7f1b64f5500a32f37a968bafef01fa4a1"
+        }
+      ]
+    }
+  ],
+  "scope": "21 fixed R34 outfit/book cases replayed for working regression only. No formal new matrix/body score, acceptance or round freeze is generated.",
+  "characterSha256": "dc05e0f297f0dff3441ebbf4926953672283f68f5b8277faaef8b01279ef5260",
+  "bodySha256": "416708651d5a5d10d3247b1597caf4fef6ea2f0c284e2990fe222d03b6be7be5",
+  "anatomyCodeSha256": "198a8436c18c5ff04cb50c94575a9bef7b3c14e4cbd5a5ed077a55b6d968c91d",
+  "compatibilityManifestSha256": "7b9cdb5740f4c61e1ccc9d8ab015501c7493ad3e5ceecb8fc455a0dca96ebe9b",
+  "compatibilityNotRebuilt": true,
+  "artScore": null
+}

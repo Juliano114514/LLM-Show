@@ -1,0 +1,79 @@
+{
+  "character": "qwen",
+  "localDate": "2026-11-10",
+  "sourceRound": 27,
+  "sourceInputHash": "15cf0c0faf672d345f89d6345a36524d2ec66f6ad77809e2a0dfde656cf948df",
+  "sourceSeed": "c37e5cfcdb86f31db748df3b0e61dc5631210f5cd0c0251d",
+  "sourceFullAiPngSha256": "ffc8326d957debb1fff1b6d4ea188b212b084fe6fa7cc834654a6da8175b7025",
+  "sourceBodySha256": "01a508daf69390fb9e1259f8bcd801047510e26278fb83d8424049300969fc78",
+  "currentFiles": {
+    "parts/body.svg": "d8bb4f2da32c35ff73ee3ed6aa2498aa80d6a5992e9934c5df83078c424e8cde",
+    "parts/hands.svg": "c6b07b900ea4a51f081c82763de72e3913d36ac770978c069b5733d392333626",
+    "parts/fingers.svg": "df45a061d9fa7ac5d7a980202db4fffdc125a03b4c49de14d1c07beb07f44475",
+    "parts/top.svg": "4ce2b628c3c09896b1c9d50ef9d324136ce60754cd4522559a2b577f40cc49f3",
+    "parts/prop.svg": "9b9a96bb417c735af2d282d61d890dd8caba48661a59fcbfbd17d311208da0bb",
+    "parts/front-hair.svg": "b17d501da8b34cf2e80c3405b656165aa4059788abf7e252b4c60a8579913381",
+    "character-3x.png": "2e2261df23888c4f2a250ab503069bf892a87d47a8f814de442c7ad51d5c785a",
+    "mannequin-3x.png": "9e9af9cb6c0e434b8be027db6f7aaf5a371feb6789574dc57fa1c6d682b3c51e",
+    "head-6x.png": "97a805aabb247bccb8314fe3d5b9f28f007aae7e5c6f35356f85c0cf9f563842"
+  },
+  "score": null,
+  "accepted": false,
+  "reviewMeaning": "Post-R27 character-agent candidate; rendering and self-viewing do not establish an independent score.",
+  "standardArm": {
+    "shoulder": [
+      55,
+      58
+    ],
+    "elbow": [
+      41.5,
+      108.5
+    ],
+    "wrist": [
+      45,
+      82
+    ],
+    "palm": [
+      49,
+      76
+    ],
+    "fanGrip": [
+      49,
+      78
+    ],
+    "sourceNativeHand": "1000017-448 / pose-0 screenRight",
+    "transform": "translate(3 12) translate(140 0) scale(-1 1)",
+    "upperArm": "explicit derived contour reconnecting unchanged shoulder to rigidly moved native forearm and curled hand",
+    "sourceReferenceUncertainty": "The sleeve hides the exact elbow in the initial illustration; the principal visible wrist/palm/fan placement is the primary pose anchor."
+  },
+  "changedStandardBody": true,
+  "compatibilityNativeTargetsMoved": false,
+  "colorAudit": {
+    "rule": "Compare corresponding hue families only; no exact hex, brightness, saturation, area or gradient-range matching required.",
+    "hair": "blue-purple source palette and retained side braid; fine native crown paint kept inside Qwen-specific swept forehead, generic chest curls removed",
+    "costume": "white qipao front / blue and indigo robe / muted gold trim retained in corresponding regions",
+    "result": "No intentional hue-family substitution. Material depth and local highlights are permitted; independent visual check still required."
+  },
+  "viewedFrozenFeedback": [
+    "native-1.png",
+    "native-2.png",
+    "native-3.png",
+    "native-4.png",
+    "native-5.png",
+    "identity.png",
+    "reference-notes.md",
+    "components/top.png",
+    "components/front-hair.png",
+    "pairs/top_hands.png",
+    "pairs/hands_prop.png",
+    "multi/multi-8-1.png",
+    "standard-study/standard-vs-reference.png",
+    "cases.json"
+  ],
+  "remainingRisks": [
+    "Derived upper-arm/elbow contour needs independent native-style evaluation",
+    "Hanging sleeves still occupy large panels; new elbow-root pressure is not an automatic art pass",
+    "Qwen-specific native-paint forehead may still need fringe/side-braid transition refinement",
+    "Mixed native hands cannot be changed to the standard gripping pose; only the fan/pouch object-local contact is adjusted"
+  ]
+}

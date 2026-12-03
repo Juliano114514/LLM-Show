@@ -1,0 +1,27 @@
+{
+  "standardBuild": {
+    "command": "node tools/remake/build.mjs glm",
+    "exitCode": 0,
+    "svgBytes": 7868768,
+    "anatomyParts": 7
+  },
+  "compatibilityBuild": {
+    "command": "node tools/remake/characters/glm-compatibility.mjs",
+    "exitCode": 0,
+    "targets": 12,
+    "rendered": true
+  },
+  "testsAdded": false,
+  "testsRun": false,
+  "standardProof": {
+    "command": "node tools/remake/characters/glm-r15-previews.mjs --standard-only",
+    "exitCode": 0
+  },
+  "finalProof": {
+    "command": "node tools/remake/characters/glm-r15-previews.mjs --reuse-standard",
+    "exitCode": 0,
+    "beforeAndAfterFullPixelMatch": true,
+    "frozenInputsUnchanged": 315,
+    "signedLayerRecordsVerified": 80
+  }
+}

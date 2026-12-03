@@ -1,0 +1,856 @@
+{
+  "id": "claude",
+  "name": "Claude",
+  "canvas": [
+    140,
+    226
+  ],
+  "method": "Complete posed mannequin using the exact authored body paint stack under the costume, plus the same-version head and bare hands; semantic vector components",
+  "nativeBorrowing": [
+    {
+      "part": "neck/torso",
+      "source": "1000016-436",
+      "nativeBorrowing": "实际短颈、非对称锁骨胸廓轮廓及皮肤局部gradient；原默认study内衣保留在素体稿，成装由Claude自己的衬衫覆盖，未把原生内衣冒充角色服装。"
+    },
+    {
+      "part": "abdomen/pelvis",
+      "source": "1000502-406",
+      "nativeBorrowing": "保留官方腹髋和素体短裤的绘制，重新刻画薄裤口和近侧拉褶。"
+    },
+    {
+      "part": "standard legs and feet",
+      "source": "Claude same-version geometric blocks and puppet joints",
+      "nativeBorrowing": "标准稿腿足为新绘。近腿沿重心轴通过膝和踝，脚底承重；远腿以更短的投影收入近腿后方，远跟抬起，脚尖向回。",
+      "anchors": {
+        "front": {
+          "knee": [
+            67.4,
+            154
+          ],
+          "ankle": [
+            66.45,
+            205.1
+          ],
+          "hemCenter": 65.7
+        },
+        "rear": {
+          "knee": [
+            74.3,
+            151.9
+          ],
+          "ankle": [
+            77.3,
+            199.4
+          ],
+          "hemCenter": 79.2
+        }
+      }
+    },
+    {
+      "part": "standard arms and hands",
+      "source": "Role-local p02 illustration and same-version body study; native parts remain in the compatible poses",
+      "nativeBorrowing": "R11: replace long inner-arm stripes with separate shoulder caps, elbow returns and wrist planes; round the thenar and foreshorten the heel with a short transverse wrist turn. Four fingertip contacts, wrist endpoints, book transform and sleeve coverage remain fixed.",
+      "bookPlacement": {
+        "source": "Claude standard illustration and same-version body blocks",
+        "anchors": {
+          "shoulder": [
+            54.97,
+            56.07
+          ],
+          "elbow": [
+            45.1,
+            96.9
+          ],
+          "wrist": [
+            47.29,
+            85.4
+          ],
+          "palm": [
+            46.4,
+            80.5
+          ],
+          "farThumb": [
+            42.35,
+            74.7
+          ],
+          "coverPads": [
+            [
+              51.43,
+              71.5
+            ],
+            [
+              55.47,
+              73.18
+            ],
+            [
+              55.86,
+              76.94
+            ],
+            [
+              54.86,
+              80.58
+            ]
+          ]
+        }
+      },
+      "skirtPlacement": {
+        "source": "Claude standard illustration and puppet wrist axis",
+        "anchors": {
+          "shoulder": [
+            79.88,
+            60.31
+          ],
+          "elbow": [
+            97.91,
+            93.7
+          ],
+          "wrist": [
+            98.08,
+            120.02
+          ],
+          "thumbContact": [
+            96.54,
+            130.9
+          ]
+        }
+      }
+    }
+  ],
+  "materialBorrowing": [
+    {
+      "unit": "cloth-black-pressure-return/patch",
+      "source": {
+        "id": "1031454-442",
+        "swfPath": "qq-show-fashion/fashion/raw/1031454-442.swf",
+        "swfSha256": "63b6fa5024027aab2dd1bfc51159d806699f4691255facf5553f9417c06ae6aa",
+        "svgPath": "qq-show-fashion/fashion/extracted/1031454-442.swf/frames/1.svg",
+        "svgSha256": "824111e1fc59140624a21e943acfa9d56caecb622490cf940477dedd8854dfde",
+        "swfHeader": {
+          "compression": "CWS",
+          "version": 8,
+          "declaredUncompressedBytes": 7178,
+          "fileBytes": 6923
+        },
+        "placedPaths": 53,
+        "gradients": 30,
+        "shapeId": "shape0",
+        "placedPathIndex": 19,
+        "subpathIndex": 0,
+        "originalSubpathSha256": "c8ab400dd3f456847bcd257bcb553f41045446aa3b15feae65a051201a08f7cd",
+        "originalPlacedMarkupSha256": "8187b50ba30f5a55cad99ed298e16b9e222d6bbaa98ceab117ad67ed87d9b7a6",
+        "originalDefsSha256": "4db6a3dad6068e542819d10062e31d3265816fe9dec384a404a5a0e294a79c6b"
+      },
+      "sourceFile": "paint-patch-local.svg",
+      "sourceFileSha256": "e3c9e7f2bd6349036af3199cee11356d85d09ce0f4fe0ddca321cde1b8c525d8",
+      "classification": "native-closed-color-plane-and-source-paint-patch",
+      "autonomousSilhouette": false,
+      "geometryEdits": [],
+      "scale": 1,
+      "derivation": "Rigid internal placement with warm monotonic palette; original subpath/dependencies/gradient matrices retained. Own enclosing silhouette clips the patch; no source patch becomes an outer contour."
+    },
+    {
+      "source": "D:\\LLM-show\\qq-show-fashion\\fashion\\extracted\\1026875-482.swf\\frames\\1.svg",
+      "sourceSvgSha256": "89c9fc7f24e63be734e8242bfc85eef132a9e3808ebd316d040aeb46a0163279",
+      "classification": "native complete long-hair component used as mother form for character-specific derived falls",
+      "originalComponentComplete": true,
+      "semanticDerivativesAreNotTheSmallMaterialUnits": true,
+      "originalPathDataEdits": [],
+      "placements": [
+        {
+          "name": "front-left-upper",
+          "curvedSemanticSelector": "M63 27C64 45 64 68 64 84C65 96 63 105 55 112C47 116 38 108 38 94C38 76 44 62 47 49C49 36 54 27 63 27Z",
+          "rigidTransform": "identity",
+          "scale": 1,
+          "specularStrength": 0.57,
+          "authoredInternalPaint": true,
+          "study": "R08/R09/R10/R11/R12/R13/R14: 1014731-482 shape0 p14.s0 and 1026875-482 shape0 p4.s8; returning fibres, split-reflection wedges, fine fans, short root valleys and R14 shoulder-fall concavities and unequal rejoining filament bundles follow each original fall, with the native outer curve and root registration retained."
+        },
+        {
+          "name": "front-right-upper",
+          "curvedSemanticSelector": "M77 27C88 28 94 45 97 61C102 78 100 94 94 105C88 113 79 110 77 102C74 90 75 76 76 63C76 48 76 36 77 27Z",
+          "rigidTransform": "identity",
+          "scale": 1,
+          "specularStrength": 0.53,
+          "authoredInternalPaint": true,
+          "study": "R08/R09/R10/R11/R12/R13/R14: 1014731-482 shape0 p14.s0 and 1026875-482 shape0 p4.s8; returning fibres, split-reflection wedges, fine fans, short root valleys and R14 shoulder-fall concavities and unequal rejoining filament bundles follow each original fall, with the native outer curve and root registration retained."
+        },
+        {
+          "name": "front-left-lower",
+          "curvedSemanticSelector": "M56.3 42.4C57.5 46.8 59.3 51.5 61.3 57.7C63 69 64 78 64 84C65 96 63 105 55 112C47 116 38 108 38 94C38 76 44 62 47 56C50 50 54.7 47.2 56.3 42.4Z",
+          "rigidTransform": "translate(-3 32) rotate(10 55 50)",
+          "scale": 1,
+          "specularStrength": 0.25,
+          "authoredInternalPaint": true,
+          "study": "R08/R09/R10/R11/R12/R13/R14: 1014731-482 shape0 p14.s0 and 1026875-482 shape0 p4.s8; returning fibres, split-reflection wedges, fine fans, short root valleys and R14 shoulder-fall concavities and unequal rejoining filament bundles follow each original fall, with the native outer curve and root registration retained."
+        },
+        {
+          "name": "front-right-lower",
+          "curvedSemanticSelector": "M86.3 43C87 49 91 54 94.6 62C102 78 100 94 94 105C88 113 79 110 77 102C74 90 75 76 76 63C78 54 82.3 47.8 86.3 43Z",
+          "rigidTransform": "translate(0 34) rotate(-10 86 50)",
+          "scale": 1,
+          "specularStrength": 0.29,
+          "authoredInternalPaint": true,
+          "study": "R08/R09/R10/R11/R12/R13/R14: 1014731-482 shape0 p14.s0 and 1026875-482 shape0 p4.s8; returning fibres, split-reflection wedges, fine fans, short root valleys and R14 shoulder-fall concavities and unequal rejoining filament bundles follow each original fall, with the native outer curve and root registration retained."
+        }
+      ],
+      "scale": 1,
+      "derivation": "Original outer fall curves and paint retained. Curved semantic selection isolates left/right falls; selected roots are joined beneath continuous upper falls/crown. Different rigid rotations/offsets rebuild Claude copper length, volume and curls. No raster, rectangular root crop, stretching, TPS, or internal material patch passed off as an outer silhouette."
+    },
+    {
+      "source": "D:\\LLM-show\\qq-show-fashion\\fashion\\extracted\\1014731-482.swf\\frames\\1.svg",
+      "sourceSvgSha256": "e27b3b1103bd5097847342fbc2c2581ce2f9c9da23f1a0869370f534fc30c32c",
+      "classification": "original complete side-part fringe/crown mother component",
+      "rigidTransform": "identity",
+      "scale": 1,
+      "originalPathDataEdits": [],
+      "derivation": "Same native side-part fringe source as the former inherited Claude crown; genuine crown/temple paint retained and recolored consistently with the new long copper falls. No flat inherited geometric caps or polygon-cut fringe."
+    }
+  ],
+  "clothVolumeBorrowing": {
+    "sources": [
+      {
+        "id": "1001072-442",
+        "svg": "D:\\LLM-show\\qq-show-fashion\\fashion\\extracted\\1001072-442.swf\\frames\\1.svg",
+        "svgSha256": "0c9ba77d4c610819eb530542bf9e71999cc12f64ef42db383cafc139b0f07a5b"
+      },
+      {
+        "id": "1017384-448",
+        "svg": "D:\\LLM-show\\workplace\\LLM-show-fashion\\ai-workspace\\workspace\\research\\official-female-catalog\\extracted\\1017384-448.swf\\frames\\1.svg",
+        "svgSha256": "36caca3267a5621698dbb55ade7c5b0ff9c172277f3ed64973d90030796b0fad"
+      },
+      {
+        "id": "1017384-430",
+        "svg": "D:\\LLM-show\\workplace\\LLM-show-fashion\\ai-workspace\\workspace\\research\\official-female-catalog\\extracted\\1017384-430.swf\\frames\\1.svg",
+        "svgSha256": "dcd1a9edc16ba49a87eb8c9d5750a88dc50bfd4c81cc4ad0bcf79a9cec60ad55"
+      }
+    ],
+    "inspectionFile": "D:\\LLM-show\\workplace\\LLM-show-fashion\\ai-workspace\\workspace\\research\\native-material-units\\inspection\\placed-paths.json",
+    "inspectionSha256": "a1f40eb48632ce321107ef497699c7848f6979dee21c78d4416e0f6d973eec4f",
+    "placements": [
+      {
+        "kind": "complete long-sleeve cloth mother, skin/rose/lace excluded",
+        "source": "1017384-448",
+        "sourceDefinition": "shape4",
+        "sourcePlacedPathIndices": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101
+        ],
+        "matrices": [
+          [
+            0.998157493105381,
+            0.060676345947833846,
+            -0.060676345947833846,
+            0.998157493105381,
+            3.8566943994402902,
+            -1.8351848019789756
+          ],
+          [
+            -0.99915538274853,
+            -0.04109161866656658,
+            0.04109161866656658,
+            -0.99915538274853,
+            89.32012107327189,
+            189.79553752611145
+          ]
+        ],
+        "scale": 1,
+        "sewingPattern": {
+          "side": "left",
+          "s": [
+            54.42,
+            56.34
+          ],
+          "e": [
+            45.1,
+            96.9
+          ],
+          "w": [
+            47.29,
+            85.4
+          ]
+        },
+        "joint": "Own continuous puff casing and a local compression bowl join the rigid cloth paint; distal native hand and forearm stub are not moved."
+      },
+      {
+        "kind": "complete long-sleeve cloth mother, skin/rose/lace excluded",
+        "source": "1017384-448",
+        "sourceDefinition": "shape4",
+        "sourcePlacedPathIndices": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101
+        ],
+        "matrices": [
+          [
+            0.9825769850621465,
+            -0.18585604221058377,
+            0.18585604221058377,
+            0.9825769850621465,
+            -11.636964377214353,
+            15.056278429625358
+          ],
+          [
+            0.917897161335362,
+            0.3968183478778223,
+            -0.3968183478778223,
+            0.917897161335362,
+            50.76438585766199,
+            -29.089621170283685
+          ]
+        ],
+        "scale": 1,
+        "sewingPattern": {
+          "side": "right",
+          "s": [
+            81.44,
+            60.55
+          ],
+          "e": [
+            97.91,
+            93.7
+          ],
+          "w": [
+            98.08,
+            120.02
+          ]
+        },
+        "joint": "Own continuous puff casing and a local compression bowl join the rigid cloth paint; distal native hand and forearm stub are not moved."
+      },
+      {
+        "kind": "complete fitted white shirt mother paint under the own cape/jabot/corset",
+        "source": "1001072-442",
+        "sourceSvgSha256": "0c9ba77d4c610819eb530542bf9e71999cc12f64ef42db383cafc139b0f07a5b",
+        "scale": 1,
+        "rigidTransform": "identity",
+        "ownBoundary": "M55.52 60.91C60.56 57.8 65.25 58.36 69.24 60.9C72.35 58.71 76.82 58.58 80.71 61.45C82.16 67.97 82.54 75.51 80.07 80.58C78.65 84.04 78.64 86.34 79.93 89.62C81.03 92.23 82.87 95.38 84.88 98.24L89 104.1C77.3 108.8 64.9 106.7 54.6 103.2C57.1 98 60.03 91.02 59.12 86.13C58.51 84.27 57.53 82.4 57.3 80.53C55.02 74.75 53.47 67.78 55.52 60.91Z",
+        "authoredContactPlanes": "20261110: curved underarm compression, bust lift, waist-corset contact and returned small fold; no anatomy silhouette edits."
+      },
+      {
+        "kind": "self-authored unequal chest frill faces, folded returns and bodice contact shade",
+        "visualReferences": [
+          {
+            "source": "1001072-442",
+            "shape": "shape0",
+            "placedPathIndex": 0,
+            "subpathIndex": 13,
+            "region": [
+              73.147,
+              92.732,
+              79.492,
+              103.29
+            ],
+            "svgSha256": "0c9ba77d4c610819eb530542bf9e71999cc12f64ef42db383cafc139b0f07a5b"
+          },
+          {
+            "source": "1018139-421",
+            "shape": "shape0",
+            "placedPathIndex": 2,
+            "subpathIndex": 4,
+            "region": [
+              52.3,
+              106.55,
+              59.9,
+              121.9
+            ],
+            "svgSha256": "f659a012bc180e693c643a13c58edc4afba693d50ab882520477657bc0e701a1"
+          }
+        ],
+        "geometryTransfer": "none; native pressure convergence, staggered ruffle returns and short dark seams studied visually, then drawn for the existing Claude neckline and chest",
+        "connectivity": "Existing outer frill boundary, tie/collar root and thorax transform retained. A small falling cast belongs to top and ends above the corset."
+      },
+      {
+        "kind": "six native waist-hung long pressure/return planes",
+        "source": "1017384-430",
+        "sourceSvgSha256": "dcd1a9edc16ba49a87eb8c9d5750a88dc50bfd4c81cc4ad0bcf79a9cec60ad55",
+        "sourcePlacedPathIndices": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "rigidTransform": "translate(0 17)",
+        "scale": 1,
+        "outerOpacity": 0.66,
+        "fillDerivation": "Original black planes recolored warm brown; six relative source alpha levels and original paint order retained under uniform .66 opacity. No skirt silhouette, scalloped border, roses or lace substituted.",
+        "ownBoundary": "M64 104.5C68.4 106.2 72.9 107.2 77 105.7C77.7 132.6 82.7 160.8 92.2 186.5L98.3 204.019C97.654 203.948 95.716 203.853 94.424 203.591C93.131 203.329 91.839 202.937 90.547 202.447C89.255 201.957 87.963 201.296 86.671 200.651C85.378 200.006 84.086 199.223 82.794 198.579C81.502 197.935 80.21 197.265 78.918 196.785C77.625 196.306 76.333 195.923 75.041 195.702C73.749 195.481 72.457 195.419 71.165 195.462C69.873 195.505 68.58 195.699 67.288 195.961C65.996 196.223 64.704 196.606 63.412 197.032C62.12 197.458 60.827 197.986 59.535 198.518C58.243 199.05 56.951 199.661 55.659 200.225C54.367 200.789 53.075 201.39 51.782 201.901C50.49 202.412 49.198 202.903 47.906 203.29C46.614 203.677 45.322 203.996 44.029 204.226C42.737 204.456 41.445 204.593 40.153 204.671C38.861 204.749 37.569 204.737 36.276 204.692C34.984 204.647 33.046 204.449 32.4 204.4C44.9 175.6 51.4 145.9 57.2 123.7Z",
+        "authoredLoadPlanes": "20261110: one curved side-to-front skirt turn, unequal central weight line and local hem return; continuous from waist rather than repeated full-length bands."
+      }
+    ],
+    "notes": "Own Claude ivory/orange/black tailoring remains the same garment in standard and compatible poses. Original source d/paint are transparently retained where used; source truth does not assign an art score."
+  },
+  "humanReviewRepair": {
+    "date": "2026-11-10",
+    "basis": "human_review_newest.txt; old Claude clothing95±1 and near-native orange hair are calibration only, not this candidate score.",
+    "protected": [
+      "native orange front/back hair",
+      "face/features",
+      "complete trunk/neck/legs and right arm/hand",
+      "same garment/boot/book design; standard left sleeve and book placement follow the repaired grip"
+    ],
+    "authoredChanges": [
+      "Shoulder sleeve cylinder and inside-elbow pressure gradients follow the same native cloth mother and the actual sewing pattern.",
+      "White bodice receives curved underarm/bust/waist-corset contact planes, clipped inside the existing own blouse.",
+      "Long inner skirt gains one asymmetric continuous fold turn and short hem return; retained original waist-hung native pressure planes reduced to .66 opacity.",
+      "Book page edge, leather spine and cover turn receive local thickness/light patches; no palm displacement."
+    ],
+    "acceptance": "Pending independent current-input98/90 and complete standard-body review; no artist-assigned score."
+  },
+  "round15Repair": {
+    "baseline": "Passed signed R14 input 56e9961b637478a084b0533c8f98fed3639990b49644b25e703194a2b204b298",
+    "priorities": [
+      "HUM-R08-06",
+      "R14-CLAUDE-01"
+    ],
+    "hair": "Same narrow braid axis and cell contours, with unequal recessed casts, separate overpassing bundles and tapered split/return fibres; original mothers, root/crown/fringe and long locks retained.",
+    "cloth": "Upper-arm and inner-forearm pressure faces release in each existing joint frame and stop before shoulder/cuff seams. Right ivory overdrape gains a short flower-directed concavity and soft reflected face, with separate hanging and lifted variants; outer seam and hem unchanged.",
+    "protected": "R14 body/anatomy, book grip/prop, identity/face/features, crown/back hair, shoulder/collar/chest/waist and all casing/cuff geometry, orange lip, boots and twelve target bindings retained.",
+    "remaining": "Reference braid count, outer long light bands, dense hem lace and microreflection remain partly simplified; R14-CLAUDE-03 palm/chest/hip transitions unchanged. Independent review pending; no author score."
+  },
+  "round14Repair": {
+    "baseline": "Passed signed R13 input f7b5d387c8789e445d4b5389bfacc7dc5063d7b2578e65659343889d495aab52",
+    "priorities": [
+      "HUM-R08-06",
+      "CL-R13-01"
+    ],
+    "hair": "Inner shoulder-fall reflections now have a concave face and unequal filament bundles sharing roots, diverging at the bend and rejoining; original mother contours, alpha, selectors, transformations, crown and braid retained.",
+    "cloth": "Ivory left hip-to-flower overdrape gains a short loaded release, reflected face and short return;56 hem fans redistribute under local seam pull and actual lifted-hem curvature. Original seams, foot lift, embroidery, orange soft lip and waist contact retained.",
+    "nativeStudy": "Visually compared R13 1005072-482 and1014947-482 fine lock grouping,1014731-482 shape0 p14.s0 curl and1026875-482 shape0 p4.s8 long return;1018252-421 nested purple skirt,1015358-421 gathered black skirt and1018139-421 shape0 p2.s4 short return. New art authored locally, no new native geometry transfer.",
+    "protected": "R13 anatomy/body, compact book grip, face/features, crown/rear shell/headwear, top/collar/shoulder/chest/sleeve/wrist/waist, boots, orange lip and all12 native target bindings remain exact.",
+    "remaining": "CL-R13-02 palm-belly/chest-hip transitions unchanged; reference braid count/dense lace, some outer long bands and sleeve reflection regularity remain for later verification. No author score."
+  },
+  "round13Repair": {
+    "baseline": "Passed signed R12 input 20dc9c4b1158f5bd61634c4ce25850ff39eab9b276d5cca449b8bf07e3938d19",
+    "priorities": [
+      "HUM-R08-06",
+      "CL-R12-01"
+    ],
+    "hair": "Reworked selected long-band centers into tapered concave faces with shorter offset peaks and diverging fine fibres; upper/lower falls have unequal release. Existing small braid cells now separate recessed knots from reflected crossing faces. Original mother paths, alpha, root selectors and transforms remain.",
+    "cloth": "Two unequal linen knee-release folds and a short rear-foot return break the lower ivory field; selected broad hem fans turn into nested folds above retained lace. Same waist-hung fitting and foot lift, embroidery and orange soft lip unchanged.",
+    "protected": "Passed R12 body/anatomy and compact book grip, face/features/crown/headwear, top/collar/shoulder/chest/sleeve/cuff/waist, boots, original hair mother geometry, and all12 native target bindings unchanged.",
+    "remaining": "CL-R12-02 palm-belly thickness and chest/hip planes deliberately retained; original dense lace/braid count, upper outer wide bands and M2/M3 sleeve light regularity remain for independent verification. No author score."
+  },
+  "round12Repair": {
+    "baseline": "Passed signed R11 input 9738df684a3a55c9f203e2fd99764959d2d731ff67971014291d37ce7eaa04fa",
+    "priorities": [
+      "HUM-R08-06",
+      "CL-R11-01"
+    ],
+    "hair": "Selected broad reflective bands in the four established falls receive short concave facets and unequal splitting peaks; the narrow inner braid gains alternating undercrossing shadows and short overcrossing glints inside the original cells. Mother contours, selectors, transforms, roots and tips are retained.",
+    "cloth": "The56 existing hem fans are redistributed by actual hem slope and localized gathers; short returns and narrow highlights follow their angle. New concave/reflected planes break the left ivory overdrape and inner linen into loaded soft surfaces in standard and fitted hanging variants, underneath existing embroidery.",
+    "nativeStudy": "Visually confirmed R11 native1002062-482 wave fall and1026875-482 ponytail,1014731-482 shape0 p14.s0 and1026875-482 shape0 p4.s8 root/S-return,1018139-421 shape0 p2.s4 layered return,1017290-421 shape0 p10.s0 long skirt and1015358-421 black skirt curved folds. All new paths are authored; no new source geometry transplant.",
+    "protected": "R11 body/anatomy/mannequin, compact book hand and contact cast, calm face/features, crown/fringe/rear shell, headwear, top including collar/shoulder/sleeve/cuff/chest/waist attachment, boots, orange soft lip and all12 compatible target bindings remain exact.",
+    "remaining": "CL-R11-02 local palm-belly thickness and chest/hip subtlety are preserved for later targeted review; some outer wide hair ribbons, original loose-lock/braid count and complete dense lace remain simplified. Independent R12 review pending."
+  },
+  "round11Repair": {
+    "baseline": "Signed R10 input 5dbf7e0bf4f54f110bf288f8f077b841701bbcb3b9a58968865fc1519b87af30",
+    "priorities": [
+      "CL-R10-02",
+      "HUM-R08-06",
+      "CL-R10-01"
+    ],
+    "body": "Actual standard shoulder/chest soft planes, rounded thenar and shortened heel reading; long arm/thigh/knee/calf inner stripes replaced by separate tapered joint returns. Same bare and dressed anatomy pieces; fingertip contacts, wrists, shoulder/elbow axes and feet remain fixed.",
+    "hair": "Four established falls receive short root-valley branches with unequal rejoining rims. Broad upper reflection span reduced; original mother geometry, selectors, transforms and fine braid retained.",
+    "cloth": "Hem attachment/lift unchanged; 42 alternating fans replaced by 56 clustered wide fans and close underfolds with varying depth, dark returns and small open-loop lace. R10 orange soft arc and all embroidery remain exact.",
+    "nativeStudy": "Visually compared signed R10 native body1/8/9 shoulder and short elbow returns; 1014731-482 shape0 p14.s0 and1026875-482 shape0 p4.s8 hair;1018139-421 shape0 p2.s4 ruffle return,1031454-442 shape0 p19.s0 pressure turn and1017290-421 shape0 p10.s0 long skirt. New paint is authored; no new source geometry transplant.",
+    "protected": "Existing sleeve cut/coverage, collar, chest frill, corset/waist attachment, crown/fringe/rear shell, face/features, headwear, book geometry and transform, boots and twelve compatible native anatomy bindings. Prop pressure cast follows the shared new hand contour.",
+    "remaining": "Independent review needed for shoulder/palm naturalness and all shortened joint planes; residual wide outer fall reflections, reference fine braid density, and continuous lace coverage remain simplified."
+  },
+  "round10Repair": {
+    "baseline": "Signed R09 input 7d38e4a747eb4f28bd2b1f06bcc00a8a92ee3b6fae36593c9dff2da75c37f1f6",
+    "priorities": [
+      "CL-R09-01",
+      "HUM-R08-06"
+    ],
+    "cloth": "Orange mouth rebuilt as a sagging loaded arc with a real rolled lip, short dark undercut and asymmetric lining; former parallel diagonal piping removed. Existing42 hem roots gain locally clustered depth and alternating tucked fans; all embroidery and waist pendants retained.",
+    "hair": "Four established falls gain grouped fine rim/shadow fans with common roots and rejoining ends. Existing narrow right braid extends along the visible chest-side fall with15 unequal interwoven cells and separate tapered ends.",
+    "nativeStudy": "Visually confirmed R09 N3 native1018252-421 returned skirt planes plus1018139-421 shape0 p2.s4 thin ruffle,1014731-482 shape0 p14.s0 curl valley and1026875-482 shape0 p4.s8 split long strand. New paths are authored; no new native geometry transplant.",
+    "protected": "Body/anatomy, shoulder/neck/chest/sleeve/wrist, corset/waist contact, book/grip, face/expression, headwear, rear shell, shoes and all target bindings retained.",
+    "remaining": "CL-R09-02 shoulder/palm/limb volume unchanged; some outer wide strands and dense original lace remain simplified. Independent current-input review pending."
+  },
+  "round09Repair": {
+    "baseline": "Signed R08 input a850b6fd94818d574d6adabec89c83bcc406775fdc61bb9a96e4e8349369e3bc",
+    "priorities": [
+      "CL-R08-01",
+      "HUM-R08-06"
+    ],
+    "hair": "Existing four long falls now have converging dark wedges, unequal fine reflective rims and forks that close at the inward turns. Previous braid/fibres, root selectors, silhouette gaps and transforms retained.",
+    "cloth": "Apron free turn is now a curved soft lip with a sagging lining, local undercut and contour-following piping. Petticoat changed from 24 rounded cylinder folds to 42 thin unequal overlapping fans, short dark returns and narrow crests using the unchanged hem attachment/lift.",
+    "nativeStudy": "Visually confirmed 1014731-482 shape0 p14.s0 curl valley,1026875-482 shape0 p4.s8 long strand split,1018139-421 shape0 p2.s4 thin layered ruffle,1031454-442 shape0 p19.s0 local dark return and signed R08 07-material native1015358-421 skirt folds. New local paths are authored, not stretched source patches.",
+    "protected": "Shoulder/neck/chest/sleeve/wrist garment interfaces, waist attachment and tails, book/hand, all anatomy, crown/fringe/rear hair, face/expression, headwear, shoes and all12 target bindings unchanged.",
+    "remaining": "CL-R08-02 standard shoulder/palm/knee/ankle volume remains. Some outer long locks and simplified lace density still require independent visual verification."
+  },
+  "round08Repair": {
+    "baseline": "Signed R07 input 8ecefeca6fc1987f3b41e8c6c6193a2ef8fa1f515425fe680da21daa88a472dd",
+    "priorities": [
+      "HUM-R08-06",
+      "CL-R07-01",
+      "CL-R07-03"
+    ],
+    "hair": "Four existing copper falls keep their original roots, silhouette selectors and rigid transforms. Broad light paint is compressed, with new curved separation valleys, unequal tapered fine strands and a small inner braided sub-lock.",
+    "cloth": "The existing orange apron keeps its waist and diagonal landmarks but its former straight returned plane gains curved weight, a short dark undercut, local light and pressure from the waist. Gold piping follows the loaded curve.",
+    "nativeStudy": "Visual references:1014731-482 shape0 p14.s0;1026875-482 shape0 p4.s8;1017290-421 shape0 p10.s0;1017384-448 shape2 p52.s5 (bodice compression, not an exposed sleeve). New local planes/fibres self-authored; original mother geometry retained.",
+    "protected": "Top including repaired chest frill, all anatomy/joints/hands/book, face/features/crown/headwear, rear shell, shoes and compatible target bindings unchanged.",
+    "remaining": "Other repeated lock highlights, outer scattered strands, dense hem layers and standard shoulder/palm volume await further verification."
+  },
+  "round07Repair": {
+    "baseline": "Signed R06 input e09174912508cb7d47f0f2e08bf844204dc0ab817fa0c97a8b6f9134ce6fdac8",
+    "finding": "CL-R06-01 P1, visible asymmetric orange apron and waist-side black pendant; CL-R06-04 chest cloth continuation after explicit team release.",
+    "clothes": "Preserve the earlier diagonal orange apron, returned copper lining, black facing and waist pendant. Native-informed chest frill now has unequal faces, staggered short returns and a small contact cast over the bodice. The floor-length insert, ivory outer drapes, collar and tie roots stay intact.",
+    "nativeStudy": "Visually confirmed 1001072-442 shape0 p0.s13 pressure convergence and 1018139-421 shape0 p2.s4 staggered ruffle return/dark seam. New frill art is self-authored; no new native geometry transfer.",
+    "connectivity": "Only top and bottom art differ from frozen R06; this continuation changes only top and preserves prior R07 bottom bytes. Chest frill shares the existing thorax transform; all shoulder/elbow/wrist/book-contact and hip/knee/ankle/foot joints and twelve compatible bindings remain unchanged.",
+    "remaining": "Dense hem layers, repeated hair highlights/fine braids and standard shoulder/palm volume remain for independent review."
+  },
+  "round06Repair": {
+    "baseline": "Frozen results/R05/claude, former R65 working build.",
+    "clothes": "A variable-width cape return and unequal glints describe the sleeve-facing lip. Two short waist release folds enter the existing ivory drape. Pose-0 mixed skirts receive a tighter lowered-hand contact shade; compatible waist binding receives a local fading cast.",
+    "protected": "Body, hands, fingers, shoes, face, expression, all hair, accessories and book remain unchanged. No new score or acceptance."
+  },
+  "round65Repair": {
+    "prior": "R64 top/bottom, top/hands, and standard identity review.",
+    "hair": "Two fine, asymmetrical front waist branches separate from the established copper locks. The crown and dark rear shell keep their R57 mass.",
+    "clothes": "The orange skirt insert starts at a narrower waist tuck, with an unequal return and small transition into the long fall. The native lowered palm casts a short shadow on the underlying ivory side panel. The raised cuff adds a small turned lip in shadow."
+  },
+  "round64Repair": {
+    "prior": "R63 IAB review and Claude torso/pelvis reference.",
+    "body": "Tilt the thorax and neck toward the book while keeping the pelvis underneath the weighted leg. Move both upper arm roots to the new shoulders and bridge the side contours into the waist.",
+    "clothes": "The cape and jabot share the upper body turn, while the cut bodice and upper sleeve roots follow the shoulders into the established corset and wrists. Shorten the near velvet return and tighten the shadow under the ivory overlap.",
+    "compatible": "Separate the short raised inner elbow compression shadow from the cuff contact, using different directions and lengths."
+  },
+  "round63Repair": {
+    "prior": "R62 N5 top/bottom and N2 top/hands.",
+    "skirt": "The near velvet edge rounds at the hip and the diagonal tuck closes above the visible forearm. The opposite face of the ivory side panel thins toward the point of the turn.",
+    "sleeve": "The raised inside elbow narrows into a curved return. A short cuff lip turns toward the measured wrist and the shadow is concentrated between fabric and hand."
+  },
+  "round62Repair": {
+    "prior": "R61 N4 top/bottom on native Fashion and the standard geometry and puppet study.",
+    "body": "Turn the far waist inward under the chest and reopen it toward the pelvis. The fitted linen panel and upper corset seam follow the revised waist while retaining shoulder, sleeve, book and hip contact.",
+    "skirt": "The near hip pulls the velvet on a shorter diagonal. The far hip hangs into a longer vertical return, with a darker layer under the outer ivory roll. Vary the turning depth around the two sides of the petticoat."
+  },
+  "round61Repair": {
+    "prior": "R60 top/hands review and lower wrist in the standard JPG and same-version block and joint studies.",
+    "body": "Bring the lower elbow and wrist slightly in toward the skirt and carry the forearm edge into the hand while keeping the thumb on the same cloth gathering.",
+    "sleeve": "The compression bowl follows the new lower elbow. The fitted linen guard narrows with the forearm, with a short turned face and an interrupted thread glint. The standard and pose-0 cuff recess follows the real hand opening.",
+    "compatible": "Add a short folded turn on the lowered native sleeve and place different-width recess shadows on the two cuff edges."
+  },
+  "round60Repair": {
+    "prior": "R59 N3 top/bottom articulation and N4/N1 compatible book contact.",
+    "sleeve": "Follow the measured elbow and existing wrist interface. The raised sleeve turns inward around the joint, with a tapered lacing guard and short cuff opening.",
+    "skirt": "Interrupt the cream turned edge at the lower overlap and concentrate the pressure shadow where the warm return clears the velvet.",
+    "book": "Four short contact accents deepen the fingertip cast at the unchanged book angle and native hand pose."
+  },
+  "round59Repair": {
+    "prior": "R58 N4 hands with prop, N1 body with bottom, N3 body with shoes.",
+    "book": "The compatible downturned hand retains the actual wrist and finger pads. A slightly foreshortened book turns across the native palm, with a small far-web overlap and pressed cast at the near pads.",
+    "skirt": "Tailored convex hip faces and shorter folded velvet planes link the waist to the long skirt. The right overdrape uses a narrowed fold return and darker lining below the cream face.",
+    "shoes": "The laced front boot rounds into a shallow toe-cap return. The profile boot rounds and gains a distinct front edge above its sole."
+  },
+  "round58Repair": {
+    "prior": "R57 browser review and Claude same-version geometry and puppet joints.",
+    "stance": "The standard near knee and planted ankle align under the trunk. Pull the rear thigh back, foreshorten the calf, turn the foot in and raise the heel behind the planted foot. The native belly and shorts stay in the study, with tailored cuff returns.",
+    "clothes": "Both boots follow the same new ankles. A shared standard hem passes over the two boots and the linen fold rise, petticoat seams and lower embroidery follow the load. Native shoe and hem contracts keep their original bindings."
+  },
+  "round57Repair": {
+    "prior": "Fashion human review of R56 and Claude standard JPG, A-pose and same-version geometry/puppet sheet.",
+    "hair": "Remove the wide rear curls, added inner falls and nape extensions from the standard and native-compatible assemblies. Keep the original subdued 402 crown shell and the refined visible front strands.",
+    "body": "Keep the original Fashion waist-to-foot registration. Bring the bent book elbow in under the wrist, align the sleeve and cuff with the new joint and soften the transition through both elbows and wrists.",
+    "hands": "Rebuild the irregular finger pads on the cover and tuck the thumb along the far spine. Relax the low palm onto the existing skirt gather and add a local cloth compression shadow."
+  },
+  "round56Repair": {
+    "prior": "R55 review asks for the small floral threadwork from the standard JPG and for different fold tension at the two feet.",
+    "standardSkirt": "Tailor linen fold faces along the raised forward knee and trailing boot, then embroider unequal copper stems on the ivory hem, pale stems on the copper panel and separate gold-floral marks on the dark side panels. The standard hem contour, petticoat and foot exposure keep their positions. Native-compatible skirt paths use the original dynamic adaptation."
+  },
+  "round55Repair": {
+    "prior": "R54 review notes that the front boot tongue is mostly hidden and shallow. Standard JPG shows cream leather with a brown crossed lace and a shaded recessed opening.",
+    "boots": "Use separate tongue face, left eyestay, underlap shadow and folded leather at the vamp. Five closely spaced eyelet pairs now follow the visible shaft, with warm raised thread above the leather. The boot silhouettes and standard and native foot registrations remain the same."
+  },
+  "round54Repair": {
+    "prior": "R53 review requests a sharper lapel and cape welt, with more material depth in the light cloth folds.",
+    "cape": "Tailor the left shoulder under load and the right free edge at different angles. Use a closed double-turn face with warmer lower pressure, raised piping and a brief interrupted stitch. The necklace and copper embroidery remain at the original anchors.",
+    "jabot": "Three unequal overlapping ivory folds are cut with separate convex and return planes. The fitted corset, arm cuff and all skirt fit paths remain on their existing geometry."
+  },
+  "round53Repair": {
+    "prior": "R52 multi-6-1 n5, native-body-6 and native-shoes-15: the floor-length lower hem obscures the raised foot and most of the boot shaft.",
+    "mixedSkirt": "At each native foot pose, taper the hem over the original knee, ankle and toe positions. Adjust lower velvet, ivory, copper and petticoat coverage together. The fit uses native body landmarks because the wardrobe compatibility file is keyed by body pose; it does not vary by an individual shoe SKU."
+  },
+  "round52Repair": {
+    "prior": "R51 portrait outer curls have similar widths along the outer turn. Standard JPG visibly separates thin outer branches and thicker curls coming out from behind the sleeve.",
+    "hair": "Draw distinctly asymmetric outer silhouettes and split lit faces from darker return faces at the turns. Vary the widths of the inner branches, taper both ends, and carry the same treatment into the short curves behind the shoulder in native mixes."
+  },
+  "round51Repair": {
+    "prior": "R50 multi-8-1 n2: the lower palm touches the book, while the long edge forms a hard angle with the wrist. Standard JPG shows a bound book with a distinct spine, rounded cover edge and visible page thickness.",
+    "book": "Shape the rounded leather edges separately from the inset page block. The spine turns as it approaches the hand, and the small contact cast follows the actual finger silhouette.",
+    "mixedBook": "For downturned native palms, anchor the same book lower on the spine and rotate its free side away from the wrist. Preserve the real hand parcel and the bond to the open presenting-palm family."
+  },
+  "round50Repair": {
+    "prior": "R49 raised cuff interior line. Standard JPG and A-pose show a shaped wrist flounce with a visible dark fold and ivory facing.",
+    "cuff": "Roll the sleeve mouth at both standard wrists. Match the asymmetric facing and shaded folds to the visible radial direction. Twelve pose variants fit the same cuff to the extrema of the measured native contact, with its opening directed toward the actual hand."
+  },
+  "round49Repair": {
+    "prior": "R48 light-bottom corset edge and standard JPG/turnaround outer skirt volume",
+    "mixedWaist": "A shallow stagger interrupts the lower facing, with a narrower warm cast under the curved corset seam and gradual returns at the sides.",
+    "skirt": "Both ivory swags now show the front roll and warm lining, with two different fold depths on the right. The lifted standard rosettes sit higher on the fabric. Vary petticoat depth, direction and shadow under the seam while keeping original toe compensation."
+  },
+  "round48Repair": {
+    "prior": "R47 multi-3-1 n4 with native short pale fringe and heavy shoulder cape. Standard JPG and A-pose show curl branches turning separate from the main fall.",
+    "mixedHair": "Re-register both copper lower locks inward toward the back and give the nape a continuous connection to the unshifted archive crown. A separate curl remains at each shoulder, and the ends follow the inward fall beneath the cape.",
+    "standardHair": "Open six unequally curved outer branches over the inner native hair volume, with smaller airy openings and tapered lighter faces. Keep the same crown datum and face-framing pieces."
+  },
+  "round47Repair": {
+    "prior": "R46 pair-top_hands and multi-4-1 waist edge, standard JPG book and lowered hand, A-pose wrist construction, same-version body study",
+    "compatibleWaist": "Narrower fitted corset with an asymmetric hem facing, two receding flank planes and shorter lacing. Native bottoms are drawn from the original target without a shared color overlay.",
+    "standardHands": "Staggered book fingers stretch over the cover. The lowered forearm runs more smoothly to a wider wrist and the falling fingertips sweep past the skirt gather.",
+    "book": "The hand cast is clipped to the cover and shifted by a fraction of a stage pixel so it reads at the pad edges."
+  },
+  "round46Repair": {
+    "prior": "R45 hand review",
+    "book": "Rear thumb on the far spine, cover over the rear palm and ivory cuff, near knuckles and four short pads forward. Standard book rotated six degrees toward the upper arm at the same chest contact.",
+    "skirtHand": "Thumb folded toward the curled index at the skirt; outer fingers seen at unequal depths. Wider wrist flounce and softly turned palm.",
+    "headRegistration": "Retains R45."
+  },
+  "round45Repair": {
+    "source": "p02 and A-pose, 人类审校意见.txt",
+    "headRegistration": {
+      "axisX": 70,
+      "hairRoot": [
+        70,
+        24
+      ],
+      "neckTop": [
+        70,
+        50.5
+      ],
+      "faceAndHairStageTransform": "identity"
+    },
+    "skirtPinch": [
+      96.6,
+      130.8
+    ],
+    "scope": "Redrawn turned flank, low arm, pinching hand and gathered sleeve. Native face and features rebuilt at the same stage datum as their interchangeable native hair shells."
+  },
+  "pose": "左胸前握书，低置手捏住垂裙。右侧腰线内收，肘部略外展，前臂回向裙褶。",
+  "standardPoseRepair": {
+    "date": "2026-11-10",
+    "revision": 4,
+    "basis": "R30 mixed95/identity91/standard96: protect the restored pose and full forearm, repair ring-like palm root, uniform finger tubes, book contact depth and thin cloth returns.",
+    "arm": "R30 complete arm geometry and roughly19px forearm span protected. Wrist/palm paint and front-hand contour now form one tapered mass; right arm and trunk/legs unchanged.",
+    "grip": "R4 continuous palm and unequal curved digits keep the same(4,-6) chest placement. Identical rear-palm/front-hand pieces form both the complete bare study and the costume stack; no added wrist ring or per-finger closed tubes.",
+    "bookTransform": "translate(1 -8); follows the modestly raised/right-shifted complete grip while remaining at the left chest.",
+    "standardOnly": true,
+    "compatibleNativeHandsUnchanged": true,
+    "artAcceptance": false
+  },
+  "proportions": {
+    "canvas": [
+      140,
+      226
+    ],
+    "head": "沿用原Fashion脸型，不缩放或拉尖",
+    "shoulders": [
+      [
+        54.97,
+        56.07
+      ],
+      [
+        79.88,
+        60.31
+      ]
+    ],
+    "elbows": [
+      [
+        45.1,
+        96.9
+      ],
+      [
+        97.91,
+        93.7
+      ]
+    ],
+    "wrists": [
+      [
+        47.29,
+        85.4
+      ],
+      [
+        98.08,
+        120.02
+      ]
+    ],
+    "waist": [
+      70.3,
+      89
+    ],
+    "pelvis": [
+      72,
+      110
+    ],
+    "knees": [
+      [
+        67.4,
+        154
+      ],
+      [
+        74.3,
+        151.9
+      ]
+    ],
+    "ankles": [
+      [
+        66.45,
+        205.1
+      ],
+      [
+        77.3,
+        199.4
+      ]
+    ]
+  },
+  "sources": [
+    "qq-show-fashion/fashion/extracted/1000016-436.swf/frames/1.svg",
+    "qq-show-fashion/fashion/extracted/1000018-406.swf/frames/1.svg",
+    "qq-show-fashion/fashion/extracted/1000017-448.swf/frames/1.svg",
+    "qq-show-fashion/fashion/extracted/1023351-421.swf/frames/1.svg",
+    "qq-show-fashion/fashion/extracted/1001072-442.swf/frames/1.svg",
+    "qq-show-fashion/fashion/extracted/1014731-482.swf/frames/1.svg",
+    "LLM-show-fashion/ai-workspace/resources/references/claude.jpg"
+  ],
+  "round4Repair": {
+    "baselineRound": 30,
+    "baseline": "mixed95/identity91/standard96; pose=true",
+    "hand": "Continuous rear/front palm mass and a single external digit contour replace closed finger tubes and an outlined root ring; R30 complete arm curves stay unchanged.",
+    "book": "Same own leather book with actual curved page-block depth and a narrow hand-derived contact cast clipped to the physical book. Native wrist/finger parcels and source anchors unchanged.",
+    "cloth": "Closed return faces at shoulder cape, lower sleeves and long drapes; no palette retuning for hue/value/saturation.",
+    "artScore": null
+  },
+  "round5Repair": {
+    "baselineRound": 33,
+    "baseline": "mixed97/identity91/standard-body98; pose=true",
+    "scope": "Bottom only: broad waist-to-flower weight surfaces and smoothly tapering returned cloth replace the long bright strips and separate hard lower lips. Copper panel weight follows an unequal curved fall. Same native inner-skirt pressure source, garment silhouette, flowers, embroidery and hue families retained.",
+    "protected": "Every non-bottom standard layer and all seven anatomy layers; all non-bottom compatibility layers/anatomy, native source selection, transforms and twelve book/hand bindings.",
+    "artScore": null
+  },
+  "round40Repair": {
+    "source": "ZipZipPipe p02, ai-reference/claude/standard.jpg and A-POSE.md",
+    "scope": "Right shoulder cape only: extend the ivory overfold to the sleeve, give it separate falling and returned cloth faces, and sew the copper aster into the face of the fold. The existing left cape, sleeves, underlying shoulder seams, grips, body and other layers are protected.",
+    "artScore": null
+  },
+  "round42Repair": {
+    "source": "R41 identity: reference forward boot and ivory ruffle were obscured.",
+    "scope": "Lift the standard skirt at the forward boot, keep the far drop, and register the ivory pleats, velvet edge and embroidered linen inset to the same asymmetric weight. Standard shoes and all hanging mixed hem geometry remain as before.",
+    "artScore": null
+  },
+  "round44Repair": {
+    "source": "ZipZipPipe p02 standard.jpg and Claude-local README; A-pose front checks jacket and skirt layering, profile checks the return, and extrapolated back details are not treated as author art.",
+    "scope": "Open the outer ivory skirt panel at the right weight point, turn its edge over a visible copper lining, and bind a raised dark floral tie to the same panel. Existing sole registration and neckline, book grip and arm contour are unchanged.",
+    "artScore": null
+  },
+  "changes": [
+    "R4在R30基础上统一掌根肉面和不等粗曲指，保护已恢复姿势、原前臂与原生兼容掌轴；书增加真实页块/接触影，上衣与裙片增加返回面厚度。等待新独立评分。",
+    "20261110姿态审计返修：废弃肩旁摆手；标准左臂和包握掌局部重绘，四指斜覆书封、拇指对握书脊；完整裸掌的同一结构拆为成装后掌/前指。",
+    "书从肩旁下移至左胸，标准袖裁片/袖口随新肘腕重建；兼容原生目标掌坐标不改。",
+    "保持本日共享衣料细化、铜发、五官、完整腿/躯干和右臂/手。新姿态必须新轮独立复审，不沿用旧素体98。"
+  ],
+  "priorClothIterationChanges": [
+    "20261110人评返修：保护头发、脸、完整素体和手；共享衣料函数增加沿肩臂/肘弯/胸腰的连续受力渐变，裙片新增体积色阶与不等长折返，书本新增页块厚边。待独立复评，不沿用旧分。",
+    "第五稿保护R16所审标准体98/pose=true与前后发98：完整436/0502/448原臂掌、脸与神态、铜发和发饰的实际导出字节均不改。",
+    "乳白胸衣以1001072完整白衬衣paint作母版，长袖以1017384-448真正袖料shape4作母版逐上臂/前臂刚性注册，再用自己的连续泡袖裁片和局部肘压面接续；不把腰挂裙褶旋入手臂。原掌和官方腕接口不动。",
+    "领下重复U短褶重建为不对称垂落与斜向折回，保留黑领结和花。",
+    "内裙采用1017384-430六档长压面原顺序，统一暖色与透明度；自己的左右覆帘重建宽窄连续的受力和返面，混搭原生掌未提裙时改为腰挂，同款层裙/花/配色保留。",
+    "自己的皮书增加书脊、页块、封底厚边和局部反光；自己的奶油系带踝靴按鞋口/踝压/脚背/鞋底重分局部明暗，原鞋型与全部官方7足型绑定保留。"
+  ],
+  "reviewStatus": "R15 braid over-under fibres, local sleeve pressure returns and right ivory flower release await independent review; passed R14 body, identity and fit retained.",
+  "uncertainties": [
+    "Lowered elbow and pinch anatomy are interpreted beneath the reference sleeve. The twelve mixed poses use the original native joints and hands."
+  ],
+  "parts": [
+    "rear-leg",
+    "front-leg",
+    "torso",
+    "neck",
+    "left-arm",
+    "right-arm",
+    "hands"
+  ],
+  "bodyPaintOrder": [
+    "rear-leg",
+    "front-leg",
+    "torso",
+    "neck",
+    "left-arm",
+    "right-arm"
+  ],
+  "layers": [
+    "back",
+    "back-hair",
+    "body",
+    "shoes",
+    "bottom",
+    "top",
+    "face",
+    "features",
+    "front-hair",
+    "headwear",
+    "hands",
+    "prop",
+    "fingers",
+    "effect"
+  ],
+  "bounds": {
+    "left": 15,
+    "top": 17,
+    "right": 117,
+    "bottom": 220
+  },
+  "pathCount": 2699,
+  "sha256": "287c6fd674378e268668abe7f339625f2b7d08ec29626ca7d13beadb74eab1ea"
+}

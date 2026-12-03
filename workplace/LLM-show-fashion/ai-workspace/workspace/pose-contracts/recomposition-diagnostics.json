@@ -1,0 +1,60 @@
+{
+  "nativeHash": "d68eec334e39f69a89bd6c05fb8c91a56a781df2a353bcc97ceb59ac3d34fabc",
+  "diagnostics": [
+    {
+      "family": "pose-0",
+      "sourceId": "1000017-448",
+      "sourcePathCount": 45,
+      "changedPixelsOver2": 0,
+      "changedNativeAreaEquivalentPx": 0,
+      "maxChannelDelta": 2,
+      "meanMaxChannelDelta": 0.00006377551020408164,
+      "method": "4x render, white-composited RGB; raw clipped to union of declared arm/hand semantic regions versus actual catalog left-arm+right-arm+hands. Diff magenta intensity is maximum channel delta. Not an art score."
+    },
+    {
+      "family": "pose-1",
+      "sourceId": "1023350-421",
+      "sourcePathCount": 77,
+      "changedPixelsOver2": 6,
+      "changedNativeAreaEquivalentPx": 0.375,
+      "maxChannelDelta": 5,
+      "meanMaxChannelDelta": 0.0006505102040816326,
+      "method": "4x render, white-composited RGB; raw clipped to union of declared arm/hand semantic regions versus actual catalog left-arm+right-arm+hands. Diff magenta intensity is maximum channel delta. Not an art score."
+    },
+    {
+      "family": "pose-2",
+      "sourceId": "1023351-421",
+      "sourcePathCount": 33,
+      "changedPixelsOver2": 6,
+      "changedNativeAreaEquivalentPx": 0.375,
+      "maxChannelDelta": 5,
+      "meanMaxChannelDelta": 0.0007015306122448979,
+      "method": "4x render, white-composited RGB; raw clipped to union of declared arm/hand semantic regions versus actual catalog left-arm+right-arm+hands. Diff magenta intensity is maximum channel delta. Not an art score."
+    },
+    {
+      "family": "pose-3",
+      "sourceId": "1023352-421",
+      "sourcePathCount": 42,
+      "changedPixelsOver2": 13,
+      "changedNativeAreaEquivalentPx": 0.8125,
+      "maxChannelDelta": 17,
+      "meanMaxChannelDelta": 0.001288265306122449,
+      "method": "4x render, white-composited RGB; raw clipped to union of declared arm/hand semantic regions versus actual catalog left-arm+right-arm+hands. Diff magenta intensity is maximum channel delta. Not an art score."
+    },
+    {
+      "family": "pose-4",
+      "sourceId": "1031454-442",
+      "sourcePathCount": 10,
+      "changedPixelsOver2": 1,
+      "changedNativeAreaEquivalentPx": 0.0625,
+      "maxChannelDelta": 3,
+      "meanMaxChannelDelta": 0.00021258503401360543,
+      "method": "4x render, white-composited RGB; raw clipped to union of declared arm/hand semantic regions versus actual catalog left-arm+right-arm+hands. Diff magenta intensity is maximum channel delta. Not an art score."
+    }
+  ],
+  "limitations": [
+    "Source extraction skin classification is the same declared rule as the catalog; this checks semantic mask coverage, not correctness of every skin classification.",
+    "Raster antialiasing at adjacent masks may produce small pixel differences. Inspect reference/assembly/delta before assigning meaning.",
+    "Source pose2 screen-left palm is occluded and is not recovered by recomposition."
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "version": "native-hand-roi-repair-v1",
+  "coordinateConvention": "140x226 stage; screen left/right. These are semantic clips of original visible geometry, not new hand outlines.",
+  "handRegionDs": [
+    [
+      "M46 105H67V134H46Z",
+      "M82 55H107V79H93V70L89.5 68L86.8 67L85.6 66L85.6 64L85.25 62L85 61L82 60Z"
+    ],
+    [
+      "M11 60H36V80H11Z",
+      "M104 98H131V124H104Z"
+    ],
+    [
+      "M48 94H61V108H48Z",
+      "M84 115H105V133H84Z"
+    ],
+    [
+      "M37 105H56V121H48V138H37Z",
+      "M75 43H102V73H87.7L88 69L86.8 67L85.5 65L84.3 63L81.4 61L79.35 60L78.1 59L77.35 58L76.35 57L75 56Z"
+    ],
+    [
+      "M40 125H53V143H40Z",
+      "M82 94H94V110H82Z"
+    ]
+  ],
+  "armRegionDs": [
+    [
+      "M41 51H65V138H39Z",
+      "M76 49H113V115H82Z"
+    ],
+    [
+      "M9 50H60V97H9Z",
+      "M78 52H131V124H78Z"
+    ],
+    [
+      "M42 49H62V118H42Z",
+      "M80 48H110V121H80Z"
+    ],
+    [
+      "M36 49H60V105H56V121H48V138H36Z",
+      "M75 41H105V104H77Z"
+    ],
+    [
+      "M36 50H62V145H36Z",
+      "M80 49H111V113H80Z"
+    ]
+  ],
+  "changes": [
+    {
+      "pose": "pose-0",
+      "side": "screenLeft",
+      "finding": "Old x=63 clip amputates the outer finger; original warm contour reaches about x65.",
+      "change": "Extend right boundary to67; original y105 attachment retained."
+    },
+    {
+      "pose": "pose-0",
+      "side": "screenRight",
+      "finding": "Old x=87 clip truncates left-pointing fingers. A plain expanded rectangle would also capture the separate upper arm.",
+      "change": "Use polygon following the transparent gap between upper-arm and hand skin. 8x raw alpha runs checked at y57..79; bottom attachment remains y79."
+    },
+    {
+      "pose": "pose-1",
+      "side": "screenLeft",
+      "finding": "Old x=13 shaves the extreme palm rim near x12.",
+      "change": "Extend to11, preserve the x36 connection boundary."
+    },
+    {
+      "pose": "pose-1",
+      "side": "screenRight",
+      "finding": "Old bottom116 amputates four fingers; original fingertips reach about121.",
+      "change": "Extend to131x124 and matching arm semantic extent."
+    },
+    {
+      "pose": "pose-3",
+      "side": "screenLeft",
+      "finding": "Old bottom130 amputates fingertips to135. A naive larger rectangle captures a detached thigh strip near x55,y128+.",
+      "change": "Stepped hand polygon and stepped arm region exclude that leg strip; extent to138 preserves fingertips."
+    },
+    {
+      "pose": "pose-3",
+      "side": "screenRight",
+      "finding": "Old left78 clips the leftward thumb/finger edge; plain widening captures adjacent shoulder/neck skin.",
+      "change": "Use polygon in the measured transparent gap. Raw 8x alpha shows distinct body/hand runs y57..74; no new visible hand contour is drawn."
+    }
+  ],
+  "unchanged": [
+    "pose-2 right and both pose-4 ROIs contain the visible original hand.",
+    "pose-2 left remains partly occluded: it contains wrist/forearm but no recovered complete native palm. Do not invent a full-palm reference."
+  ],
+  "verification": {
+    "rawAudit": "raw-hand-coverage-audit.png",
+    "pose1RightGrid": "pose-1-right-hand-original-grid.png",
+    "pose3RightGrid": "pose-3-right-hand-original-grid.png",
+    "method": "Viewed original raw frame against old mask in a coordinate grid. Narrow polygons were positioned in raw transparent gaps using alpha>=128 scanlines at 8x. Final catalog arms+hands recomposition was rendered at4x and visually inspected beside original raw paths clipped to the same semantic region union; no further amputated fingers were observed. Raster delta is a mask diagnostic, not a style or anatomy score.",
+    "recomposition": "raw-vs-mask-recomposition.png",
+    "diagnosticData": "recomposition-diagnostics.json"
+  }
+}

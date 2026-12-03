@@ -1,0 +1,209 @@
+{
+  "round": "R15",
+  "kind": "author validation; no scoring or formal sampling",
+  "commands": [
+    {
+      "command": "node tools/remake/build.mjs gemini",
+      "exitCode": 0
+    },
+    {
+      "command": "node tools/remake/characters/gemini-compatibility.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node tools/remake/characters/gemini-r15-evidence.mjs",
+      "exitCode": 0
+    }
+  ],
+  "compatibilityValid": true,
+  "compatibleTargets": 12,
+  "compatibleLayerHashesMatched": 168,
+  "compatibleAnatomyHashesMatched": 84,
+  "generatorHashesMatched": true,
+  "protectedInputsMatched": 565,
+  "protectedAttachmentsMatched": 153,
+  "sashOnlyRestorationChecks": 13,
+  "crownRootAndOuterArcProtection": [
+    {
+      "name": "crown-left",
+      "originalRootAndOuterArc": "M65.5 21.1C57.2 21.7 52.0 26.2 50.7 32.8C49.7 38.8 51.5 44.7 54.8 47.7",
+      "unchanged": true
+    },
+    {
+      "name": "crown-right",
+      "originalRootAndOuterArc": "M68.5 20.7C76.2 19.3 84.4 22.7 88.3 29.4C91.0 34.5 90.2 41.5 86.0 48.2",
+      "unchanged": true
+    },
+    {
+      "name": "central-forelock",
+      "originalRootAndOuterArc": "M65.8 22.1C62.7 25.6 61.8 29.7 63.5 33.1C64.2 34.5 65.4 36.9 66.9 38.1",
+      "unchanged": true
+    }
+  ],
+  "changedStandardLayers": [
+    "top",
+    "front-hair"
+  ],
+  "normalSizeRegions": {
+    "hair": {
+      "isolatedLayer": "front-hair",
+      "stageCrop": {
+        "left": 46,
+        "top": 19,
+        "width": 50,
+        "height": 74
+      },
+      "pixelsChanged": 737,
+      "totalPixels": 3700,
+      "alphaAt6x": {
+        "exactlyIdentical": false,
+        "alphaPixelsChanged": 1730,
+        "maxAlphaDifference": 255,
+        "supportDifferences": 876,
+        "halfCoverageDifferences": 976,
+        "note": "Three crown tip envelopes intentionally change; sash cut and all protected attachments are checked independently. Fractional alpha reported, not assumed equal."
+      }
+    },
+    "cloth": {
+      "isolatedLayer": "top",
+      "stageCrop": {
+        "left": 53,
+        "top": 73,
+        "width": 34,
+        "height": 19
+      },
+      "pixelsChanged": 92,
+      "totalPixels": 646,
+      "alphaAt6x": {
+        "exactlyIdentical": true,
+        "alphaPixelsChanged": 0,
+        "maxAlphaDifference": 0,
+        "supportDifferences": 0,
+        "halfCoverageDifferences": 0,
+        "note": "Three crown tip envelopes intentionally change; sash cut and all protected attachments are checked independently. Fractional alpha reported, not assumed equal."
+      }
+    }
+  },
+  "authoredComposite": {
+    "before": "6530a7329219b3f688fbcf1072261f0ba8c5c3366c22903d9c704da16b08960f",
+    "after": "07d35efd7dd5c363fa60cf8db8c85a0f82bea8d0c24d4673ef71b9a49ca4b7c9"
+  },
+  "changedPartHashes": {
+    "top": {
+      "before": "911b2325ac80897a52719c0cb5d93aaaa6df47fe3d73f7d20df5b1802ed3fbf0",
+      "after": "cff38b38fae9baab70afc8052e4a771a6dff73a827cdbe70b3e8ff40014989d9",
+      "unchanged": false
+    },
+    "frontHair": {
+      "before": "f05bb00c57fefdd5e383d68a6adcae9e51e62c2de548f0d191b1a738b55707fb",
+      "after": "250840fb9711c8971d8d4c4efe8f9748b12fd32c46b984e9a263327d027ee65a",
+      "unchanged": false
+    }
+  },
+  "fixedCases": [
+    {
+      "name": "M1",
+      "caseId": "gemini--r74--top--n1",
+      "target": "native-body-3",
+      "pngIdentical": false
+    },
+    {
+      "name": "M2",
+      "caseId": "gemini--r74--pair-top_hands--n4",
+      "target": "native-body-1",
+      "pngIdentical": false
+    },
+    {
+      "name": "M3",
+      "caseId": "gemini--r74--pair-top_bottom--n2",
+      "target": "native-body-4",
+      "pngIdentical": false
+    },
+    {
+      "name": "retained-case-1",
+      "caseId": "gemini--r73--bottom--n3",
+      "target": "native-body-6",
+      "pngIdentical": true
+    },
+    {
+      "name": "retained-case-2",
+      "caseId": "gemini--r73--pair-back-hair_front-hair--n2",
+      "target": "native-body-2",
+      "pngIdentical": false
+    },
+    {
+      "name": "retained-case-3",
+      "caseId": "gemini--r73--pair-top_hands--n4",
+      "target": "native-body-5",
+      "pngIdentical": false
+    },
+    {
+      "name": "retained-hair",
+      "caseId": "historical paired hair / native-body-7; R14 frozen paint baseline",
+      "target": "native-body-7",
+      "pngIdentical": false
+    }
+  ],
+  "mannequin": {
+    "unchanged": true,
+    "sha256": "d377099fb3dee265e04c5b5abf1eac54cb21385d3f68000d24fad4165198c6a4"
+  },
+  "standardBounds": {
+    "left": 11,
+    "top": 10,
+    "right": 128,
+    "bottom": 223
+  },
+  "proofFramesMatched": 28,
+  "proofSheetFilesPresent": 28,
+  "evidenceSha256": "8808363fa420f670966e7ff78b6be9f3aa558509f39f11befe66b93aa13fb2b0",
+  "evidenceGeneratorSha256": "3f688c5710862c29a37d8217fc8f8e9f90fe150e7e9c6f7016f776440a7cd2d5",
+  "sourceScope": [
+    "tools/remake/characters/gemini-compatibility.mjs",
+    "tools/remake/characters/gemini-costume.mjs",
+    "tools/remake/characters/gemini-hair.mjs",
+    "tools/remake/characters/gemini.mjs",
+    "tools/remake/characters/gemini-r15-cloth.mjs",
+    "tools/remake/characters/gemini-r15-evidence.mjs",
+    "tools/remake/characters/gemini-r15-hair.mjs"
+  ],
+  "signedReport": {
+    "path": "results/R14/gemini/review.json",
+    "sha256": "abbfe5c0497ec65fe0296f79e59bbbc0f338747d72eadfbef1593541c3c86837",
+    "inputHash": "e37e016c45f7ebbf5f62855a4e65b6308ff97b5843a8e8aaced110c90ce2565c",
+    "sessionSha256": "6545e8e0f68039dda8d5d13c690037922d7da2a694b455495ff58a133dfa7ad8",
+    "sampleSha256": "f0df2d2331be057f8ffb986b1838b3f80b5d3bac1e7a3e3ece0e09212b26b5d7",
+    "seed": "fb9a132395dbaef379d38e529bec85afcc0dbf8e52fc3fc4"
+  },
+  "writtenFeedback": {
+    "path": "results/R14/gemini/feedback.md",
+    "sha256": "aceac4fabf9da6264482852aec69bd77c670af2ff3ea8e362041fb8843534d15"
+  },
+  "remainingFindingIds": [
+    "R14-GEMINI-01",
+    "R14-GEMINI-02",
+    "R14-GEMINI-03",
+    "HUM-R08-06"
+  ],
+  "visualInspection": {
+    "opened": [
+      "normal-before-after",
+      "F1-hair-before-after",
+      "F1-cloth-before-after",
+      "M1-context",
+      "M2-context",
+      "M3-context",
+      "M2-sash-before-after",
+      "M3-sash-before-after",
+      "retained-hair-before-after",
+      "native-informed-hair",
+      "native-informed-cloth",
+      "native-material-reference",
+      "native-curl-source",
+      "native-1001072-442",
+      "switch-state-regression"
+    ],
+    "conclusion": "Rooted crown strands and matte sash returns are observable. Existing ear/face, collar/chest, sleeve/cuff and waist layers retain their registration. Purple lower ends, furry tail, other cloth reflections and P2 reference/body details remain for independent verification.",
+    "switchEvidence": "Static replay of signed states; no new interactive switch execution."
+  }
+}
