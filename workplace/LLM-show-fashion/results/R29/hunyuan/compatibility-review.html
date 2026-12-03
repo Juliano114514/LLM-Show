@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R29 兼容姿态同位复验</title>
+<style>
+  body { font: 16px system-ui, sans-serif; color: #252826; background: #f4f5f2; margin: 24px; }
+  main { display: grid; gap: 18px; }
+  canvas { display: block; max-width: 100%; height: auto; border: 1px solid #cfd4cb; }
+</style>
+<h1>R29 兼容姿态同位复验</h1>
+<p>腾讯混元标准姿态的独立右肘与卸上装。各列共用舞台坐标。</p>
+<p id="status" role="status">正在校验冻结图层。</p>
+<button id="download" type="button" hidden>导出同位右肘复验板</button>
+<main id="boards"></main>
+<script type="module">
+  const status = document.querySelector('#status');
+  const download = document.querySelector('#download');
+  const boards = document.querySelector('#boards');
+  const loaded = new Map();
+  const digest = async bytes => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)),
+    value => value.toString(16).padStart(2, '0')).join('');
+
+  async function bytes(url) {
+    const response = await fetch(url, {cache: 'no-store', redirect: 'error'});
+    if (!response.ok) throw new Error('读取失败 ' + url);
+    return response.arrayBuffer();
+  }
+
+  async function image(layer) {
+    if (!/^\/review-rounds\/round-(88|89)\/assets\/[a-z0-9_./-]+\.svg$/i.test(layer.file)
+      || layer.file.includes('..')) throw new Error('冻结图层地址无效');
+    if (!loaded.has(layer.file)) {
+      loaded.set(layer.file, (async () => {
+        const svg = await bytes(layer.file);
+        if (await digest(svg) !== layer.sha256) throw new Error('图层与冻结哈希不符 ' + layer.file);
+        const url = URL.createObjectURL(new Blob([svg], {type: 'image/svg+xml'}));
+        try {
+          const bitmap = new Image();
+          bitmap.src = url;
+          await bitmap.decode();
+          return bitmap;
+        } finally {
+          URL.revokeObjectURL(url);
+        }
+      })());
+    }
+    return loaded.get(layer.file);
+  }
+
+  async function paint(layers, scale, [x, y, width, height]) {
+    const pictures = await Promise.all(layers.map(image));
+    const tile = document.createElement('canvas');
+    tile.width = width * scale;
+    tile.height = height * scale;
+    const ctx = tile.getContext('2d');
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(0, 0, tile.width, tile.height);
+    ctx.scale(scale, scale);
+    ctx.translate(-x, -y);
+    layers.forEach((layer, index) => {
+      ctx.save();
+      if (layer.offsets) {
+        const [dx, dy, angle] = layer.offsets;
+        ctx.translate(dx, dy);
+        ctx.rotate(angle * Math.PI / 180);
+      }
+      ctx.drawImage(pictures[index], 0, 0, 140, 226);
+      ctx.restore();
+    });
+    return tile;
+  }
+
+  function label(ctx, text, x, y, size = 14) {
+    ctx.font = size + 'px system-ui, sans-serif';
+    ctx.fillStyle = '#252826';
+    ctx.fillText(text, x, y);
+  }
+
+  async function render(plan, entry) {
+    const canvas = document.createElement('canvas');
+    const cell = entry.detail[2] * 4 + 24;
+    canvas.width = entry.columns.length * cell + 24;
+    canvas.height = 344 + entry.detail[3] * 4;
+    canvas.dataset.board = entry.id;
+    canvas.setAttribute('role', 'img');
+    canvas.setAttribute('aria-label', entry.role + ' · ' + entry.pose + ' · 改前、改后及装卸');
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#edf0ea';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    label(ctx, 'R29 · ' + entry.title + ' · ' + entry.pose, 18, 26, 18);
+    label(ctx, '姿态 ' + (entry.targetGeometryHash ?? '标准姿态') + ' · 共用 seed ' + plan.seed, 18, 46, 13);
+    for (const [i, column] of entry.columns.entries()) {
+      const x = 18 + i * cell;
+      label(ctx, column.title + ' · 1×', x, 69);
+      const [full, lower] = await Promise.all([
+        paint(column.layers, 1, plan.stage),
+        paint(column.layers, 4, entry.detail),
+      ]);
+      ctx.drawImage(full, x + (entry.detail[2] * 4 - full.width) / 2, 81);
+      label(ctx, entry.detailLabel + ' · 4×', x, 326);
+      ctx.drawImage(lower, x, 334);
+    }
+    boards.append(canvas);
+    return canvas;
+  }
+
+  const token = location.hash.slice(1);
+  const relay = /^[a-f0-9]{32}$/.test(token) ? 'http://127.0.0.1:6188/' + token : '';
+  const progress = message => relay ? fetch(relay + '/progress', {method:'POST', body:message}).catch(()=>{}) : undefined;
+  try {
+    await progress('start · '+location.pathname);
+    const planBytes = await bytes('./compatibility-review-plan.json');
+    const plan = JSON.parse(new TextDecoder().decode(planBytes));
+    if (plan.schema !== 'fashion-hunyuan-compatibility-supplement-r29-v1' || plan.round !== 89
+      || plan.cases.filter(x => x.role === 'hunyuan').length !== 1 || plan.cases.length !== 1) throw new Error('补证清单版本不符');
+    const originalPlan = await bytes('/review-rounds/round-89/regional/plan.json');
+    if (await digest(originalPlan) !== plan.regionalPlanSha256) throw new Error('正式冻结计划已变');
+    const rendered = [];
+    for (const entry of plan.cases) {
+      status.textContent = '绘制 ' + entry.pose;
+      rendered.push(await render(plan, entry));
+      await progress('drawn · ' + entry.id);
+    }
+    const planSha256 = await digest(planBytes);
+    download.hidden = false;
+    status.textContent = '右肘同位复验板已完成校验与出图。';
+    status.dataset.state = 'ready';
+    const extract = () => ({round: plan.round, role: 'hunyuan', seed: plan.seed, planSha256,
+      boards: rendered.map(canvas => ({id: canvas.dataset.board, width: canvas.width, height: canvas.height,
+        png: canvas.toDataURL('image/png').split(',')[1]}))});
+    download.addEventListener('click', () => {
+      const content = extract();
+      const url = URL.createObjectURL(new Blob([JSON.stringify(content)], {type: 'application/json'}));
+      const anchor = document.createElement('a');
+      anchor.href = url;
+      anchor.download = 'fashion-r29-hunyuan-compatibility-supplement.json';
+      anchor.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+    if (relay) {
+      const response = await fetch('http://127.0.0.1:6188/' + token + '/hunyuan-compatible',
+        {method: 'POST', body: JSON.stringify(extract())});
+      if (!response.ok) throw Error('腾讯混元 图证收集失败');
+      status.textContent = '右肘同位复验板已完成取证。';
+    }
+  } catch (error) {
+    await progress('error · ' + error.message);
+    status.dataset.state = 'error';
+    status.textContent = error.message;
+  }
+</script>
+</html>
