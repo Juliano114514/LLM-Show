@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/regional-review.css">
+  <title>Fashion 审核台</title>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="/">Fashion</a>
+    <div class="header-links">
+      <a href="/workplace/LLM-show-fashion/results/index.html">版本与报告</a>
+      <a href="/workplace/LLM-show-fashion/rating-rules/index.html">评审规则</a>
+    </div>
+  </header>
+  <main>
+    <div class="heading">
+      <div>
+        <h1>Fashion 审核台</h1>
+        <p id="seed" aria-live="polite"></p>
+      </div>
+      <div class="controls">
+        <label>轮次 <select id="round" aria-label="轮次"></select></label>
+        <label>角色 <select id="role" aria-label="角色"></select></label>
+      </div>
+    </div>
+    <nav class="sections" aria-label="评分范围">
+      <a href="#integration">融入度</a>
+      <a href="#fidelity">还原度</a>
+      <a href="#humanStructure">人体结构</a>
+    </nav>
+    <p id="progress" role="status">正在读取冻结的稿件与五套原生搭配。</p>
+    <div id="actions" class="actions" hidden>
+      <button id="export-proof" type="button">导出本角色评审图证</button>
+      <button id="export-draft" class="secondary" type="button">导出评分草稿</button>
+      <a id="feedback" hidden>完整修改意见</a>
+    </div>
+    <div id="review"></div>
+    <noscript>需要启用 JavaScript 才能绘制已冻结的图证。</noscript>
+  </main>
+  <script type="module" src="/src/regional-review.mjs"></script>
+</body>
+</html>

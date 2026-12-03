@@ -1,0 +1,24 @@
+.iteration-review {
+  min-width: max-content;
+  padding: 9px 12px;
+  background: #f7f3fa;
+  color: #2d2234;
+  font: 13px/1.25 system-ui, sans-serif;
+}
+.iteration-review h1 { margin: 0; font-size: 19px; }
+.iteration-review header p { margin: 4px 0 8px; }
+.iteration-review h2 { font-size: 14px; margin: 10px 0 4px; }
+.iteration-cards { display: flex; align-items: flex-start; gap: 4px; }
+.iteration-cards figure { margin: 0; background: #e9e3ec; text-align: center; }
+.iteration-cards figcaption, .iteration-cards small { display: block; padding: 3px; }
+.iteration-review .iteration-doll, .iteration-cards figure > a > img {
+  display: block;
+  width: calc(140px * var(--zoom));
+  height: calc(226px * var(--zoom));
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+.iteration-reference figure > a > img { width: auto; max-width: calc(420px * var(--zoom)); image-rendering: auto; }
+.iteration-review button { margin: 0 4px 4px 0; }
+.iteration-scale { margin-left: 8px; }
+.iteration-scale button[aria-pressed="true"] { background: #dcd1ec; }

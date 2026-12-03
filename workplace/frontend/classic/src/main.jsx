@@ -2,6 +2,8 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client';
 import { resolveClassicLayers } from './classic-layers.mjs';
 import ClassicReview from './ClassicReview.jsx';
+import ClassicIterationReview, {iterationVersion} from './ClassicIterationReview.jsx';
+import { applyR05Update, loadR05Update, reviewingR05 } from './classic-r05.mjs';
 import {reviewArchive,reviewArchivePrefix,reviewAssetUrl,rebaseReviewAssets} from './classic-review-archive.mjs';
 import './styles.css';
 
@@ -99,11 +101,14 @@ function appendSvgLayer(document, target, markup, layer, index) {
 }
 
 function Doll({ layers, className = '', label = '', style = {}, animate = true }) {
+  // CSS accepts only integer stacking levels. Preserve resolver order when
+  // classified artwork layers use fractional positions between slots.
+  const ordered = [...layers].sort((first, second) => first.z - second.z);
   return <div className={`doll ${className}`} role={label ? 'img' : undefined} aria-label={label || undefined} aria-hidden={!label || undefined} style={style}>
-    {layers.map((layer) => animate && layer.animatedSrc ? <picture key={layer.key} style={{ position: 'absolute', inset: 0, zIndex: layer.z }}>
+    {ordered.map((layer, index) => animate && layer.animatedSrc ? <picture key={layer.key} data-layer-order={index + 1} style={{ position: 'absolute', inset: 0, zIndex: index + 1 }}>
       <source media="(prefers-reduced-motion: no-preference)" srcSet={layer.animatedSrc} type="image/gif" />
       <img src={layer.src} alt="" draggable="false" />
-    </picture> : <img key={layer.key} src={layer.src} alt="" draggable="false" style={{ zIndex: layer.z }} />)}
+    </picture> : <img key={layer.key} data-layer-order={index + 1} src={layer.src} alt="" draggable="false" style={{ zIndex: index + 1, opacity: layer.inspectionOpacity }} />)}
   </div>;
 }
 
@@ -164,6 +169,10 @@ function App() {
             }
           }
         } catch (error) { if (error.name === 'AbortError'||reviewArchive) throw error; }
+        if (reviewingR05) {
+          if (!data.nativeReview) throw new Error('R05 原生对照资源无法读取');
+          data = applyR05Update(data, await loadR05Update(controller.signal));
+        }
         const saved = readStorage(STORAGE_KEY, null);
         const chosenCharacter = data.characters.find((character) => character.id === saved?.characterId) || data.characters[0];
         const chosenId = saved?.characterId === 'base' && data.basePreset ? 'base' : chosenCharacter.id;
@@ -423,4 +432,4 @@ function App() {
   </div>;
 }
 
-createRoot(document.getElementById('root')).render(<App />);
+createRoot(document.getElementById('root')).render(iterationVersion ? <ClassicIterationReview Doll={Doll}/> : <App />);

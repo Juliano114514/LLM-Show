@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 
 const workspace = fileURLToPath(new URL('../../', import.meta.url));
 const rootPaths = new Map([
-  ['workplace', 'workplace'], ['qq-show-classic', 'qq-show-classic'], ['qq-show-fashion', 'qq-show-fashion'],
+  ['workplace', 'workplace'], ['ai-reference', 'ai-reference'], ['qq-show-classic', 'qq-show-classic'], ['qq-show-fashion', 'qq-show-fashion'],
   // Frozen review documents retain their original URLs after the physical move.
   ['LLM-show-classic', 'workplace/LLM-show-classic'], ['LLM-show-fashion', 'workplace/LLM-show-fashion'],
   ['frontend', 'workplace/frontend'],
@@ -23,12 +23,22 @@ export function workspaceFiles({runtimeRoot, extraRuntimePaths = []} = {}) {
     const runtimeFile = runtimeRoot && runtimePaths.has(parts[0]);
     if (!rootPaths.has(parts[0]) && !runtimeFile) return next();
     const workplaceRoute = parts[0] === 'workplace';
-    if (workplaceRoute && !['frontend', 'LLM-show-classic', 'LLM-show-fashion'].includes(parts[1])) return next();
+    const workplacePortal = workplaceRoute && parts.length === 2 && ['index.html','REVIEW_PROTOCOL.md'].includes(parts[1]);
+    if (workplaceRoute && !workplacePortal && !['frontend', 'LLM-show-classic', 'LLM-show-fashion'].includes(parts[1])) return next();
     if (parts.some(part => part === '..' || part.includes('\\') || part.includes('\0'))) {
       res.statusCode = 400; return res.end();
     }
-    const allowed = runtimeFile ? path.resolve(runtimeRoot) : path.resolve(workspace, rootPaths.get(parts[0]), ...(workplaceRoute ? [parts[1]] : []));
-    let file = runtimeFile ? path.resolve(allowed, '.' + pathname) : path.resolve(allowed, ...parts.slice(workplaceRoute ? 2 : 1));
+    const allowed = runtimeFile ? path.resolve(runtimeRoot) : path.resolve(workspace, rootPaths.get(parts[0]), ...(workplaceRoute && !workplacePortal ? [parts[1]] : []));
+    const localParts = parts.slice(workplaceRoute && !workplacePortal ? 2 : 1);
+    let file = runtimeFile ? path.resolve(allowed, '.' + pathname) : path.resolve(allowed, ...localParts);
+    if (path.basename(allowed) === 'LLM-show-classic' && localParts[0] === 'results' &&
+        /^R1[0-4]$/.test(localParts[1]) && !fs.existsSync(file)) {
+      if (localParts[1] === 'R10' && localParts[2] === '_review-base') {
+        file = path.resolve(allowed, 'results', 'R15', ...localParts.slice(2));
+      } else {
+        file = path.resolve(allowed, 'results', 'obsoleted', ...localParts.slice(1));
+      }
+    }
     try {
       if (fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
       file = fs.realpathSync(file);

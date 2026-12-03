@@ -1,11 +1,15 @@
 import React, {useEffect,useMemo,useState} from 'react';
 import {resolveClassicLayers,NATIVE_LOWER_POLICY} from './classic-layers.mjs';
 import {reviewArchive,reviewAssetUrl} from './classic-review-archive.mjs';
+import {reviewingR05} from './classic-r05.mjs';
 import {itemCompatibilityPolicies} from './classic-compatibility.mjs';
 import {bodyAnatomicalGate as resolveBodyAnatomicalGate} from './classic-body-audit.mjs';
+import {referenceAuditMatches} from './classic-reference-audit.mjs';
 import './classic-review.css';
 
 const params=new URLSearchParams(location.search);
+const basicReview=params.get('basic')==='1';
+const basicRound=/^[1-9]\d?$/.test(params.get('round')||'')?params.get('round'):null;
 const validIndex=value=>Math.max(0,Math.min(4,Number.parseInt(value,10)||0));
 const REFINED_FAMILY='classic-body-first-remake-v1';
 const FUSION_PASS=98,REFERENCE_PASS=90;
@@ -164,7 +168,7 @@ export default function ClassicReview({manifest,DollComponent:Doll}){
   const bodyReady=Boolean(reviewCharacter?.body&&bodyHash&&reviewCharacter.bodyArtworkHash===bodyHash);
   const poolSizes=Object.values(review?.nativeCounts||{});
   const poolCountLabel=poolSizes.length?(Math.min(...poolSizes)===Math.max(...poolSizes)?String(poolSizes[0]):Math.min(...poolSizes)+'–'+Math.max(...poolSizes)):String(review?.nativePartsPerSlot||0);
-  const contextCount=review?Math.min(review.coverage?.contextsPerDraw||5,...manifest.slots.map(s=>review.items.filter(i=>i.slot===s.id).length)):0;
+  const contextCount=review?Math.min(basicReview?3:review.coverage?.contextsPerDraw||5,...manifest.slots.map(s=>review.items.filter(i=>i.slot===s.id).length)):0;
   const draws=useMemo(()=>review?drawNativePools(review,manifest.slots,seed,contextCount):{},[review,manifest.slots,seed,contextCount]);
   const nativeLowerCoupled=review?.lowerPolicy?.id===NATIVE_LOWER_POLICY;
   const bodyCorpus=review?.bodyCorpus;
@@ -187,20 +191,25 @@ export default function ClassicReview({manifest,DollComponent:Doll}){
   useEffect(()=>{
     const query=new URLSearchParams({review:'1',character:characterId,slot:slotId,aiSlots:selectedAiSlots.join(','),seed,arrangement:String(arrangement),mode,scale:String(scale),surface,...(animate?{animate:'1'}:{}),...(clearView&&canClearDecor?{clear:'1'}:{}),...(corpusAll?{corpus:'all'}:{}),...(inspectSelected?{inspect:'1'}:{}),...(hiddenNativeDecor.length?{hide:hiddenNativeDecor.join(',')}:{})});
     if(reviewArchive)query.set('archive',reviewArchive);
+    if(reviewingR05)query.set('version','R05');
+    if(basicReview){query.set('basic','1');if(basicRound)query.set('round',basicRound);}
     history.replaceState(null,'',`${location.pathname}?${query}`);
     document.title=`Classic审阅 · ${character.name} · ${slot.label} · ${arrangement+1}`;
   },[characterId,slotId,selectedAiSlots,seed,arrangement,mode,scale,surface,animate,clearView,canClearDecor,corpusAll,inspectSelected,hiddenNativeDecor,character.name,slot.label]);
 
   const scoreCharacter=Array.isArray(scoreBook?.characters)?scoreBook.characters.find(c=>c.id===characterId):scoreBook?.characters?.[characterId];
+  const referenceBundle=reviewCharacter?.referenceBundle;
   const acceptance=scoreCharacter?.finalAcceptance;
-  const acceptanceCurrent=acceptance?.currentVersion?.bodyHash===bodyHash&&acceptance?.currentVersion?.completeHash===completeHash&&acceptance?.currentVersion?.poolHash===review?.poolHash&&acceptance?.currentVersion?.bodyCorpusHash===bodyCorpus?.hash;
+  const acceptanceCurrent=acceptance?.currentVersion?.bodyHash===bodyHash&&acceptance?.currentVersion?.completeHash===completeHash&&acceptance?.currentVersion?.poolHash===review?.poolHash&&acceptance?.currentVersion?.bodyCorpusHash===bodyCorpus?.hash&&(acceptance?.currentVersion?.referenceBundleHash??null)===(referenceBundle?.hash??null);
   const acceptanceLabel=status=>({passed:'已通过',pending:'待评审','revision-required':'需返工'}[status]||'待评审');
   const acceptanceStatus=acceptanceCurrent?acceptance.status:'pending';
   const passedMultiGroups=acceptanceCurrent?hybridPresets.filter(preset=>acceptance.multi?.[preset.key]?.status==='passed').length:0;
   const fusionRecord=scoreCharacter?.fusion?.[slotId];
   const fusionHistory=Array.isArray(fusionRecord)?fusionRecord:Array.isArray(fusionRecord?.reviews)?fusionRecord.reviews:fusionRecord?[fusionRecord]:[];
   const fidelityEntry=scoreCharacter?.reference;
-  const fidelityScore=reviewedScore(fidelityEntry,completeHash,REFERENCE_PASS);
+  const fidelityScore=referenceBundle&&fidelityEntry&&!referenceAuditMatches(fidelityEntry,referenceBundle,bodyHash)
+    ?{text:`已有 ${fidelityEntry.score} · 待按新参考组复核`,pending:true,passed:false}
+    :reviewedScore(fidelityEntry,completeHash,REFERENCE_PASS);
   const bodyRecord=scoreCharacter?.body;
   const bodyHistory=Array.isArray(bodyRecord)?bodyRecord:Array.isArray(bodyRecord?.reviews)?bodyRecord.reviews:bodyRecord?[bodyRecord]:[];
   const bodyEntry=bodyHistory.find(entry=>entry?.seed===seed&&entry.corpusSignature===corpusSignature&&entry.reviewedBodyHash===bodyHash)||[...bodyHistory].reverse().find(entry=>entry?.reviewedBodyHash===bodyHash&&entry.bodyCorpusHash===bodyCorpus?.hash)||bodyHistory.find(entry=>entry?.seed===seed)||bodyHistory.at(-1);
@@ -255,18 +264,19 @@ export default function ClassicReview({manifest,DollComponent:Doll}){
   const activeFusionScore=unavailableSelectedSlots.length?{text:'N/A · 角色无此部件',passed:false,pending:false,notApplicable:true}:multipleAi?hybridScore:fusionScore,activeFusionEntry=multipleAi?hybridEntry:fusionEntry;
   const fullLayers=useMemo(()=>resolveClassicLayers(manifest,character.preset),[manifest,character]);
   const snapshot=useMemo(()=>({runtimeArchive:manifest.reviewArchive||null,schema:nativeLowerCoupled?'classic-react-review-v3':'classic-react-review-v2',...(conditionalCompatibility?{conditionalCompatibility:true,selectedCompatibilityPolicies,contextSignatureVersion:5}:{}),lowerPolicy:review?.lowerPolicy||null,generatedInterfaceHashes,nativeLowerCoupled,generatedInterfaceRule:'AI-owned replacement support; fusion>=98; never native100',visibilityFollowUp:{requestedHiddenNativeDecor:hiddenNativeDecor,originalDrawsUnchanged:true,substitutesForUnhiddenReview:false},isolatedDiagnostics:{enabled:inspectSelected,source:'Same cases and resolved layers, filtered to selected AI slots for supplementary unobstructed inspection',replacesFullMixScoring:false},character:characterId,slot:slotId,selectedAiSlots,selectedItemIDs,unavailableSelectedSlots,roleUnavailableSlots,presetExclusions,reviewedPartHashes:partHashes,hybridKey,mode,seed,contextSignature,poolHash:review?.poolHash||null,draws,arrangement,scale,surface,animate,excludedSlots,artworkApplied:applied,artworkFamily:manifest.poseFamily,reviewedCompleteHash:completeHash||null,reviewedPartHash:partHash||null,bodyHash:bodyHash||null,bodyCopyHash:reviewCharacter?.bodyArtworkHash||null,bodyReady,bodyCorpus:{total:bodyCorpus?.total||0,required:bodyCorpus?.requiredSamples||20,ready:bodyCorpus?.ready||false,bodyCorpusHash:bodyCorpus?.hash||null,selectionMode:corpusAll?'all':'random',selectedIds:selectedCorpus.map(sample=>sample.id),selected:selectedCorpus,analysisSrc:bodyCorpus?.analysisSrc||null,analysisJsonSrc:bodyCorpus?.analysisJsonSrc||null,analysisReviewer:bodyCorpus?.analysisReviewer||null,missingDependencies:bodyCorpus?.missingDependencies||[],corpusSignature,score:bodyScore,anatomicalGate:bodyAnatomicalGate},baselineScore:100,baselineAuthority:'User instruction',thresholds:{fusion:FUSION_PASS,reference:REFERENCE_PASS,body:BODY_PASS},coverage:{nativeItems:review?.items?.length||0,originalsPerSlot:review?.nativePartsPerSlot||0,nativeCounts:review?.nativeCounts||null,completenessPolicy:review?.completenessPolicy?.id||null,fixturesOnThisPage:contextCount,substitutionsPerContext:selectedAiSlots.length,drawWithoutReplacement:true,newSeedPerReview:true,arrangements:5,selectedAiSlotsCount:selectedAiSlots.length,nativeSlotsCount:manifest.slots.length-selectedAiSlots.length,visibleNativeSlotsCount:manifest.slots.filter(s=>!selectedAiSlots.includes(s.id)&&!excludedSlots.includes(s.id)).length,hybridPresetCount:hybridPresets.length,corpusCoverage:{selected:selectedCorpus.length,total:bodyCorpus?.total||0,enumeratedAll:corpusAll&&selectedCorpus.length===bodyCorpus?.requiredSamples},exhaustive:false},forceRefinePolicy:'Every selected AI item uses current-family artwork only. Authored current native-display variants are selected by the shared resolver for native tops; own-pose variants are used with the matching AI top. Historical defaultVariants are excluded from review. Hashes cover both current variants.',cases:cases.map(({baselineLayers,aiLayers,...entry})=>({...entry,baselineLayers:baselineLayers.map(layer=>({...layer})),aiLayers:aiLayers.map(layer=>({...layer}))})),fullPreset:character.preset,fullLayers:fullLayers.map(layer=>({...layer})),scoreStatus:{fusion:activeFusionScore,singleFusionDiagnostic:fusionScore,hybrid:hybridScore,body:bodyScore,reference:fidelityScore},reference:reviewCharacter?.reference||null}),[characterId,slotId,selectedAiSlots,selectedItemIDs,partHashes,hybridKey,mode,seed,contextSignature,draws,contextCount,arrangement,scale,surface,animate,excludedSlots,inspectSelected,hiddenNativeDecor,applied,manifest.poseFamily,completeHash,partHash,bodyHash,bodyReady,bodyAnatomicalGateSignature,review,cases,character.preset,fullLayers,fusionScore.text,activeFusionScore.text,activeFusionScore.passed,hybridScore.text,bodyCorpus,selectedCorpus,corpusSignature,corpusAll,bodyScore.text,bodyScore.passed,fidelityScore.text,reviewCharacter,nativeLowerCoupled,generatedInterfaceHashes]);
+  const browserSnapshot=useMemo(()=>({...snapshot,referenceBundle:referenceBundle??null}),[snapshot,referenceBundle]);
   useEffect(()=>{
-    window.__classicReview={snapshot};
-    window.__classicReviewEvidence=snapshot;
+    window.__classicReview={snapshot:browserSnapshot};
+    window.__classicReviewEvidence=browserSnapshot;
     return()=>{delete window.__classicReview;delete window.__classicReviewEvidence;};
-  },[snapshot]);
+  },[browserSnapshot]);
   function selectAiSlots(values){
     const selected=canonicalSlots(values,manifest.slots);
     if(!selected.length)return;
     setAiSlots(selected);setSlotId(roleSlots(selected,manifest,characterId)[0]);setSeed(newSeed());setArrangement(0);
   }
   function downloadSnapshot(){
-    const url=URL.createObjectURL(new Blob([JSON.stringify(snapshot,null,2)],{type:'application/json'}));
+    const url=URL.createObjectURL(new Blob([JSON.stringify(browserSnapshot,null,2)],{type:'application/json'}));
     const link=document.createElement('a');link.href=url;link.download=`${characterId}-${slotId}-s${seedDigest(seed).toString(16)}-a${arrangement}-${mode}-react-review.json`;link.click();URL.revokeObjectURL(url);
   }
   function nextCase(){
@@ -275,8 +285,9 @@ export default function ClassicReview({manifest,DollComponent:Doll}){
     else {selectAiSlots([manifest.slots[0].id]);setCharacterId(manifest.characters[(manifest.characters.findIndex(c=>c.id===characterId)+1)%manifest.characters.length].id);}
   }
   if(!review)return <div className="classic-review-shell"><h1>Classic 独立审阅台</h1><p>原生部件尚未生成。请运行 <code>node tools/build-classic-native-review.mjs</code> 后刷新。</p><a href="/">返回衣橱</a></div>;
+  if(basicReview)return <BasicReview Doll={Doll} character={character} cases={cases} applied={applied} bodyReady={bodyReady} reviewCharacter={reviewCharacter} fullLayers={fullLayers} evidence={browserSnapshot}/>;
   return <div className={`classic-review-shell surface-${surface}`} style={{'--review-scale':scale}} data-review-mode={mode} data-character={characterId} data-slot={slotId} data-review-seed={seed} data-context-signature={contextSignature} data-selected-ai-slots={selectedAiSlots.join(',')} data-hybrid-key={hybridKey} data-corpus-signature={corpusSignature} data-arrangement={arrangement} data-current-refine={applied?'true':'false'} data-artwork-hash={completeHash||''} data-part-artwork-hash={partHash||''} data-body-artwork-hash={bodyHash||''}>
-    <header className="review-header"><div><span className="review-eyebrow">AI SHOW / CLASSIC MATERIAL REVIEW</span><h1>原生混搭 · 独立验收台</h1><p>原生组合按规则 100 分。多件融合与素体 ≥98；全套立绘 ≥90。单件仅作诊断，分数由独立评审提供。</p></div><a href="/" className="review-link">返回换装衣橱 ↗</a></header>
+    <header className="review-header"><div><h1>Classic 交互评审台</h1><p>原生校准 100 · 融合与素体 ≥98 · 立绘还原 ≥90</p></div><nav aria-label="评审导航"><a href="/workplace/LLM-show-classic/results/index.html" className="review-link">版本与评分</a> <a href="/workplace/LLM-show-classic/rating-rules/index.html" className="review-link">评分规则</a> <a href="/" className="review-link">换装衣橱</a></nav></header>
     <section className="review-final-status" data-final-acceptance={acceptanceStatus} aria-label="角色总验收状态"><b>{character.name} 总验收：{acceptanceLabel(acceptanceStatus)}</b><span>素体 {acceptanceLabel(acceptanceCurrent?acceptance.body?.status:'pending')} · 立绘 {acceptanceLabel(acceptanceCurrent?acceptance.reference?.status:'pending')} · 多件 {passedMultiGroups} / {hybridPresets.length} 组已通过</span><small>default＋20例与全部{hybridPresets.length}组多件须达标；含上衣、裙装、腿足接口，单件分数不代替组合验收。</small></section>
     {reviewArchive&&<p className="review-pending" role="status">历史输入回放 · {reviewArchive}。图像全部读取这份冻结归档；只补该轮审阅证据，不代表当前新版验收。</p>}
     <div className="review-controls" data-review-controls>
@@ -284,7 +295,6 @@ export default function ClassicReview({manifest,DollComponent:Doll}){
       <label>单件诊断<select aria-label="审阅部件" value={slotId} onChange={e=>selectAiSlots([e.target.value])}>{manifest.slots.map(s=><option key={s.id} value={s.id}>{s.label}</option>)}</select></label>
       <label>抽样 seed<input aria-label="抽样 seed" value={seed} maxLength={160} onChange={e=>{setSeed(e.target.value||newSeed());setArrangement(0);}}/></label>
       <label>本组复排<select aria-label="排列组合" value={arrangement} onChange={e=>setArrangement(Number(e.target.value))}>{[0,1,2,3,4].map(i=><option key={i} value={i}>排列 {i+1} / 5</option>)}</select></label>
-      <label>检查维度<select aria-label="检查维度" value={mode} onChange={e=>setMode(e.target.value)}><option value="component">① 原生融合</option><option value="full">② 立绘还原</option><option value="body">专属素体</option></select></label>
       <label>像素比例<select aria-label="像素比例" value={scale} onChange={e=>setScale(Number(e.target.value))}>{[1,2,3].map(i=><option key={i} value={i}>{i}× 原生</option>)}</select></label>
       <label>衬底<select aria-label="审阅衬底" value={surface} onChange={e=>setSurface(e.target.value)}><option value="light">浅色</option><option value="dark">深色</option></select></label>
       <label className="review-checkbox"><input type="checkbox" checked={animate} onChange={e=>setAnimate(e.target.checked)}/>原始动效</label>
@@ -300,13 +310,13 @@ export default function ClassicReview({manifest,DollComponent:Doll}){
       {presetExclusions.length>0&&<p className="review-applicability">本角色预设已排除：{presetExclusions.map(row=>`${row.name}（${row.reason}）`).join('；')}。组合名称保留，计分仅绑定上述实际适用槽位。</p>}
       {unavailableSelectedSlots.length>0&&<p className="review-applicability">此项为 N/A，不参与 98 分验收：{roleUnavailableSlots.filter(row=>unavailableSelectedSlots.includes(row.slot)).map(row=>`${row.name}（${row.reason}）`).join('；')}</p>}
     </section>}
-    <nav className="review-mode-tabs" aria-label="审阅维度"><button aria-pressed={mode==='component'} onClick={()=>setMode('component')}>① 部件融合</button><button aria-pressed={mode==='full'} onClick={()=>setMode('full')}>② 全套立绘</button><button aria-pressed={mode==='body'} onClick={()=>setMode('body')}>素体专项</button></nav>
+    <nav className="review-mode-tabs" aria-label="审阅维度"><button aria-pressed={mode==='component'} onClick={()=>setMode('component')}>部件融合</button><button aria-pressed={mode==='full'} onClick={()=>setMode('full')}>立绘还原</button><button aria-pressed={mode==='body'} onClick={()=>setMode('body')}>素体专项</button></nav>
     {nativeLowerCoupled&&<p className="review-provenance">原生参照完整下装只使用真实首帧，用户基准100。AI裙的隐藏补片、上衣接原生腰线的作者接触层均单列为 generatedInterface，按所属AI部件融合98评审。原生裙配AI腿仅保留真实腰肤context。<a href="/workplace/LLM-show-classic/rating-rules/COMPATIBILITY_INTERFACES.md">接口与来源契约</a></p>}
-    {!applied&&<p className="review-pending" role="status">本轮七人重制尚未接入当前 manifest。原生基准可查看，AI 部件暂不显示、不计分，避免把旧 standing 资源误当本轮重制。</p>}
+    {!applied&&<p className="review-pending" role="status">当前角色的本轮稿尚未接入。仍可查看原生基准，该角色的 AI 部件待导入后评审。</p>}
     {mode==='component'&&<>
       <section className="review-score-line"><h2>{character.name} / {multipleAi?matchedPreset?.label||'自定义多件组合':`${slot.label} · 单件诊断`} <small>同时替入 {selectedAiSlots.length} 项本次重制部件</small></h2><div className={`review-score ${activeFusionScore.notApplicable?'not-applicable':activeFusionScore.pending?'pending':activeFusionScore.passed?'passed':'rejected'}`} data-fusion-score={activeFusionScore.notApplicable?'not-applicable':activeFusionScore.pending?'pending':activeFusionEntry.score} data-fusion-kind={multipleAi?'hybrid':'single-diagnostic'}><span>{multipleAi?'多件融合':'单件诊断'}</span><b>{activeFusionScore.text}</b><small>门槛 {FUSION_PASS}</small></div></section>
       <p className="review-method">本轮从每槽 {poolCountLabel} 件原生池中无放回抽取 {contextCount} 件，{nativeLowerCoupled?'下装与腿按同一原件联动，纯原生上行使用完整源图；启用完整性策略时上衣也联动，其他槽独立。':'沿用冻结旧池抽样策略。'}组成 {contextCount} 组原生上下文。对应AI组合将 <b>{selectedAiSlots.map(id=>manifest.slots.find(s=>s.id===id)?.label).join('、')}</b> 换为当前角色的本次重制部件；其余选择和隐藏项与原生参照相同。seed <code>{seed}</code> · 证据签名 <code>{contextSignature}</code>。多件组须独立评分，不能从单件分推导通过。</p>
-      <div className="review-grid-scroll"><div className="review-case-grid" data-review-matrix>
+      <div id="review-comparison" className="review-grid-scroll"><div className="review-case-grid" data-review-matrix>
         {cases.map(entry=><article className="review-native-case" key={`native-${entry.id}`} data-case-id={entry.id} data-kind="native" data-baseline-score="100"><div className="review-case-caption"><b>原生 {entry.fixtureIndex+1}{nativeLowerCoupled?' · 完整下装原件':''}</b><span>100 · 用户基准</span></div><Doll animate={animate} layers={entry.baselineLayers} className="review-doll" label={`原生上下文${entry.fixtureIndex+1}`}/><small>{selectedAiSlots.map(id=>entry.nativeSelection[id]).join(' · ')}</small></article>)}
         {cases.map(entry=><article className="review-ai-case" key={`ai-${entry.id}`} data-case-id={entry.id} data-kind="ai" data-ai-item={Object.values(entry.selectedItemIDs).join('|')} data-selected-ai-slots={entry.selectedAiSlots.join(',')} data-ai-source={entry.actualAiLayers.map(l=>l.src).join('|')} data-generated-interface-count={entry.actualAiLayers.filter(l=>l.generatedInterface).length}><div className="review-case-caption"><b>{character.name} · {selectedAiSlots.length} 件</b><span>{entry.actualAiLayers.some(l=>l.generatedInterface)?'含AI归属接口 · 98评审':multipleAi?'独立多件评审':'单件诊断'}</span></div>{applied?<Doll animate={animate} layers={entry.aiLayers} className="review-doll" label={`${character.name}${hybridKey}混搭上下文${entry.fixtureIndex+1}`}/>:<div className="review-doll review-not-applied">待本轮重制接入</div>}<small>{Object.values(entry.selectedItemIDs).join(' · ')}</small></article>)}
       </div></div>
@@ -321,7 +331,13 @@ export default function ClassicReview({manifest,DollComponent:Doll}){
     </>}
     {mode==='full'&&<>
       <section className="review-score-line"><h2>{character.name} / 全套标准立绘还原</h2><div className={`review-score ${fidelityScore.pending?'pending':fidelityEntry.score>=REFERENCE_PASS?'passed':'rejected'}`} data-reference-score={fidelityScore.pending?'pending':fidelityEntry.score}><span>立绘还原</span><b>{fidelityScore.text}</b><small>门槛 {REFERENCE_PASS}</small></div></section>
-      <div className="review-full-grid"><figure><div className="review-reference"><img src={reviewCharacter?.reference} alt={`${character.name}标准比例立绘`}/></div><figcaption>标准比例立绘 · 动作、神态、发型、服饰与配件依据 {reviewCharacter?.referenceMarkdown && <a href={reviewCharacter.referenceMarkdown} target="_blank" rel="noreferrer">角色 README ↗</a>}</figcaption></figure><figure>{applied?<Doll animate={animate} layers={fullLayers} className="review-doll" label={`${character.name}本次重制全套`}/>:<div className="review-doll review-not-applied">待本轮重制接入</div>}<figcaption>本次重制全套 · 共享衣橱图层解析</figcaption></figure><figure>{bodyReady?<img className="review-body-image" src={reviewCharacter.body} alt={`${character.name}本次素体`}/>:<div className="review-doll review-not-applied">素体副本待刷新</div>}<figcaption>独立素体 · 不用长发与裙摆遮住体块</figcaption></figure></div>
+      <div id="review-comparison" className="review-full-grid"><figure><div className="review-reference"><img src={reviewCharacter?.reference} alt={`${character.name}标准比例立绘`}/></div><figcaption>标准比例立绘 · 动作、神态、发型、服饰与配件依据 {reviewCharacter?.referenceMarkdown && <a href={reviewCharacter.referenceMarkdown} target="_blank" rel="noreferrer">角色 README ↗</a>}</figcaption></figure><figure>{applied?<Doll animate={animate} layers={fullLayers} className="review-doll" label={`${character.name}本次重制全套`}/>:<div className="review-doll review-not-applied">待本轮重制接入</div>}<figcaption>本次重制全套 · 共享衣橱图层解析</figcaption></figure><figure>{bodyReady?<img className="review-body-image" src={reviewCharacter.body} alt={`${character.name}本次素体`}/>:<div className="review-doll review-not-applied">素体副本待刷新</div>}<figcaption>独立素体 · 不用长发与裙摆遮住体块</figcaption></figure></div>
+      {referenceBundle&&<details className="review-turnaround">
+        <summary>A-pose 三视图及造型说明</summary>
+        <p>立绘决定动作和可见造型。三视图用于核对正、侧、背的结构、佩戴侧与遮挡。造型说明标明补绘推定。</p>
+        <p><a href={referenceBundle.sources.characterNotes.src} target="_blank" rel="noreferrer">角色档案 ↗</a> · <a href={referenceBundle.sources.turnaroundNotes.src} target="_blank" rel="noreferrer">三视图造型说明 ↗</a></p>
+        <figure><a href={referenceBundle.sources.aPose.src} target="_blank" rel="noreferrer"><img src={referenceBundle.sources.aPose.src} alt={`${character.name} A-pose 正面、侧面、背面`} /></a><figcaption>正面、侧面、背面依次排列。选图可打开原尺寸。</figcaption></figure>
+      </details>}
       {fidelityEntry&&<ReviewReasons entry={fidelityEntry} stale={fidelityScore.pending}/>}
     </>}
     {mode==='body'&&<>
@@ -329,14 +345,15 @@ export default function ClassicReview({manifest,DollComponent:Doll}){
       {bodyAnatomicalBlockers.length>0&&<section className="review-pending" role="status" data-anatomical-blockers><b>当前素体形体复核未通过</b><p>原视觉评分保留。独立量测发现同一版本的体量差异，修订后须重新验收；视觉98分不能覆盖已确认的尺寸问题。</p>{bodyAnatomicalBlockers.map((audit,index)=><div key={`${audit.sourceReport}-${index}`}><a href={`/${audit.sourceReport.replace(/\.json$/,'.md')}`} target="_blank" rel="noreferrer">查看独立量测与原生控制 ↗</a><ul>{(audit.confirmedFindings||[]).map((finding,i)=><li key={i}>{typeof finding.reason==='string'?finding.reason:typeof finding.summary==='string'?finding.summary:JSON.stringify(finding)}</li>)}</ul></div>)}</section>}
       {!bodyAnatomicalBlockers.length&&bodyReady&&bodyAnatomicalReviewRequired&&<section className="review-pending" role="status" data-anatomical-clearance-required><b>当前素体需要独立形体复核</b><p>{resolvedBodyAnatomy.outstandingHistory.length?'此前已确认的尺寸问题须由新版本量测明确解除。改版本哈希或重新抽样不会自动清除问题。':'可直接比较的可见体量尚待独立量测。视觉评分与形体守门都通过后，才能验收。'}原视觉评分继续保留。</p>{resolvedBodyAnatomy.outstandingHistory.map((audit,index)=><p key={`${audit.sourceReport}-${index}`}><a href={`/${audit.sourceReport.replace(/\.json$/,'.md')}`} target="_blank" rel="noreferrer">查看此前素体 {audit.reviewedBodyHash.slice(0,8)} 的待解除问题 ↗</a></p>)}</section>}
       <p className="review-method">素体须同时对照真实 default 与不同着装、姿态、发型的女性 classic。比较体块收放、连续关节、笔触覆盖、色阶和均匀程度；不要求所有样例摆同一动作，也不把衣裙包络当裸身真值。Blingee、像素背景用于理解原生纸娃娃语言，不要求裸肤铺满 glitter。</p>
-      <div className="review-full-grid"><figure><Doll animate={false} layers={resolveClassicLayers(manifest,manifest.basePreset)} className="review-doll" label="真实原始default"/><figcaption>真实 default · 原上衣与灰裙包络</figcaption></figure><figure>{bodyReady?<img className="review-body-image" src={reviewCharacter.body} alt={`${character.name}专属素体`}/>:<div className="review-doll review-not-applied">素体副本待刷新</div>}<figcaption>本次独立素体 · 同原生坐标</figcaption></figure><figure><div className="review-reference"><img src={reviewCharacter?.reference} alt={`${character.name}标准比例立绘`}/></div><figcaption>标准立绘 · 所需动作与重心</figcaption></figure></div>
+      <div id="review-comparison" className="review-full-grid"><figure><Doll animate={false} layers={resolveClassicLayers(manifest,manifest.basePreset)} className="review-doll" label="真实原始default"/><figcaption>真实 default · 原上衣与灰裙包络</figcaption></figure><figure>{bodyReady?<img className="review-body-image" src={reviewCharacter.body} alt={`${character.name}专属素体`}/>:<div className="review-doll review-not-applied">素体副本待刷新</div>}<figcaption>本次独立素体 · 同原生坐标</figcaption></figure><figure><div className="review-reference"><img src={reviewCharacter?.reference} alt={`${character.name}标准比例立绘`}/></div><figcaption>标准立绘 · 所需动作与重心</figcaption></figure></div>
       <section className="review-corpus-toolbar"><div><h3>不同着装与姿态的原生素体标尺</h3><p>本轮 {selectedCorpus.length} / {bodyCorpus?.requiredSamples||20} 个样例 · {corpusAll?'全部枚举':'seed 无放回抽样'}；这项分数独立于单件混搭与全套立绘分。</p></div><label><input type="checkbox" data-body-corpus-all checked={corpusAll} onChange={e=>setCorpusAll(e.target.checked)}/>查看全部 {bodyCorpus?.requiredSamples||20}</label><button className="review-button" onClick={()=>{setSeed(newSeed());setArrangement(0);}}>重新随机素体样例</button><div className="review-corpus-links">{bodyCorpus?.analysisSrc&&<a href={bodyCorpus.analysisSrc} target="_blank" rel="noreferrer">20 样例逐张分析 MD ↗</a>}{bodyCorpus?.analysisJsonSrc&&<a href={bodyCorpus.analysisJsonSrc} target="_blank" rel="noreferrer">分析与来源 JSON ↗</a>}</div></section>
       {!bodyCorpus?.ready&&<p className="review-pending" role="status">20 个原生样例或逐张分析材料尚未齐全，当前不作素体通过声明。{(bodyCorpus?.missingDependencies||[]).join('；')}</p>}
       <p className="review-method">原生样例固定 100 为用户指定基准。当前{corpusAll?'全 20 项':'仅本轮抽样项'}需逐项独立评分；只对 default 或一个测量点通过，不能代替这组验收。签名 <code>{corpusSignature}</code>。</p>
+      {corpusAll&&<nav className="review-corpus-links" aria-label="跳转至原生样例">{selectedCorpus.filter((_,index)=>index%8===0).map(sample=><a key={sample.id} href={`#body-sample-${sample.id}`}>样例 #{sample.id}</a>)}</nav>}
       <div className="review-body-corpus-grid" data-body-corpus-matrix data-corpus-mode={corpusAll?'all':'random'} data-corpus-selected={selectedCorpus.map(sample=>sample.id).join(',')}>
         {selectedCorpus.map(sample=>{
           const perSample=sampleScore(bodyEntry,sample.id),currentScore=!(bodyScore.visualPending??bodyScore.pending)&&Number.isFinite(perSample?.score)?perSample.score:null;
-          return <article className="review-body-corpus-card" key={sample.id} data-corpus-sample-id={sample.id} data-native-image-hash={sample.imageHash} data-body-image-hash={bodyHash||''}>
+          return <article className="review-body-corpus-card" id={`body-sample-${sample.id}`} key={sample.id} data-corpus-sample-id={sample.id} data-native-image-hash={sample.imageHash} data-body-image-hash={bodyHash||''}>
             <header><b>#{sample.id} · {sample.label}</b><span>{sample.pose}</span></header>
             <div className="review-body-corpus-pair"><figure><img className="review-body-image" src={sample.src} alt={`原生女性classic样例${sample.id} ${sample.label}`}/><figcaption>原生 100 · 用户基准</figcaption></figure><figure>{bodyReady?<img className="review-body-image" src={reviewCharacter.body} alt={`${character.name}素体对照样例${sample.id}`}/>:<div className="review-doll review-not-applied">素体副本待刷新</div>}<figcaption className={currentScore===null?'':currentScore>=BODY_PASS&&!bodyScore.anatomicalBlocked&&!bodyScore.anatomicalReviewRequired?'corpus-score-passed':'corpus-score-rejected'} data-sample-score={currentScore??'pending'}>{character.name} 素体 · {currentScore===null?'待本轮独立评分':bodyScore.anatomicalBlocked?`视觉 ${currentScore} / 100 · 形体需返工`:bodyScore.anatomicalReviewRequired?`视觉 ${currentScore} / 100 · 形体待复核`:`${currentScore} / 100`}</figcaption></figure></div>
             <details><summary>体块、笔触和风格分析 / 原件来源</summary>{sample.analysis&&Object.entries(sample.analysis).filter(([key])=>key!=='title').map(([key,value])=><p key={key}><b>{{bodyAndJoints:'体块与关节',brushColorMaterial:'笔触、色阶与材质',hairContourAndHighlights:'发型轮廓与高光',transferable:'可借用',nonTransferable:'不能照搬'}[key]||key}：</b>{value}</p>)}<p><b>原件：</b>{sample.source}</p><p><b>发型：</b>{sample.hair}</p><pre>{JSON.stringify({layers:sample.layers,imageHash:sample.imageHash},null,2)}</pre></details>
@@ -345,8 +362,39 @@ export default function ClassicReview({manifest,DollComponent:Doll}){
       </div>
       {bodyEntry&&<ReviewReasons entry={bodyEntry} stale={bodyScore.pending}/>}
     </>}
-    <details className="review-evidence"><summary>本页实际选择与图层证据</summary><pre data-review-evidence>{JSON.stringify(snapshot,null,2)}</pre></details>
+    <details className="review-evidence"><summary>本页实际选择与图层证据</summary><pre data-review-evidence>{JSON.stringify(browserSnapshot,null,2)}</pre></details>
     <p className="review-footnote">当前原生池 {manifest.slots.length} 槽，每槽 {poolCountLabel} 件，共 {review.items.length} 件；本页每槽无放回随机抽 {contextCount} 件。原生基准 100 为用户指定；没有自动 AI 分数。静态图取真实首帧；开启动效时使用原 GIF。seed 固定本轮抽样；重新随机产生新 seed，复排只改变本轮样本顺序。当前是有限覆盖，并非穷举所有组合。审阅仅用本轮版本；原生姿态若有本轮展示 variant 则按共享解析器使用，否则采用本轮 own variant，排除历史素材。</p>
+  </div>;
+}
+
+function BasicReview({Doll,character,cases,applied,bodyReady,reviewCharacter,fullLayers,evidence}){
+  const bundle=reviewCharacter?.referenceBundle;
+  const bodyReference=reviewCharacter?.bodyStandard?.src||`/assets-classic/body-reference-review/${character.id}.png`;
+  return <div className="review-basic" data-basic-review data-character={character.id} data-artwork-hash={evidence.reviewedCompleteHash}>
+    <header><h1>{character.name} {basicRound&&`· 第 ${basicRound} 轮`}</h1><small>{evidence.seed} · {evidence.reviewedCompleteHash?.slice(0,10)}</small></header>
+    <div className="review-basic-columns">
+      <section aria-label="融入度"><h2>融入度 · {evidence.selectedAiSlots.join(' / ')}</h2>
+        <div className="review-basic-cases">
+          {cases.flatMap(entry=>['native','ai'].map(kind=><figure key={`${entry.id}-${kind}`} data-case-id={entry.id} data-kind={kind}>
+            <figcaption>{kind==='native'?`原生 ${entry.fixtureIndex+1} · 100`:`混搭 ${entry.fixtureIndex+1}`}</figcaption>
+            {kind==='native'||applied?<Doll animate={false} layers={kind==='native'?entry.baselineLayers:entry.aiLayers} className="review-basic-doll"/>:<p>待接入</p>}
+            <small>{evidence.selectedAiSlots.map(slot=>(kind==='native'?entry.nativeSelection:entry.aiSelection)[slot]).join(' · ')}</small>
+          </figure>))}
+        </div>
+      </section>
+      <section aria-label="还原度"><h2>还原度 · 标准版</h2>
+        <div className="review-basic-top">
+          <figure><figcaption>标准立绘</figcaption><a href={reviewCharacter?.reference}><img className="review-basic-reference" src={reviewCharacter?.reference} alt="标准立绘"/></a></figure>
+          <figure><figcaption>Classic 成品</figcaption>{applied?<Doll animate={false} layers={fullLayers} className="review-basic-doll"/>:<p>待接入</p>}</figure>
+          <figure><figcaption>独立素体</figcaption>{bodyReady?<img className="review-basic-body" src={reviewCharacter.body} alt="独立素体"/>:<p>待接入</p>}</figure>
+        </div>
+        <div className="review-basic-reference-pair">
+          <figure><figcaption>A-pose 正侧背</figcaption><a href={bundle?.sources.aPose.src}><img src={bundle?.sources.aPose.src} alt="A-pose 正、侧、背三视图"/></a></figure>
+          <figure><figcaption>标准立绘体块 · 几何／人偶</figcaption><a href={bodyReference}><img src={bodyReference} alt="标准立绘体块与关节"/></a></figure>
+        </div>
+      </section>
+    </div>
+    <pre hidden data-review-evidence>{JSON.stringify({...evidence,basicReview:true,round:basicRound?Number(basicRound):null,bodyReference})}</pre>
   </div>;
 }
 

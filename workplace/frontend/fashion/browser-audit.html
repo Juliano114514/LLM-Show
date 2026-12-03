@@ -39,7 +39,7 @@
     .detail-grid article, .detail-grid figure { width: 840px; }
     .detail-grid .stage { width: 840px; height: 1356px; }
     .empty-sheet { padding: 16px; color: #675871; }
-    body.focus-mode { margin: 6px; font-size: 12px; line-height: 1.3; }
+    body.focus-mode { margin: 6px; min-width: 578px; font-size: 12px; line-height: 1.3; }
     .focus-mode .page-header { max-width: 1080px; margin-bottom: 2px; }
     .focus-mode h1 { margin: 0; font-size: 14px; line-height: 16px; }
     .focus-mode .page-header p { margin: 0; }
@@ -57,6 +57,39 @@
     .focus-mode figcaption { height: 16px; font-size: 10px; line-height: 16px; }
     .focus-mode .detail-grid .stage { height: 452px; }
     .focus-mode .detail-grid .stage > .layer { inset: auto; left: 0; top: calc(0px - var(--strip-y, 0px)); width: 840px; height: 1356px; }
+    .turnaround article, .turnaround figure, .turnaround .stage { width: 840px; }
+    .turnaround .stage { height: 540px; }
+    .focus-mode .turnaround .stage { height: 500px; }
+    #sheet[data-kind="identity-turnaround"] { min-width: 848px; }
+    @media(max-width:1740px) { .pairs { grid-template-columns:repeat(2,572px); } }
+    @media(max-width:1180px) { .pairs { grid-template-columns:572px; } }
+    .staged:not(.focus-mode) { margin: 6px; min-width: 956px; font-size: 13px; line-height: 1.35; }
+    .staged:not(.focus-mode) .page-header { margin-bottom: 2px; }
+    .staged:not(.focus-mode) .page-header h1 { font-size: 16px; margin-bottom: 0; }
+    .staged:not(.focus-mode) .page-header p { margin: 0; }
+    .staged:not(.focus-mode) #provenance { display: none; }
+    .staged:not(.focus-mode) .navigation { margin: 4px 0; }
+    .staged:not(.focus-mode) .sheet-head { height: 36px; }
+    .staged:not(.focus-mode) .sheet-head h2 { line-height: 19px; height: 19px; }
+    .staged:not(.focus-mode) .sheet-head p { line-height: 14px; }
+    .staged:not(.focus-mode) .pairs { grid-template-columns:repeat(3, 310px); gap: 7px; }
+    .staged:not(.focus-mode) .pairs article { width: 310px; }
+    .staged:not(.focus-mode) .pair-stages { grid-template-columns:150px 150px; gap: 10px; }
+    .staged:not(.focus-mode) .pairs .stage { width: 150px; height: 242px; }
+    .staged:not(.focus-mode) .pairs figure { width: 150px; }
+    .basic-references, .basic-inputs { display: flex; gap: 12px; }
+    .basic-references article { width: auto; }
+    .basic-references figure, .basic-references .stage { width: 278px; }
+    .basic-references .stage { height: 448px; }
+    .staged:not(.focus-mode) .basic-references .pair-stages, .basic-references .pair-stages { grid-template-columns: repeat(2, 278px); gap: 12px; }
+    .basic-inputs { margin-top: 12px; }
+    .basic-inputs article, .basic-inputs figure, .basic-inputs .stage { width: 421px; }
+    .basic-inputs .stage { height: 330px; }
+    @media (max-height: 1000px) {
+      body:has(#capture-export:not([hidden])) #sheet[data-kind="basic-identity"] { zoom: .9; }
+    }
+    .capture-export { max-width: 620px; padding: 8px 4px; }
+    .capture-export textarea { display: block; width: 100%; min-height: 65px; }
   </style>
 </head>
 <body>
@@ -73,6 +106,11 @@
   </nav>
   <p id="fatal" role="alert" hidden></p>
   <main id="sheet" aria-busy="true" data-state="loading"><p class="empty-sheet">正在载入</p></main>
-  <script type="module" src="/src/browser-audit.mjs"></script>
+  <details class="capture-export" id="capture-export" hidden>
+    <summary>留存浏览器截图</summary>
+    <label>截图数据<textarea id="capture-data"></textarea></label>
+    <button id="download-captures" type="button">下载截图包</button>
+  </details>
+  <script type="module" src="/src/review-entry.mjs"></script>
 </body>
 </html>

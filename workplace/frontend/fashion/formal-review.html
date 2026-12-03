@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fashion 正式评审取证</title>
+<style>
+  body { margin: 16px; color: #302737; background: #eeeaf2; font: 14px system-ui, sans-serif; }
+  h1 { margin: 0 0 8px; font-size: 20px; }
+  nav { display: flex; gap: 8px; margin: 12px 0; }
+  canvas { display: block; max-width: 100%; height: auto; margin: 12px 0; }
+  #live:empty { display: none; }
+</style>
+<h1>Fashion 正式评审取证</h1>
+<p id="status" role="status">读取本轮冻结输入</p>
+<nav aria-label="取证">
+  <button id="switch" hidden>执行混搭、换脸与表情切换</button>
+  <button id="download" hidden>导出本角色浏览器图证</button>
+</nav>
+<section id="live" aria-label="实时切换"></section>
+<main id="boards"></main>
+<script type="module" src="/src/review-entry.mjs"></script>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classic 区域审核台</title>
+</head>
+<body>
+  <header class="masthead">
+    <div>
+      <a href="/workplace/LLM-show-classic/results/index.html">Classic 版本与评审</a>
+      <h1>Classic 区域审核台</h1>
+    </div>
+    <div class="controls">
+      <label>轮次 <select id="round"></select></label>
+      <label>角色 <select id="role"></select></label>
+      <a href="/workplace/LLM-show-classic/rating-rules/index.html">评分细则</a>
+    </div>
+  </header>
+  <main id="review" aria-busy="true"><p role="status">正在读取冻结证据</p></main>
+  <script type="module" src="/src/regional-review.mjs"></script>
+</body>
+</html>

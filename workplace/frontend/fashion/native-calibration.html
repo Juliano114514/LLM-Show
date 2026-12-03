@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>Fashion 原生校准</title>
+<style>
+  body { margin: 16px; color: #302737; background: #eeeaf2; font: 14px system-ui, sans-serif; }
+  h1 { margin: 0 0 8px; font-size: 20px; }
+  canvas:not([hidden]) { display: block; max-width: 100%; height: auto; margin: 12px 0; }
+</style>
+<h1>Fashion 原生校准</h1>
+<p id="status" role="status">载入本轮原生搭配</p>
+<button id="download" hidden>保存原生校准图</button>
+<button id="download-accessories" hidden>保存原生配饰对照图</button>
+<canvas id="board" aria-label="本轮五套原生搭配与同姿态原生素体"></canvas>
+<canvas id="accessories" aria-label="每套原生配饰的佩戴、不佩戴和原件对照" hidden></canvas>
+<script type="module" src="/src/native-calibration.mjs"></script>
+</html>
