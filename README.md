@@ -1,5 +1,27 @@
 # LLM Show
 
+## 最新成品
+
+[全员画廊](LLM-show-Latest/index.html)
+
+| Classic | Fashion |
+| :---: | :---: |
+| <a href="LLM-show-Latest/classic/gpt-3x.png"><img src="LLM-show-Latest/classic/gpt-3x.png" alt="GPT Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/gpt.png"><img src="LLM-show-Latest/fashion/gpt.png" alt="GPT Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/deepseek-3x.png"><img src="LLM-show-Latest/classic/deepseek-3x.png" alt="DeepSeek Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/deepseek.png"><img src="LLM-show-Latest/fashion/deepseek.png" alt="DeepSeek Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/claude-3x.png"><img src="LLM-show-Latest/classic/claude-3x.png" alt="Claude Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/claude.png"><img src="LLM-show-Latest/fashion/claude.png" alt="Claude Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/grok-3x.png"><img src="LLM-show-Latest/classic/grok-3x.png" alt="Grok Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/grok.png"><img src="LLM-show-Latest/fashion/grok.png" alt="Grok Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/qwen-3x.png"><img src="LLM-show-Latest/classic/qwen-3x.png" alt="Qwen Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/qwen.png"><img src="LLM-show-Latest/fashion/qwen.png" alt="Qwen Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/gemini-3x.png"><img src="LLM-show-Latest/classic/gemini-3x.png" alt="Gemini Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/gemini.png"><img src="LLM-show-Latest/fashion/gemini.png" alt="Gemini Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/glm-3x.png"><img src="LLM-show-Latest/classic/glm-3x.png" alt="GLM Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/glm.png"><img src="LLM-show-Latest/fashion/glm.png" alt="GLM Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/hunyuan-3x.png"><img src="LLM-show-Latest/classic/hunyuan-3x.png" alt="混元 Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/hunyuan.png"><img src="LLM-show-Latest/fashion/hunyuan.png" alt="混元 Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/kimi-3x.png"><img src="LLM-show-Latest/classic/kimi-3x.png" alt="Kimi Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/kimi.png"><img src="LLM-show-Latest/fashion/kimi.png" alt="Kimi Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/llama-3x.png"><img src="LLM-show-Latest/classic/llama-3x.png" alt="Llama Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/llama.png"><img src="LLM-show-Latest/fashion/llama.png" alt="Llama Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/minimax-3x.png"><img src="LLM-show-Latest/classic/minimax-3x.png" alt="MiniMax Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/minimax.png"><img src="LLM-show-Latest/fashion/minimax.png" alt="MiniMax Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/mistral-3x.png"><img src="LLM-show-Latest/classic/mistral-3x.png" alt="Mistral Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/mistral.png"><img src="LLM-show-Latest/fashion/mistral.png" alt="Mistral Fashion" width="210"></a> |
+| <a href="LLM-show-Latest/classic/seed-3x.png"><img src="LLM-show-Latest/classic/seed-3x.png" alt="Seed Classic" width="210"></a> | <a href="LLM-show-Latest/fashion/seed.png"><img src="LLM-show-Latest/fashion/seed.png" alt="Seed Fashion" width="210"></a> |
+
+## 版本与评审
+
 [版本与评审总入口](index.html)
 
 | 项目 | 保留版本 | 评分规则 | 交互评审 |
