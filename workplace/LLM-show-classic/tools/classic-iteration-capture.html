@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>Classic 本地图证下载</title>
+<label>浏览器取证包 <textarea id="capture" rows="3" cols="60"></textarea></label>
+<button type="button" id="save">保存图证</button>
+<p id="status" role="status"></p>
+<script>
+  document.querySelector('#save').addEventListener('click', () => {
+    const field = document.querySelector('#capture');
+    const status = document.querySelector('#status');
+    try {
+      const {evidence, images, kind} = JSON.parse(field.value);
+      if (!/^R(?:0[6-9]|1[0-5])$/.test(evidence.round) || !/^[a-z]+$/.test(evidence.role) || !images.one || !images.two) {
+        throw Error('图证缺少轮次、角色或倍率');
+      }
+      const diagnosticKinds = ['diagnostic', 'contact', 'regression', 'overlap', 'headwear-contact', 'hair-contact', 'prop-contact', 'calibration', 'calibration-effect', 'calibration-contact'];
+      const suffix = diagnosticKinds.includes(kind) || /^regression-r(?:0[6-9]|1[0-4])$/.test(kind) ? kind : 'browser';
+      const name = `classic-${evidence.round}-${evidence.role}-${suffix}.json`;
+      const objectUrl = URL.createObjectURL(new Blob([field.value], {type: 'application/json'}));
+      const link = document.createElement('a');
+      link.href = objectUrl;
+      link.download = name;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
+      field.value = '';
+      status.textContent = name;
+    } catch (error) {
+      status.textContent = error.message;
+    }
+  });
+</script>
+</html>

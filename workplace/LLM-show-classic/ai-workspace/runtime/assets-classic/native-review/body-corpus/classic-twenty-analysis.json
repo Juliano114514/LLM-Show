@@ -1,0 +1,506 @@
+{
+  "date": "2026-11-10",
+  "reviewer": "classic_body_judge",
+  "status": "20 native samples actually viewed and analyzed individually; AI acceptance remains separate",
+  "rule": "Every pure original/native composition is fixed at 100 as requested. The comments analyze design grammar and applicability, not defects or lower native scores.",
+  "compositionCaveat": "These are curated original outfit/hair/default-face combinations recorded in classic-pose-library.json, not claims that each combination was an official historical bundled set.",
+  "observationRules": [
+    "Only visible body regions are directly assessed. Garments do not reveal hidden naked torso/hips/crotch.",
+    "Different pose projections cannot be compared by unnormalized same-y widths.",
+    "Native corpus includes varying color/ink/material branches; AI should fit its actual native context rather than averaging all branches into one generic style.",
+    "Body fidelity is assessed before clothing richness; accessories cannot compensate for anatomical or stroke mismatch."
+  ],
+  "commonGrammar": {
+    "body": "窄肩颈、短小手掌、上臂到腕/大腿到踝的自然收放；屈肘、提裙、持物、坐姿、扭腰均维持连续体块；不存在用圆球接直杆的关节。",
+    "ink": "原生小画布的暖色皮肤暗边通常有足够覆盖度，内侧浅面与关节短影分工；允许少量抗锯齿但不把所有上半身软化成淡线。",
+    "material": "皮肤、缎裙、蕾丝、牛仔、皮革、金属、薄纱各有不同高光密度和边缘强度；不能对所有东西套一条同粗白线或同一种crisp规则。",
+    "hair": "先辨大轮廓与发束流向，暗根/发缝稳定，亮带随发流且有粗细和间断；卷簇与辫节不是重复几何珠串。",
+    "acceptance": "待AI实际React组件并排证据后逐项评融合度≥98；全套对选定normal立绘核对≥90，二者分别评分，不用原生100替AI加分。"
+  },
+  "entries": [
+    {
+      "sample": 1,
+      "file": "qq-show-classic/outfit/白色天使套装.gif",
+      "hair": "qq-show-classic/front-hair/白金蝴蝶结波浪长发.gif",
+      "pose": "抱臂 · 交叠前臂",
+      "layers": [
+        "qq-show-classic/back-hair/白金蝴蝶结波浪长发.gif",
+        "qq-show-classic/outfit/白色天使套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/白金蝴蝶结波浪长发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/01-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "抱臂天使礼服",
+        "bodyAndJoints": "肩窄、胸腔近正面；双前臂横过上胸，掌部收在对侧上臂附近，肘以小转折连接而不是圆球。腰以下被长礼裙完全遮盖，不能由裙摆外宽反推胯宽或腿姿。",
+        "brushColorMaterial": "可见前臂的暖暗边连续，有浅肤色内面与肘窝短影；白蓝礼裙用大块明暗褶面和窄亮线，羽翼是带少量透明色阶的细密片状轮廓。衣褶虽有角度，身体边缘仍是细弧。",
+        "hairContourAndHighlights": "长金色波浪发在两侧形成大束，最亮黄白色沿卷曲带状走向，不平均铺满全头；前束越过左肩，实际遮住部分抱臂。文件名含白金，观察到的本帧是金黄，不能仅凭名称定色。",
+        "transferable": "借抱臂前后遮挡、肘窝短影、长发与前臂互补分层；适合GPT抚胸、GLM抱书等局部对照。",
+        "nonTransferable": "不要抄羽翼当GPT龙翼；不能把裙摆三角折面当人体几何；腿和真实腰胯不可测。"
+      }
+    },
+    {
+      "sample": 2,
+      "file": "qq-show-classic/outfit/白色公主裙黄色捧花套装.gif",
+      "hair": "qq-show-classic/front-hair/金色长卷发.gif",
+      "pose": "持花 · 内收双臂",
+      "layers": [
+        "qq-show-classic/back-hair/金色长卷发.gif",
+        "qq-show-classic/outfit/白色公主裙黄色捧花套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/金色长卷发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/02-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "蓝白捧花公主裙",
+        "bodyAndJoints": "胸腔略侧转，双肘靠近腰侧，前臂向腹前花束内收；两手在花束后相遇，手掌被花叶遮挡。肩—肘—腕呈连续小S线，袖口比手腕宽；大裙摆包住腿。",
+        "brushColorMaterial": "蓝白布料以较低对比浅色层阶形成圆润体积，裙裥高光在褶峰突然收窄；花束有高饱和黄绿点簇但不侵入脸。裸前臂暖暗边与其他default皮肤一致。",
+        "hairContourAndHighlights": "金棕卷发由深棕发缝、橙金中间面、细白亮点组成，卷簇有大小节奏；发梢与肩部不形成同心圆套层。",
+        "transferable": "借持物手缩入道具后的体积关系、袖口到掌根的收窄、浅色礼裙圆褶；Claude书本与Qwen手袋可用作握持逻辑参考。",
+        "nonTransferable": "花束遮手不证明手部可以省略；大裙遮腿不能代替素体验收；不是站姿裸体胯宽真值。"
+      }
+    },
+    {
+      "sample": 3,
+      "file": "qq-show-classic/outfit/薄荷裙套装.gif",
+      "hair": "qq-show-classic/front-hair/粉紫双马尾.gif",
+      "pose": "抬手 · 重心偏移",
+      "layers": [
+        "qq-show-classic/outfit/薄荷裙套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/粉紫双马尾.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/03-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "薄荷裙抬手",
+        "bodyAndJoints": "画面左肩外展、肘下沉后前臂抬起，拇指与指群在掌端分离；右臂低垂，腕部转出。胸腰狭长，胯向一侧移，双腿一斜一直形成重心差。",
+        "brushColorMaterial": "裸臂有约1px有效深边和窄浅面，肘内侧用一小段阴影说明折向；膝盖不画横向圆圈，小腿外凸在不同高度出现。薄荷裙用深缝与浅格点，金属腰扣只用少量高光。",
+        "hairContourAndHighlights": "粉紫双马尾有深紫根部、亮粉长束与青色点缀，头侧饰物与发丝分开；刘海没有等宽齿状重复。",
+        "transferable": "是GPT/DeepSeek抬掌、Gemini侧指手臂的直接classic参照；可核对抬掌体块、肘弯深度与法向厚度。",
+        "nonTransferable": "不能复制其掌角就声称等于各角色原立绘；异位腿的横断面不与default同一y直接等同。"
+      }
+    },
+    {
+      "sample": 4,
+      "file": "qq-show-classic/outfit/蓝白学院风连衣裙.gif",
+      "hair": "qq-show-classic/front-hair/黑色齐刘海麻花辫.gif",
+      "pose": "松垂袖臂 · 裙装",
+      "layers": [
+        "qq-show-classic/outfit/蓝白学院风连衣裙.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/黑色齐刘海麻花辫.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/04-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "蓝白学院裙垂袖",
+        "bodyAndJoints": "肩线轻斜，双臂顺身体下垂但左右手高度不同；衣袖在肘附近鼓起，袖口缩到小掌。腰胯靠短裙收放，双腿露出膝到鞋面，一腿轻屈而另一腿稳定。",
+        "brushColorMaterial": "白袖用灰紫短折影而非黑线勾一圈；深蓝裙褶主面清楚、褶谷接近黑蓝，亮线沿褶峰分布。腿的暖边、前侧浅面和踝收口延续default。",
+        "hairContourAndHighlights": "黑发齐刘海是完整暗形，头顶灰亮带与辫子细亮点方向不同；侧辫在白领前，但没有大亮轮廓把头发描成塑料。",
+        "transferable": "借泡袖松量与细手腕对比，适合Claude/GLM袖臂；借自然膝踝和深色布料层阶。",
+        "nonTransferable": "袖管的外宽不是上臂宽；短裙下摆不是裸胯；不能把黑发灰亮带直接涂成Qwen蓝发金属面。"
+      }
+    },
+    {
+      "sample": 5,
+      "file": "qq-show-classic/outfit/粉色背心蓝裙套装.gif",
+      "hair": "qq-show-classic/front-hair/红棕斜扎长发.gif",
+      "pose": "交叉腿 · 侧重心",
+      "layers": [
+        "qq-show-classic/outfit/粉色背心蓝裙套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/红棕斜扎长发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/05-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "粉背心交叉腿",
+        "bodyAndJoints": "上身轻侧，腰线倾斜；一腿承重、另一腿斜越身体中线后伸，交叉处有前后遮挡而非两条平行管。双臂下垂，掌只小幅转向。",
+        "brushColorMaterial": "皮肤使用暖暗边与大块浅面，交叉膝处暖影略加深；腿中央没有贯穿全长的均匀白线。蓝绿短裙用斜向细褶和局部裤缝式亮边，粉上衣有颗粒高光。",
+        "hairContourAndHighlights": "红棕侧扎发有黑棕发缝、橙色细束和不规则浅亮点；马尾侧向体积与脸左右不对称。",
+        "transferable": "借交叉腿的前后关系、内膝空隙与承重差，直接约束Gemini抬腿稿，亦可对照各角色错步。",
+        "nonTransferable": "不能将腿交叉处的叠合宽度当单腿法向厚度；不要把这张较侧的胸肩姿态硬套所有正面角色。"
+      }
+    },
+    {
+      "sample": 6,
+      "file": "qq-show-classic/outfit/灵动开衩裙套装.gif",
+      "hair": "qq-show-classic/front-hair/金棕波浪长发.gif",
+      "pose": "开衩 · 膝踝转折",
+      "layers": [
+        "qq-show-classic/outfit/灵动开衩裙套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/金棕波浪长发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/06-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "黄色开衩动势裙",
+        "bodyAndJoints": "躯干向画面左侧转、腰胯形成明显反向弧；左臂向外后展，右臂从身后伸出。前腿从大腿到膝斜向内收，后腿错开，靴子沿膝踝方向延续。",
+        "brushColorMaterial": "裸腿和肩臂轮廓温暖、色面相对平整；腰间裙布亮黄、深黄、近白褶峰分工清楚，裙摆边缘有尖角但腿部转折仍柔和。靴子以紫灰折影和白亮面表达材质。",
+        "hairContourAndHighlights": "金棕波浪发用一条较宽亮带加少量细白高光，发尾不均匀向两侧挑出，与飘裙方向相呼应。",
+        "transferable": "借大腿—膝—踝连续扭转及衣摆不掩盖前腿，适合GPT开衩和Gemini弯膝的体块核查。",
+        "nonTransferable": "这是强动态姿，不可把斜向长度当静立腿长；裙尾外飘是布量，不是胯宽或肢体厚度。"
+      }
+    },
+    {
+      "sample": 7,
+      "file": "qq-show-classic/outfit/深蓝一字肩连衣裙.gif",
+      "hair": "qq-show-classic/front-hair/黑色侧扎长羊毛卷.gif",
+      "pose": "露肩 · 低位交手",
+      "layers": [
+        "qq-show-classic/outfit/深蓝一字肩连衣裙.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/黑色侧扎长羊毛卷.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/07-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "深蓝露肩低位交手",
+        "bodyAndJoints": "肩线裸露且略不对称，长袖包住弯肘；两前臂在腹前低位相遇，掌指有明确收拢。两腿微分、膝向内，袜靴从小腿中段开始。",
+        "brushColorMaterial": "露肩的暖暗边与深蓝衣边相邻仍清楚；蓝衣靠纵向深褶、少量高亮线和破口皮肤区区分层次，灰靴用硬亮边说明皮革。",
+        "hairContourAndHighlights": "黑色侧卷发有多簇断续灰褐亮面，不是每根发丝都同亮；外轮廓细碎但没有连续白色描边。",
+        "transferable": "借裸肩与泡袖的交界、低位交手前后层、黑发暗部的保留；可用于Claude/GLM。",
+        "nonTransferable": "破口露肤不是关节阴影；深色衣袖宽度不能用于裸臂数值验收；发簇密度不要求所有浅发照抄。"
+      }
+    },
+    {
+      "sample": 8,
+      "file": "qq-show-classic/outfit/翩翩起舞套装.gif",
+      "hair": "qq-show-classic/front-hair/红棕公主卷发.gif",
+      "pose": "舞姿 · 外展手臂",
+      "layers": [
+        "qq-show-classic/outfit/翩翩起舞套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/红棕公主卷发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/08-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "黑红舞裙外展",
+        "bodyAndJoints": "胸腔朝一侧扭转，腰收得细而胯向反侧；左上臂侧展后前臂再外伸，手掌握裙角；右手在腰外持另一裙缘。腿大部分被旋起裙摆遮挡，只见下踝和高跟鞋。",
+        "brushColorMaterial": "黑灰裙面靠少量连续曲面亮带立体，红色内衬构成清楚厚度；手臂皮肤亮面比黑裙简洁，肩峰到肘的轮廓有弧度，手指围绕布缘。",
+        "hairContourAndHighlights": "红棕短卷发边缘的卷钩与亮点比长发密，头饰细白像素点缀；没有按固定周期重复卷圈。",
+        "transferable": "借持裙手与布缘的接触、侧展臂轮廓与扭腰相连；对Grok提裙/柄握与各角色裙手接缝有价值。",
+        "nonTransferable": "裙摆旋转不代表腿正在奔跑；不能从裙幅推断不可见膝盖，也不能把舞姿直接作为默认站姿比例。"
+      }
+    },
+    {
+      "sample": 9,
+      "file": "qq-show-classic/outfit/白色碎花吊带牛仔套装.gif",
+      "hair": "qq-show-classic/front-hair/深棕梨花头.gif",
+      "pose": "手持包 · 修长下肢",
+      "layers": [
+        "qq-show-classic/outfit/白色碎花吊带牛仔套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/深棕梨花头.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/09-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "碎花吊带牛仔持包",
+        "bodyAndJoints": "身体修长近正面，一肩略高，左右胳膊贴身下垂；持包手在大腿外侧，手指和提带相交。胯腿由长上衣和喇叭裤包住，脚分前后。",
+        "brushColorMaterial": "裸臂暖边为细实线，腕处只加短阴影；碎花纹样稀疏有色块间隔，牛仔裤用深蓝大形、青蓝缝影与裤脚亮点，包是红色折面。",
+        "hairContourAndHighlights": "深棕梨花头以大暗底和竖向细亮束塑造头顶、下部内卷以成组高光，眉眼周围留出清楚脸形。",
+        "transferable": "借手袋链/提手与手指关系、自然贴身臂、不均匀但有方向的发束高光；直接参考Qwen手袋。",
+        "nonTransferable": "裤管不能当腿厚，长吊带边界不能当裸腰；小包的硬折面不能迁移成肤色硬块。"
+      }
+    },
+    {
+      "sample": 10,
+      "file": "qq-show-classic/outfit/紫色礼裙花束套装.gif",
+      "hair": "qq-show-classic/front-hair/金棕雏菊发饰罗马卷.gif",
+      "pose": "礼裙持花 · 侧收前臂",
+      "layers": [
+        "qq-show-classic/outfit/紫色礼裙花束套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/金棕雏菊发饰罗马卷.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/10-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "紫色礼裙侧收持花",
+        "bodyAndJoints": "胸肩侧向，裸臂沿腰外弯成柔和长弧；双手与花束低位重叠。裙身一侧外鼓、另一侧收向腰，腿脚完全不可见。",
+        "brushColorMaterial": "紫裙用深紫褶谷、淡紫大亮面与少量白色闪点形成缎光；边饰金色不处处同粗。皮肤维持橙暖暗边和浅肤面，避免与紫色暗边混用。",
+        "hairContourAndHighlights": "金棕盘卷以暗根定位体积，局部圆卷与花饰交织，亮点集中在头顶和卷峰，后发不围成均匀发圈。",
+        "transferable": "借礼裙的主次褶面、斜向裸臂与持物、花形头饰小亮点；Claude花徽与GPT礼裙可参考。",
+        "nonTransferable": "整裙大块面不是人体体块；腰侧布料遮挡不能作为精确裸胯真值；闪光不应被当高频噪点。"
+      }
+    },
+    {
+      "sample": 11,
+      "file": "qq-show-classic/outfit/薄荷绿套装坐姿.gif",
+      "hair": "qq-show-classic/front-hair/棕色卷波波头.gif",
+      "pose": "坐姿 · 屈髋屈膝",
+      "layers": [
+        "qq-show-classic/outfit/薄荷绿套装坐姿.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/棕色卷波波头.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/11-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "薄荷绿盘腿坐姿",
+        "bodyAndJoints": "肩颈仍接近default尺度，胸腔坐直；上臂下垂，肘略弯，双掌撑在身旁。大腿向两侧打开，小腿横折，膝盖以浅面连接而非独立圆盘。",
+        "brushColorMaterial": "腿部沿横向弧线有暖暗底边和浅亮顶面；衣料在腰胯处聚褶，用少量阴影提示坐下的压缩。黑鞋暗大形配窄蓝灰高光，未给整条腿白色边框。",
+        "hairContourAndHighlights": "棕色卷波波头亮带短而宽，头顶高光成簇，两侧卷边与耳朵遮挡清楚。",
+        "transferable": "借坐姿关节如何保持同一皮肤笔触、肘撑地掌根承重；说明换姿势后原生画风仍由边缘和色面维系。",
+        "nonTransferable": "坐姿的投影腿长与站姿不可比较；不能把张开的双膝总宽当胯宽；不要求站立AI复制盘腿。"
+      }
+    },
+    {
+      "sample": 12,
+      "file": "qq-show-classic/outfit/抹茶旗袍坐姿.gif",
+      "hair": "qq-show-classic/front-hair/棕咖黄月季发饰盘发.gif",
+      "pose": "旗袍坐姿 · 侧身",
+      "layers": [
+        "qq-show-classic/outfit/抹茶旗袍坐姿.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/棕咖黄月季发饰盘发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/12-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "抹茶旗袍椅坐",
+        "bodyAndJoints": "身体侧坐，颈胸与腰胯有轻微扭转；两前臂搭在腹前椅扶手附近，腕掌小而自然。前腿从裙衩露出，膝合拢后小腿向前斜，脚踝收细。",
+        "brushColorMaterial": "暖肤色沿前小腿有窄深边与较宽浅面；旗袍绿灰织纹密度较高但衣褶仍可读，椅子棕色直边与网格明确属于环境，不被当人体线条。",
+        "hairContourAndHighlights": "盘发主暗块紧贴头部，月季与金色细亮线分层；鬓角卷束比头顶高光更细。",
+        "transferable": "借开衩露腿在侧向压缩下仍保留腿肚、踝收与手腕小转折；Qwen中式服装材质也可参考。",
+        "nonTransferable": "椅背直线和扶手不是身体的几何框架；坐姿裙摆对真实胯部遮挡严重，不作为裸臀宽度标尺。"
+      }
+    },
+    {
+      "sample": 13,
+      "file": "qq-show-classic/outfit/黄色短袖短裙爱心坐姿.gif",
+      "hair": "qq-show-classic/front-hair/黑色双丸子头.gif",
+      "pose": "休闲坐姿 · 折叠双腿",
+      "layers": [
+        "qq-show-classic/outfit/黄色短袖短裙爱心坐姿.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/黑色双丸子头.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/13-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "黄色短袖爱心坐姿",
+        "bodyAndJoints": "上身侧斜，胯坐在爱心垫前，两腿折起并在膝附近前后搭接；左臂收在身前，右手位于膝上方。肘腕连续，没有画成分离铰链。",
+        "brushColorMaterial": "皮肤在膝弯和前臂接触处有集中暖影，黄上衣、蓝短裙与粉长靴各有不同的色阶密度；靴褶高光沿脚踝而非与画布垂直。",
+        "hairContourAndHighlights": "黑色双丸子有小灰亮点与明显分缝，斜刘海前端留出不均匀的短束；蓝发夹是硬质亮点，与头发灰面分开。",
+        "transferable": "借屈膝短裙姿态中肉体体块的延续、交叠膝与不同材质的高光差；适合Gemini曲腿与配色层次。",
+        "nonTransferable": "爱心座垫外形不能当人体下半身；短靴亮块不应套用裸腿；此坐姿不作为原立绘腿长比例。"
+      }
+    },
+    {
+      "sample": 14,
+      "file": "qq-show-classic/outfit/浅粉礼裙花朵坐姿套装.gif",
+      "hair": "qq-show-classic/front-hair/粉色高马尾.gif",
+      "pose": "礼裙坐姿 · 裙褶包体",
+      "layers": [
+        "qq-show-classic/outfit/浅粉礼裙花朵坐姿套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/粉色高马尾.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/14-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "粉礼裙花朵坐姿",
+        "bodyAndJoints": "胸腔正面略偏，双臂在腹前交叉，手掌围住细花茎。肩线圆滑，前臂细而平整，裙布从膝前向两侧铺开；椅架在背后。",
+        "brushColorMaterial": "粉纱有较浅、间隔大的色面，折峰少量高亮，边缘用淡粉而非黑线；手臂则有更暖的实暗边，材质差异清楚。",
+        "hairContourAndHighlights": "粉色高马尾外缘较锐、额前短束较松，亮粉与深玫红形成根部深浅，发圈与发饰不直接变成人体外轮廓。",
+        "transferable": "借双臂交叉时暗边避让、纱与皮肤的材质分离、持花小掌；可用于GLM抱书/Claude袖口关系。",
+        "nonTransferable": "裙下腿不可见，不推测膝姿；椅架黑线不能融进头发或肩；浅纱的弱边不代表皮肤也要同样弱。"
+      }
+    },
+    {
+      "sample": 15,
+      "file": "qq-show-classic/outfit/秋千白色薄纱裙套装.gif",
+      "hair": "qq-show-classic/front-hair/深棕蝴蝶结斜刘海长发.gif",
+      "pose": "秋千 · 抬臂与悬垂",
+      "layers": [
+        "qq-show-classic/back-hair/深棕蝴蝶结斜刘海长发.gif",
+        "qq-show-classic/outfit/秋千白色薄纱裙套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/深棕蝴蝶结斜刘海长发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/15-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "秋千白纱悬坐",
+        "bodyAndJoints": "一臂抬起握绳，另一臂沿绳向下握持，掌指在细线前后穿插。坐在秋千上，腿垂落而在膝踝处略交错，脚向下悬。肩部抬降明显而头脸保持经典尺度。",
+        "brushColorMaterial": "皮肤在肘弯、掌根有暖影小簇，白蓝薄纱与秋千细竖绳有透明/实线区别；裙褶以浅色细面保留腿影但不抹去外缘。",
+        "hairContourAndHighlights": "深棕斜刘海长发分前侧束与背后束，粉蝴蝶结为独立配件；长发受重力下垂，亮带不沿绳复制。",
+        "transferable": "直接借握细柄手指的遮挡、抬臂肩肘体块以及透明衣料后的腿部可读性；Grok斧柄和Qwen扇柄可参照。",
+        "nonTransferable": "秋千绳的直线不可当手臂骨骼；悬脚位置与站立地面锚点不同；透明裙影不是裸腿颜色真值。"
+      }
+    },
+    {
+      "sample": 16,
+      "file": "qq-show-classic/outfit/吊带牛仔裤麦克风套装.gif",
+      "hair": "qq-show-classic/front-hair/酒红双马尾.gif",
+      "pose": "持麦 · 裸肩长裤",
+      "layers": [
+        "qq-show-classic/outfit/吊带牛仔裤麦克风套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/酒红双马尾.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/16-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "牛仔背带持麦",
+        "bodyAndJoints": "躯干明显前倾，一侧胳膊抬至脸侧、另一侧臂向身后伸出握麦；肩—肘—腕由连续折弧表达，上臂和前臂粗细仍与default相近。胯后移、双腿由直裤包覆。",
+        "brushColorMaterial": "裸臂边缘为暖橙深线，手指围绕黑麦形成对向拇指；牛仔褶用偏灰蓝的密集窄色阶，裤兜与褶谷分开，红袖/腕饰有鲜明材质亮面。",
+        "hairContourAndHighlights": "酒红双马尾用近黑外缘、红棕亮束和蓝白结形配件，细辫不必逐根同亮；齐刘海的底边完整但有细小节奏。",
+        "transferable": "借前倾姿态仍保持classic手臂密度，以及道具握持的掌指关系；说明身体可以变姿而非把细杆斜放。",
+        "nonTransferable": "宽裤管不是裸腿；动作前倾不是所有AI都应弯腰；麦的透视和斧/书不同，不能复用同一手形。"
+      }
+    },
+    {
+      "sample": 17,
+      "file": "qq-show-classic/outfit/高开衩朱砂红旗袍.gif",
+      "hair": "qq-show-classic/front-hair/玫瑰盘发.gif",
+      "pose": "旗袍 · 腰胯开衩",
+      "layers": [
+        "qq-show-classic/outfit/高开衩朱砂红旗袍.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/玫瑰盘发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/17-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "朱砂旗袍持扇",
+        "bodyAndJoints": "上身近正面、腰胯向一侧移；持扇臂屈肘外展，腕小而掌指环住扇柄；另一臂低垂，手指轻收。开衩露出长前腿，后腿由裙影隔开，踝部收束。",
+        "brushColorMaterial": "红旗袍有织纹点阵、侧缝深影和局部高光，金色盘扣/刺绣用稀疏亮点；裸臂和腿维持暖边与少量浅面。扇骨硬亮线与皮肤弧线互不混淆。",
+        "hairContourAndHighlights": "玫瑰盘发为大暗棕底，花饰粉金明亮，鬓角细卷只占少量像素；发饰可见但不替代发型轮廓。",
+        "transferable": "Qwen扇掌、扇骨和旗袍/外袍材质的直接参照，也可对GPT开衩长腿边缘。",
+        "nonTransferable": "扇面张角属于道具，不证明手腕姿势相同；高开衩下只见一侧大腿，不能推断被裙遮住另一腿。"
+      }
+    },
+    {
+      "sample": 18,
+      "file": "qq-show-classic/outfit/背心紫短裙白长靴套装.gif",
+      "hair": "qq-show-classic/front-hair/动漫蓝蝴蝶结马尾.gif",
+      "pose": "短裙长靴 · 腿部重心",
+      "layers": [
+        "qq-show-classic/back-hair/动漫蓝蝴蝶结马尾.gif",
+        "qq-show-classic/outfit/背心紫短裙白长靴套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/动漫蓝蝴蝶结马尾.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/18-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "紫短裙举臂长靴",
+        "bodyAndJoints": "一臂举过头顶，肩峰随之升高，肘仍有小弯而不成直杆；另一臂放松垂下。腰略偏、双膝有不同高度与方向，短裙下的大腿保持有体积的暖面。",
+        "brushColorMaterial": "皮肤有窄实暗边，腋下和腕饰附近用小影块；上衣印花、紫裙褶、银靴硬反光各有不同密度。靴子皱褶并不削成细柱。",
+        "hairContourAndHighlights": "蓝色高马尾有浅蓝/近白斜亮束，发流从扎点向后拉，橙色蝴蝶结边缘较硬；不能把头发高亮当皮肤光。",
+        "transferable": "借举臂后的肩线变化、膝向与承重、不同材质明暗；Gemini手臂和靴袜体块可比较。",
+        "nonTransferable": "举起的整段投影短于放松臂是透视/角度差，不是手臂应缩短；膝袜/靴管外宽不等于裸腿。"
+      }
+    },
+    {
+      "sample": 19,
+      "file": "qq-show-classic/outfit/白色短外套牛仔短裙套装.gif",
+      "hair": "qq-show-classic/front-hair/棕橙长编发.gif",
+      "pose": "短外套 · 斜腿与层叠腰线",
+      "layers": [
+        "qq-show-classic/outfit/白色短外套牛仔短裙套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/棕橙长编发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/19-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "白短外套牛仔短裙",
+        "bodyAndJoints": "肩部自然下斜，两臂袖管顺势垂下，掌部微屈；胸腰轻转，前腿斜伸、后腿直立承重。裙腰和内搭下摆重叠但身体腰线连续。",
+        "brushColorMaterial": "外套用浅蓝灰折影、白亮面和细边说明袖折；牛仔裙以青蓝缝线和毛边区分，腿部暖暗边保持清楚而不显粗黑。白袜的弱紫影与裸腿色面不同。",
+        "hairContourAndHighlights": "棕橙长编发有交错节奏与窄亮面，每个辫节不等大圆珠，额前斜束和颈侧编发前后关系清楚。",
+        "transferable": "借自然站立的膝踝对比、袖臂—小掌收口、辫子分节和多层腰线；Qwen长辫及七人混穿接缝可用。",
+        "nonTransferable": "辫节的多边形是发束，不可用于肘/膝关节；牛仔毛边不能制造在皮肤外缘；斜腿不能通过整层等比压扁实现。"
+      }
+    },
+    {
+      "sample": 20,
+      "file": "qq-show-classic/outfit/蝴蝶仙子套装.gif",
+      "hair": "qq-show-classic/front-hair/炫紫闪耀双马尾卷发.gif",
+      "pose": "仙子 · 双手收腰",
+      "layers": [
+        "qq-show-classic/outfit/蝴蝶仙子套装.gif",
+        "qq-show-classic/makeup/default.png",
+        "qq-show-classic/front-hair/炫紫闪耀双马尾卷发.gif"
+      ],
+      "composition": "Curated combination of real original female outfit, matching back hair if present, original default makeup, and a different original front hairstyle. No added default limbs; not claimed an original official bundled outfit.",
+      "frame": 0,
+      "viewedImage": "LLM-chan-asset/previews/classic/remake/body-comparison/classic-samples/20-4x.png",
+      "actuallyViewedIndividually": true,
+      "nativeBaselineScore": 100,
+      "analysis": {
+        "title": "紫色蝴蝶仙子",
+        "bodyAndJoints": "双上臂下垂后前臂在腰侧内收，两手在腰前对称接近但手指并非镜像复制；肩颈狭细，腰收于裙带。两脚在裙下近并，腿不可完整观察。",
+        "brushColorMaterial": "淡紫纱裙、透明蝶翼与肤色手掌分三种边缘强度：翼和纱有淡边/透明阶，手与肩更暖更实；高光以细簇和星点聚集，未把整裙抹成连续发光体。",
+        "hairContourAndHighlights": "炫紫双卷尾有深紫根部、亮粉细束与跳动小亮点，卷梢粗细不一；皇冠白点集中在头顶，和头发亮面分工。",
+        "transferable": "借腰前小手的掌根转折、透明背饰在后、深发与浅衣的层级；GPT/Gemini背饰和GLM腰前抱书层次可参考。",
+        "nonTransferable": "蝶翼不是龙翼或蝙蝠翼；双手对称不意味着所有角色应镜像；长裙覆盖的腿不能用于裸腿几何评分。"
+      }
+    }
+  ]
+}

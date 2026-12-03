@@ -1,0 +1,5263 @@
+{
+  "schema": "classic-native-partition-independent-qc-v3",
+  "reviewer": "classic_native_judge",
+  "createdAt": "2026-11-09T19:09:01.170Z",
+  "candidate": "03",
+  "status": "eligible-derived-reference-inputs-with-documented-limits",
+  "approvedForReplacingFrozenPool": true,
+  "approvalScope": "仅批准此候选15件源专属分件作为后续换装评审的派生参考输入；root可据此准备新pool。原图、mask/补片来源与覆盖限制必须随输入保留，不是任意组合自动100或AI98/90验收。",
+  "approvedAsUnconditionalNative100Baseline": false,
+  "approvedAsOfficialNudeGroundTruth": false,
+  "aiFusionScore": null,
+  "aiReferenceFidelityScore": null,
+  "nativeBaseline": {
+    "originalCompleteCombinationScore": 100,
+    "originalCompleteSourceScoreChanged": false,
+    "frozenPoolAtReview": "1f340b65f818fc4c7920ecae880ec45adf6ce209676d75288705870e5d1647fe",
+    "nativeDerivedPartitionNotOfficialParts": true,
+    "hiddenAnatomyTruthKnown": false
+  },
+  "scope": {
+    "writtenOnly": [
+      "previews/native-lower-audit/revision-03/independent-review.md",
+      "previews/native-lower-audit/revision-03/independent-review.json"
+    ],
+    "unchangedByReviewer": [
+      "code/module",
+      "artwork/PNG",
+      "candidate-01/02",
+      "public assets",
+      "manifest",
+      "React"
+    ],
+    "executed": "read-only source/hash/RGBA/API/composition checks and actual image inspection",
+    "testsBuildApply": false,
+    "currentVisuals": [
+      "03 source-4x, legs-4x, hidden-patch-4x, join-detail-12x, revision-comparison, current Gemini-filled-4x",
+      "03 native-short-default-4x and native-short-mini-4x",
+      "all 15 source/mixed 1x contact sheets",
+      "all 15 current Gemini-filled-4x"
+    ],
+    "previousVisualEvidence": "Other 14 native source/partition visuals were actually reviewed in candidate02; this round verifies all four layer PNGs byte-identical and reopens their current-R3 mixes. No claim of reopening every unchanged source-4x this round.",
+    "notCovered": [
+      "full new React random multi-AI combinations",
+      "all possible skirt openings",
+      "new background/Blingee score",
+      "all seven AI new-art scores",
+      "animation frames"
+    ]
+  },
+  "evidence": {
+    "moduleHash": "57e1346ce94a729fc81893868be4bdfbbd55e5290acd39779e374d964018126e",
+    "snapshotHash": "57e1346ce94a729fc81893868be4bdfbbd55e5290acd39779e374d964018126e",
+    "auditHash": "0ec3c9345927ed071ba9be0a44b8d868e54cfb0b18a594bc0a736256c8777128",
+    "actualCurrentProbe": {
+      "hash": "8a4a91706379a74473b962d4ab044d4f85ec5fd15f7e708027df2d2ca2814b4a",
+      "liveHashAtReview": "8a4a91706379a74473b962d4ab044d4f85ec5fd15f7e708027df2d2ca2814b4a",
+      "manifestOwnPoseHashAtReview": "8a4a91706379a74473b962d4ab044d4f85ec5fd15f7e708027df2d2ca2814b4a",
+      "role": "actual-current-applied-Gemini-R3",
+      "file": "gemini-bottom-probe.png"
+    },
+    "historicalProbe": {
+      "hash": "fabd3e1a7f6a131d295f152a9e94a9f3ffd65f8b9145286cfea3b1b948ee01de",
+      "matches02FrozenFile": true,
+      "role": "historical replay only; not actual-current",
+      "file": "old02-gemini-probe-replay.png"
+    },
+    "probeAlphaDifferencePixels": 30,
+    "probeAlphaDifferenceMeaning": "Current and old probe alpha differ at 30 pixels; current mixes were actually reopened, not assumed identical by matching exposure totals.",
+    "previousIndependentJsonHash": "575e08178018d406573d0f2709845f58080f7a1cc5dcf20fedbe26e5e2456570",
+    "previousIndependentMDHash": "97aeb8717a9c26bc703cb13fdbf233a5a311f40e0d010aa1199da9f5c350fb18",
+    "candidate02Frozen": {
+      "files": 337,
+      "digest": "874c15d2839aac618497d7327251f3f995a90f274585c860b3baca3bd38798eb",
+      "matchesAuditDigest": true
+    },
+    "globalImageHashes": {
+      "native-sources-1x.png": "a9683efda97af74c1712ca6367792e7ff82c9ce92f4a7b800498298de9aeaa07",
+      "gemini-mixed-1x.png": "861064014f76c1772f2cac9db30f2ef75d3f0684955925a118e29f8aca5d5886",
+      "gemini-bottom-probe.png": "8a4a91706379a74473b962d4ab044d4f85ec5fd15f7e708027df2d2ca2814b4a",
+      "old02-gemini-probe-replay.png": "fabd3e1a7f6a131d295f152a9e94a9f3ffd65f8b9145286cfea3b1b948ee01de"
+    },
+    "sample03": {
+      "metadata.json": "54a024c613c628dfbbf102a0363638c96928ded022fbe3535d0a35eeb463edca",
+      "source.png": "6e3faedc533a244a589a24f05d25ba8050fa021489e437f539d2214fbc7f1638",
+      "source-4x.png": "6901cabfd7ad9014ebca9013339da6eb0c05d1dfea05c13ef79237f73ec2755c",
+      "comparison.png": "cc8aff04d63f146669611666d1bc3a0c06b95a3b486ee9b9181f34733c626f71",
+      "interface-comparison.png": "152dd05e1cdbd459c399b53f3b2aba07cda3dcaa02d9058f3d6886a0d4184d3a",
+      "revision-comparison.png": "3d1f40ae299134500588d49178c6b4d3ec0acb7948f6a1d7166ad985a8b67087",
+      "legs.png": "6164fcd4b01f531d8346aa9ad1c7a6fb84dc92c58b28d6c4b52440fd0b6c3f1e",
+      "legs-4x.png": "839bbc21854bbd3ddd58220ce9862c8a68d60a7d7e83fc9a6a03ab7b65648aab",
+      "hidden-patch-4x.png": "ba24ab50e8e3df3976cf02a121e8f27fd5bb770ad05ff34c3abe168a8921277b",
+      "gemini-filled.png": "97c193fd36808bfb2e496a48beb8c586211737ff3bf45b96524689f64c4f7647",
+      "gemini-filled-4x.png": "89c02617205810e9cd6578e1d6df47f79b6de0ace8aac0e4570127ff20001d38",
+      "old02-probe-replay.png": "a12c1a0ddb80acee2bf613021d1b540cacd6824f8d9b8b34d7c9219735751dfa",
+      "join-detail-12x.png": "ff1e11c69e9613125b506920ae92eefd1741255aea20f628925d187eef9bc0d0",
+      "native-short-default.png": "f2a19861d84bb17eee070bc1fab7d453935a18d3845c5a775fc8e8f9acc63b49",
+      "native-short-default-4x.png": "9a9f9cbe1cb00b14289b5732770a25155eb7c4653d62d08939c14016de220890",
+      "native-short-mini.png": "b2bd93df71fc70bb18312b9a4e5b1f68b83176f6893fcfa865106526b015f050",
+      "native-short-mini-4x.png": "d96d7ead4cb333f22117c7d2dc3761276aade4870278d39d80797a42eafd81c3"
+    }
+  },
+  "numericValidation": {
+    "sourceCount": 15,
+    "originalSourceFileAndRawHashesMatch": true,
+    "originalSourceArtifactVisibleDiff": 0,
+    "originalPartitionMissing": 0,
+    "originalPartitionOverlap": 0,
+    "originalPartitionAltered": 0,
+    "totalConcealedPixels": 5491,
+    "patchOutsideOriginalOpaqueCloth": 0,
+    "patchOverOriginalVisibleLeg": 0,
+    "declaredDonorRGBAMismatch": 0,
+    "actualPNGRecompositionDiff": 0,
+    "allFrozenModuleAPIArtifactsMatch": true,
+    "allRecordedCurrentAndHistoricalProbeCompositionsMatch": true,
+    "allRecorded1xTo4xNearestNeighbourVisibleDiff": 0,
+    "unchangedNativeLayerPNGsFrom02": {
+      "other14": 56,
+      "sample03BottomAndUnfilled": 2
+    },
+    "changedSample03Pixels": 167,
+    "changedOutsideNewPatchRows151Through159": 0,
+    "changedOriginalVisiblePixels": 0,
+    "changedCoordinatesAndRGBAMatchMetadata": true,
+    "preservedOriginalDeepInterface": {
+      "count": 60,
+      "sourceOrLegMismatch": 0,
+      "patchOverlap": 0
+    },
+    "sample08ExactLegPointFixStillCorrect": 6,
+    "sample09ExactLegPointFixStillCorrect": 20,
+    "totalCurrentProbeExposedPixels": 553,
+    "totalCurrentProbeRestoredTransparentGapPixels": 314,
+    "currentR3Sample03ExposedPixels": 126,
+    "meaning": "All quantities independently recomputed from actual files. Pixel conservation, donor provenance and API equality do not by themselves prove style or all-combination acceptance."
+  },
+  "findingDisposition": [
+    {
+      "id": "NP-03",
+      "status": "closed-still-fixed",
+      "reason": "候选01首行复制橙柱未恢复；上腿仍为源专属轨迹，使用多行真实明暗。"
+    },
+    {
+      "id": "NP-08",
+      "status": "closed-still-fixed",
+      "reason": "六个精确肤色点仍归legs，四层PNG与02同字节；原衣料/流苏/闪光归属保持。"
+    },
+    {
+      "id": "NP-09",
+      "status": "closed-still-fixed",
+      "reason": "二十个精确肤色点仍归legs，四层PNG与02同字节；未回退为初次18点筛查。"
+    },
+    {
+      "id": "NP-03-JOIN-02",
+      "status": "closed-for-reviewed-reference-use",
+      "previousObjection": "新亮补片直接接原#d77409深横带，之后膝亮面，形成硬贴接。",
+      "observedChange": "03仅167个新增像素在151..159行重新取真实170→168→166→164→162→161等donor半调；左侧沿外弯轴向收放，右侧亮面逐步收窄并进入旧深影，不再在159/160直接从大块浅肤色跳至整排深橙。",
+      "rightAxisExample": "x75: y153/154 #fbd09c → y155..157 #fdb773 → y158 #eb9a4a → y159/160 #d77409；候选02的y158/159仍为#fee3c6，接y160 #d77409。",
+      "leftAxisExample": "x57: y157 #fbd09c → y158 #fdb773 → y159 #eb9a4a → y160 #d77409。",
+      "actualVisualAssessment": "当前R3和旧探针同探针前后对照中，新增硬边已实质缓解为符合源图硬边色簇的渐进明暗；没有新增模糊、异色、重影或整条恒色直杆。源图原有强投影仍可见。",
+      "sourceProtection": "原60深点全部同坐标RGBA保留，隐藏补片在其上alpha0；没有擦原色、把裸肤归回bottom或将原图100当新增部分豁免。",
+      "remainingBoundary": "灰裙/mini高开口仍会显示原源重投影和多亮面。此候选可作带来源的姿态/换装参考，不能声明无旧衣投影的通用裸体；如某新组合使该投影显得无着落，应就那个实际组合否决/返工。"
+    }
+  ],
+  "joinEvidence": {
+    "changedRows": [
+      [
+        "151",
+        14
+      ],
+      [
+        "152",
+        14
+      ],
+      [
+        "153",
+        16
+      ],
+      [
+        "154",
+        20
+      ],
+      [
+        "155",
+        22
+      ],
+      [
+        "156",
+        22
+      ],
+      [
+        "157",
+        22
+      ],
+      [
+        "158",
+        21
+      ],
+      [
+        "159",
+        16
+      ]
+    ],
+    "axisSamples": [
+      {
+        "x": 57,
+        "rows": [
+          {
+            "y": 151,
+            "old": "fee3c6",
+            "new": "fef8ec",
+            "alpha": 255,
+            "mappedDonorYs": [
+              170
+            ]
+          },
+          {
+            "y": 152,
+            "old": "fee3c6",
+            "new": "fef8ec",
+            "alpha": 255,
+            "mappedDonorYs": [
+              169
+            ]
+          },
+          {
+            "y": 153,
+            "old": "fbd09c",
+            "new": "fef8ec",
+            "alpha": 255,
+            "mappedDonorYs": [
+              168
+            ]
+          },
+          {
+            "y": 154,
+            "old": "fee3c6",
+            "new": "fee3c6",
+            "alpha": 255,
+            "mappedDonorYs": [
+              167
+            ]
+          },
+          {
+            "y": 155,
+            "old": "fbd09c",
+            "new": "fee3c6",
+            "alpha": 255,
+            "mappedDonorYs": [
+              166
+            ]
+          },
+          {
+            "y": 156,
+            "old": "fbd09c",
+            "new": "fee3c6",
+            "alpha": 255,
+            "mappedDonorYs": [
+              165
+            ]
+          },
+          {
+            "y": 157,
+            "old": "fbd09c",
+            "new": "fbd09c",
+            "alpha": 255,
+            "mappedDonorYs": [
+              164
+            ]
+          },
+          {
+            "y": 158,
+            "old": "fbd09c",
+            "new": "fdb773",
+            "alpha": 255,
+            "mappedDonorYs": [
+              162
+            ]
+          },
+          {
+            "y": 159,
+            "old": "fbd09c",
+            "new": "eb9a4a",
+            "alpha": 255,
+            "mappedDonorYs": [
+              161
+            ]
+          },
+          {
+            "y": 160,
+            "old": "d77409",
+            "new": "d77409",
+            "alpha": 255,
+            "mappedDonorYs": [
+              160
+            ]
+          },
+          {
+            "y": 161,
+            "old": "d77409",
+            "new": "d77409",
+            "alpha": 255,
+            "mappedDonorYs": [
+              161
+            ]
+          },
+          {
+            "y": 162,
+            "old": "eb9a4a",
+            "new": "eb9a4a",
+            "alpha": 255,
+            "mappedDonorYs": [
+              162
+            ]
+          },
+          {
+            "y": 163,
+            "old": "eb9a4a",
+            "new": "eb9a4a",
+            "alpha": 255,
+            "mappedDonorYs": []
+          }
+        ]
+      },
+      {
+        "x": 75,
+        "rows": [
+          {
+            "y": 151,
+            "old": "fee3c6",
+            "new": "fee3c6",
+            "alpha": 255,
+            "mappedDonorYs": [
+              170
+            ]
+          },
+          {
+            "y": 152,
+            "old": "fee3c6",
+            "new": "fee3c6",
+            "alpha": 255,
+            "mappedDonorYs": [
+              169
+            ]
+          },
+          {
+            "y": 153,
+            "old": "fee3c6",
+            "new": "fbd09c",
+            "alpha": 255,
+            "mappedDonorYs": [
+              168
+            ]
+          },
+          {
+            "y": 154,
+            "old": "fee3c6",
+            "new": "fbd09c",
+            "alpha": 255,
+            "mappedDonorYs": [
+              167
+            ]
+          },
+          {
+            "y": 155,
+            "old": "fee3c6",
+            "new": "fdb773",
+            "alpha": 255,
+            "mappedDonorYs": [
+              166
+            ]
+          },
+          {
+            "y": 156,
+            "old": "fee3c6",
+            "new": "fdb773",
+            "alpha": 255,
+            "mappedDonorYs": [
+              165
+            ]
+          },
+          {
+            "y": 157,
+            "old": "fee3c6",
+            "new": "fdb773",
+            "alpha": 255,
+            "mappedDonorYs": [
+              164
+            ]
+          },
+          {
+            "y": 158,
+            "old": "fee3c6",
+            "new": "eb9a4a",
+            "alpha": 255,
+            "mappedDonorYs": [
+              162
+            ]
+          },
+          {
+            "y": 159,
+            "old": "fee3c6",
+            "new": "d77409",
+            "alpha": 255,
+            "mappedDonorYs": [
+              161
+            ]
+          },
+          {
+            "y": 160,
+            "old": "d77409",
+            "new": "d77409",
+            "alpha": 255,
+            "mappedDonorYs": [
+              160
+            ]
+          },
+          {
+            "y": 161,
+            "old": "d77409",
+            "new": "d77409",
+            "alpha": 255,
+            "mappedDonorYs": [
+              161
+            ]
+          },
+          {
+            "y": 162,
+            "old": "eb9a4a",
+            "new": "eb9a4a",
+            "alpha": 255,
+            "mappedDonorYs": [
+              162
+            ]
+          },
+          {
+            "y": 163,
+            "old": "eb9a4a",
+            "new": "eb9a4a",
+            "alpha": 255,
+            "mappedDonorYs": []
+          }
+        ]
+      }
+    ]
+  },
+  "perSource": [
+    {
+      "id": "01",
+      "name": "default",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "no-concealed-pixels-exposed",
+      "concealedAssemblyPixels": 211,
+      "probeExposedPixels": 0,
+      "probeRestoredTransparentGapPixels": 0,
+      "reason": "灰裙弧边、暖暗轮廓、脚趾和default曲腿均保留；服装与露肤分配未见串层。",
+      "limit": "当前探针完全遮住211像素补片，资格只覆盖原生同源分件与所见接口；更高开口须另审。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "777fc2ad174ae5a50bbbd45e1487cb9d980fc327f98552ff374a3eca34225e77",
+        "source.png": "da4fa22b34882ed7395f503c12fd3d09c9d3a32c2a3e0ee728e96562ee516446",
+        "source-4x.png": "aeae2f9bb2fa31e17b05ace4bf899712ecbb08ce618043ea97c6edc4b83c5cb7",
+        "comparison.png": "9b7ed73f423adea11fda256e07f8e7b8756e1f361786c4d1b70bede33d6c4526",
+        "interface-comparison.png": "329bf9c7367ae1ee39c68d654a5e197713762e244b92b4cb2b8940d831c194b8",
+        "revision-comparison.png": "3175702b93f2aebd5e00418daded9d581eb08282814cff8bf39f50406d3e6326",
+        "legs.png": "76c054988cc9f76b7ef15314194e5f184450beb9220959d38a1f65a6094e32ba",
+        "legs-4x.png": "36560bdb44d0bcdf3cbe7f86d76641e7e818b577da7b71aba0154aacae67b9f9",
+        "hidden-patch-4x.png": "c1f47ca99c60c3aa1cbd302b297dd562008b86aaf0e1c1ee6b1eb86e817d411e",
+        "gemini-filled.png": "77e0654871d3698da6c475a75960194b4b6f6004c561914a5c71f9a7ce45c350",
+        "gemini-filled-4x.png": "11b6f4aafed152775b6fd75bb83068c766751cad477296900e7052f020ecfa0a",
+        "old02-probe-replay.png": "089d74f3204aa0a71d2b027c42cb575323d58252d0ad884fae4e4762575306ca"
+      },
+      "validation": {
+        "id": "01",
+        "name": "default",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 211,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 0,
+        "probeRestored": 0,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+          ],
+          [
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "777fc2ad174ae5a50bbbd45e1487cb9d980fc327f98552ff374a3eca34225e77",
+          "source.png": "da4fa22b34882ed7395f503c12fd3d09c9d3a32c2a3e0ee728e96562ee516446",
+          "source-4x.png": "aeae2f9bb2fa31e17b05ace4bf899712ecbb08ce618043ea97c6edc4b83c5cb7",
+          "comparison.png": "9b7ed73f423adea11fda256e07f8e7b8756e1f361786c4d1b70bede33d6c4526",
+          "interface-comparison.png": "329bf9c7367ae1ee39c68d654a5e197713762e244b92b4cb2b8940d831c194b8",
+          "revision-comparison.png": "3175702b93f2aebd5e00418daded9d581eb08282814cff8bf39f50406d3e6326",
+          "legs.png": "76c054988cc9f76b7ef15314194e5f184450beb9220959d38a1f65a6094e32ba",
+          "legs-4x.png": "36560bdb44d0bcdf3cbe7f86d76641e7e818b577da7b71aba0154aacae67b9f9",
+          "hidden-patch-4x.png": "c1f47ca99c60c3aa1cbd302b297dd562008b86aaf0e1c1ee6b1eb86e817d411e",
+          "gemini-filled.png": "77e0654871d3698da6c475a75960194b4b6f6004c561914a5c71f9a7ce45c350",
+          "gemini-filled-4x.png": "11b6f4aafed152775b6fd75bb83068c766751cad477296900e7052f020ecfa0a",
+          "old02-probe-replay.png": "089d74f3204aa0a71d2b027c42cb575323d58252d0ad884fae4e4762575306ca"
+        }
+      }
+    },
+    {
+      "id": "02",
+      "name": "经典牛仔短裤",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "no-concealed-pixels-exposed",
+      "concealedAssemblyPixels": 302,
+      "probeExposedPixels": 0,
+      "probeRestoredTransparentGapPixels": 0,
+      "reason": "卷边、腰带与红凉鞋各随原有语义区域，左右分叉腿姿及源色簇保持。",
+      "limit": "302像素隐藏补片未被本探针露出；不能由本轮认证近端解剖或更短裙搭配。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "0e2ba784bbe145d3f7a3f02181d8ed316918d1d0265882f35e77ec20bfe9bc8e",
+        "source.png": "fcfc06f47e576a9b87cd1b824354eef05dd514bfcf74cb7c81acb651585f0d6f",
+        "source-4x.png": "d55c944e622bf82af0ba9cb56c425804660568208c237cc3d7bba370e564daf4",
+        "comparison.png": "a2febbcf0f2b8f34c6d08a13ab8f71323763c8bd7c4db27b2c144613e231fa1b",
+        "interface-comparison.png": "192daa1981f0ec5513ace4cbb2a12f01e693833f1fd69cd4d2bcf03c4df7140c",
+        "revision-comparison.png": "4689f89cb58ce6766a535ecf5d36e5dc466e6324d7a4123ba79e1283aab7bd6f",
+        "legs.png": "a1d5ee585fbaf1c59c397e42888917b1dbd53c0224d685526b891df83f9ffbfb",
+        "legs-4x.png": "d56af2908063e3912db64e34ca816684413559464526a09606cf608f9ec91b89",
+        "hidden-patch-4x.png": "7b411c7c1c554f70a06bc17176e67ee9f8f2b689c19e8e888f8c8a1e3f374da7",
+        "gemini-filled.png": "36aaf778399252a926c1f22ccd94b1b5978560e789445e9daee10c96e9a99f9f",
+        "gemini-filled-4x.png": "d1cbb466031ae745d4502d365d663de086c27ca894bf3f284db13791875d7700",
+        "old02-probe-replay.png": "450e9201dbb86cd8e74dc4cbc2e7213c03cd950eb448b12afd33dd301cf450c9"
+      },
+      "validation": {
+        "id": "02",
+        "name": "经典牛仔短裤",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 302,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 0,
+        "probeRestored": 0,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157
+          ],
+          [
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "0e2ba784bbe145d3f7a3f02181d8ed316918d1d0265882f35e77ec20bfe9bc8e",
+          "source.png": "fcfc06f47e576a9b87cd1b824354eef05dd514bfcf74cb7c81acb651585f0d6f",
+          "source-4x.png": "d55c944e622bf82af0ba9cb56c425804660568208c237cc3d7bba370e564daf4",
+          "comparison.png": "a2febbcf0f2b8f34c6d08a13ab8f71323763c8bd7c4db27b2c144613e231fa1b",
+          "interface-comparison.png": "192daa1981f0ec5513ace4cbb2a12f01e693833f1fd69cd4d2bcf03c4df7140c",
+          "revision-comparison.png": "4689f89cb58ce6766a535ecf5d36e5dc466e6324d7a4123ba79e1283aab7bd6f",
+          "legs.png": "a1d5ee585fbaf1c59c397e42888917b1dbd53c0224d685526b891df83f9ffbfb",
+          "legs-4x.png": "d56af2908063e3912db64e34ca816684413559464526a09606cf608f9ec91b89",
+          "hidden-patch-4x.png": "7b411c7c1c554f70a06bc17176e67ee9f8f2b689c19e8e888f8c8a1e3f374da7",
+          "gemini-filled.png": "36aaf778399252a926c1f22ccd94b1b5978560e789445e9daee10c96e9a99f9f",
+          "gemini-filled-4x.png": "d1cbb466031ae745d4502d365d663de086c27ca894bf3f284db13791875d7700",
+          "old02-probe-replay.png": "450e9201dbb86cd8e74dc4cbc2e7213c03cd950eb448b12afd33dd301cf450c9"
+        }
+      }
+    },
+    {
+      "id": "03",
+      "name": "粉色短裙皮靴",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "eligible-at-reviewed-coverage",
+      "concealedAssemblyPixels": 604,
+      "probeExposedPixels": 126,
+      "probeRestoredTransparentGapPixels": 78,
+      "reason": "原衣摆、长链、弯腿与交叠靴归属保持。新增167点改为多行半调接原深影；当前R3与旧探针同探针前后比较中，亮面撞深带的新增硬贴接已明显缓解，没有恢复候选01宽直橙柱。",
+      "limit": "资格覆盖当前Gemini R3接口、旧02探针回放及本轮原生灰裙/红腰带mini对照；仍带原源较强接触投影，不是无衣物投影的通用裸净体块。其他衣摆高度、宽度、前后层次需实际组合另审。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": false,
+        "legs-unfilled": true,
+        "hidden-patch": false
+      },
+      "evidence": {
+        "metadata.json": "54a024c613c628dfbbf102a0363638c96928ded022fbe3535d0a35eeb463edca",
+        "source.png": "6e3faedc533a244a589a24f05d25ba8050fa021489e437f539d2214fbc7f1638",
+        "source-4x.png": "6901cabfd7ad9014ebca9013339da6eb0c05d1dfea05c13ef79237f73ec2755c",
+        "comparison.png": "cc8aff04d63f146669611666d1bc3a0c06b95a3b486ee9b9181f34733c626f71",
+        "interface-comparison.png": "152dd05e1cdbd459c399b53f3b2aba07cda3dcaa02d9058f3d6886a0d4184d3a",
+        "revision-comparison.png": "3d1f40ae299134500588d49178c6b4d3ec0acb7948f6a1d7166ad985a8b67087",
+        "legs.png": "6164fcd4b01f531d8346aa9ad1c7a6fb84dc92c58b28d6c4b52440fd0b6c3f1e",
+        "legs-4x.png": "839bbc21854bbd3ddd58220ce9862c8a68d60a7d7e83fc9a6a03ab7b65648aab",
+        "hidden-patch-4x.png": "ba24ab50e8e3df3976cf02a121e8f27fd5bb770ad05ff34c3abe168a8921277b",
+        "gemini-filled.png": "97c193fd36808bfb2e496a48beb8c586211737ff3bf45b96524689f64c4f7647",
+        "gemini-filled-4x.png": "89c02617205810e9cd6578e1d6df47f79b6de0ace8aac0e4570127ff20001d38",
+        "old02-probe-replay.png": "a12c1a0ddb80acee2bf613021d1b540cacd6824f8d9b8b34d7c9219735751dfa",
+        "join-detail-12x.png": "ff1e11c69e9613125b506920ae92eefd1741255aea20f628925d187eef9bc0d0",
+        "native-short-default.png": "f2a19861d84bb17eee070bc1fab7d453935a18d3845c5a775fc8e8f9acc63b49",
+        "native-short-default-4x.png": "9a9f9cbe1cb00b14289b5732770a25155eb7c4653d62d08939c14016de220890",
+        "native-short-mini.png": "b2bd93df71fc70bb18312b9a4e5b1f68b83176f6893fcfa865106526b015f050",
+        "native-short-mini-4x.png": "d96d7ead4cb333f22117c7d2dc3761276aade4870278d39d80797a42eafd81c3"
+      },
+      "validation": {
+        "id": "03",
+        "name": "粉色短裙皮靴",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 604,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 126,
+        "probeRestored": 78,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            161,
+            162,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172
+          ],
+          [
+            161,
+            162,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": false,
+          "legs-unfilled": true,
+          "hidden-patch": false
+        },
+        "changedFrom02": [
+          {
+            "x": 55,
+            "y": 151,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 56,
+            "y": 151,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 57,
+            "y": 151,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 58,
+            "y": 151,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 59,
+            "y": 151,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 60,
+            "y": 151,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 61,
+            "y": 151,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 62,
+            "y": 151,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 63,
+            "y": 151,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 64,
+            "y": 151,
+            "previousRGBA": [
+              215,
+              116,
+              9,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 73,
+            "y": 151,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 74,
+            "y": 151,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 79,
+            "y": 151,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 80,
+            "y": 151,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 56,
+            "y": 152,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 57,
+            "y": 152,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 58,
+            "y": 152,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 59,
+            "y": 152,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 60,
+            "y": 152,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 61,
+            "y": 152,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 62,
+            "y": 152,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 63,
+            "y": 152,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 64,
+            "y": 152,
+            "previousRGBA": [
+              215,
+              116,
+              9,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 72,
+            "y": 152,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 77,
+            "y": 152,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 78,
+            "y": 152,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 79,
+            "y": 152,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 80,
+            "y": 152,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 52,
+            "y": 153,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              214,
+              104,
+              15,
+              255
+            ]
+          },
+          {
+            "x": 53,
+            "y": 153,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 57,
+            "y": 153,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 58,
+            "y": 153,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              248,
+              236,
+              255
+            ]
+          },
+          {
+            "x": 59,
+            "y": 153,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 60,
+            "y": 153,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 61,
+            "y": 153,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 62,
+            "y": 153,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 63,
+            "y": 153,
+            "previousRGBA": [
+              215,
+              116,
+              9,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 72,
+            "y": 153,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 75,
+            "y": 153,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 76,
+            "y": 153,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 77,
+            "y": 153,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 78,
+            "y": 153,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 79,
+            "y": 153,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 80,
+            "y": 153,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 52,
+            "y": 154,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              214,
+              104,
+              15,
+              255
+            ]
+          },
+          {
+            "x": 53,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 54,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 55,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 56,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 58,
+            "y": 154,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 59,
+            "y": 154,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 60,
+            "y": 154,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 61,
+            "y": 154,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 64,
+            "y": 154,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 70,
+            "y": 154,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 71,
+            "y": 154,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 72,
+            "y": 154,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 74,
+            "y": 154,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 75,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 76,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 77,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 78,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 79,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 80,
+            "y": 154,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 51,
+            "y": 155,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              214,
+              104,
+              15,
+              255
+            ]
+          },
+          {
+            "x": 52,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 53,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 54,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 55,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 57,
+            "y": 155,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 58,
+            "y": 155,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 59,
+            "y": 155,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 60,
+            "y": 155,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 63,
+            "y": 155,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 70,
+            "y": 155,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 71,
+            "y": 155,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 72,
+            "y": 155,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 73,
+            "y": 155,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 74,
+            "y": 155,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 75,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 76,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 77,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 78,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 79,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 80,
+            "y": 155,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 81,
+            "y": 155,
+            "previousRGBA": [
+              214,
+              104,
+              15,
+              255
+            ],
+            "newRGBA": [
+              181,
+              83,
+              5,
+              255
+            ]
+          },
+          {
+            "x": 51,
+            "y": 156,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              214,
+              104,
+              15,
+              255
+            ]
+          },
+          {
+            "x": 52,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 53,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 54,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 55,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 57,
+            "y": 156,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 58,
+            "y": 156,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 59,
+            "y": 156,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 60,
+            "y": 156,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 63,
+            "y": 156,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 70,
+            "y": 156,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 71,
+            "y": 156,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 72,
+            "y": 156,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 73,
+            "y": 156,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 74,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 75,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 76,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 77,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 78,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 79,
+            "y": 156,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 80,
+            "y": 156,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 81,
+            "y": 156,
+            "previousRGBA": [
+              214,
+              104,
+              15,
+              255
+            ],
+            "newRGBA": [
+              181,
+              83,
+              5,
+              255
+            ]
+          },
+          {
+            "x": 50,
+            "y": 157,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              181,
+              83,
+              5,
+              255
+            ]
+          },
+          {
+            "x": 51,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 52,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 53,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 54,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 55,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              254,
+              227,
+              198,
+              255
+            ]
+          },
+          {
+            "x": 56,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 60,
+            "y": 157,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 61,
+            "y": 157,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 62,
+            "y": 157,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 69,
+            "y": 157,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 70,
+            "y": 157,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 71,
+            "y": 157,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 72,
+            "y": 157,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 73,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 74,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 75,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 76,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 77,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 78,
+            "y": 157,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 79,
+            "y": 157,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 80,
+            "y": 157,
+            "previousRGBA": [
+              214,
+              104,
+              15,
+              255
+            ],
+            "newRGBA": [
+              181,
+              83,
+              5,
+              255
+            ]
+          },
+          {
+            "x": 51,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 52,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 53,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              251,
+              208,
+              156,
+              255
+            ]
+          },
+          {
+            "x": 56,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 57,
+            "y": 158,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 58,
+            "y": 158,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              253,
+              183,
+              115,
+              255
+            ]
+          },
+          {
+            "x": 59,
+            "y": 158,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 60,
+            "y": 158,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 61,
+            "y": 158,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 62,
+            "y": 158,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 69,
+            "y": 158,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 70,
+            "y": 158,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 71,
+            "y": 158,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 72,
+            "y": 158,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 73,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 74,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 75,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 76,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 77,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              248,
+              236,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 78,
+            "y": 158,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 79,
+            "y": 158,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 56,
+            "y": 159,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 57,
+            "y": 159,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 58,
+            "y": 159,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 59,
+            "y": 159,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 60,
+            "y": 159,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 61,
+            "y": 159,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 69,
+            "y": 159,
+            "previousRGBA": [
+              181,
+              83,
+              5,
+              255
+            ],
+            "newRGBA": [
+              152,
+              61,
+              0,
+              255
+            ]
+          },
+          {
+            "x": 70,
+            "y": 159,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 71,
+            "y": 159,
+            "previousRGBA": [
+              235,
+              154,
+              74,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 72,
+            "y": 159,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 73,
+            "y": 159,
+            "previousRGBA": [
+              253,
+              183,
+              115,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 74,
+            "y": 159,
+            "previousRGBA": [
+              251,
+              208,
+              156,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 75,
+            "y": 159,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              215,
+              116,
+              9,
+              255
+            ]
+          },
+          {
+            "x": 76,
+            "y": 159,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 77,
+            "y": 159,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          },
+          {
+            "x": 78,
+            "y": 159,
+            "previousRGBA": [
+              254,
+              227,
+              198,
+              255
+            ],
+            "newRGBA": [
+              235,
+              154,
+              74,
+              255
+            ]
+          }
+        ],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "preservedDeep": {
+          "count": 60,
+          "mismatches": 0,
+          "patchOver": 0
+        },
+        "changedListMatchesMetadata": true,
+        "nativeShorts": [
+          {
+            "name": "Original native default grey skirt",
+            "garmentHash": "20c76da97310652c4a321b18527460777d6a1f5c22c3c1370763056073c7ce9c",
+            "mixedHash": "f2a19861d84bb17eee070bc1fab7d453935a18d3845c5a775fc8e8f9acc63b49",
+            "hashesMatch": true,
+            "actualCompositeDiff": 0
+          },
+          {
+            "name": "Original native red-belt denim mini",
+            "garmentHash": "e9ae44ed486eaa93e76919e401c6ec8c2c36156cc7bcffa32ed1698521c0ec4e",
+            "mixedHash": "b2bd93df71fc70bb18312b9a4e5b1f68b83176f6893fcfa865106526b015f050",
+            "hashesMatch": true,
+            "actualCompositeDiff": 0
+          }
+        ],
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "54a024c613c628dfbbf102a0363638c96928ded022fbe3535d0a35eeb463edca",
+          "source.png": "6e3faedc533a244a589a24f05d25ba8050fa021489e437f539d2214fbc7f1638",
+          "source-4x.png": "6901cabfd7ad9014ebca9013339da6eb0c05d1dfea05c13ef79237f73ec2755c",
+          "comparison.png": "cc8aff04d63f146669611666d1bc3a0c06b95a3b486ee9b9181f34733c626f71",
+          "interface-comparison.png": "152dd05e1cdbd459c399b53f3b2aba07cda3dcaa02d9058f3d6886a0d4184d3a",
+          "revision-comparison.png": "3d1f40ae299134500588d49178c6b4d3ec0acb7948f6a1d7166ad985a8b67087",
+          "legs.png": "6164fcd4b01f531d8346aa9ad1c7a6fb84dc92c58b28d6c4b52440fd0b6c3f1e",
+          "legs-4x.png": "839bbc21854bbd3ddd58220ce9862c8a68d60a7d7e83fc9a6a03ab7b65648aab",
+          "hidden-patch-4x.png": "ba24ab50e8e3df3976cf02a121e8f27fd5bb770ad05ff34c3abe168a8921277b",
+          "gemini-filled.png": "97c193fd36808bfb2e496a48beb8c586211737ff3bf45b96524689f64c4f7647",
+          "gemini-filled-4x.png": "89c02617205810e9cd6578e1d6df47f79b6de0ace8aac0e4570127ff20001d38",
+          "old02-probe-replay.png": "a12c1a0ddb80acee2bf613021d1b540cacd6824f8d9b8b34d7c9219735751dfa",
+          "join-detail-12x.png": "ff1e11c69e9613125b506920ae92eefd1741255aea20f628925d187eef9bc0d0",
+          "native-short-default.png": "f2a19861d84bb17eee070bc1fab7d453935a18d3845c5a775fc8e8f9acc63b49",
+          "native-short-default-4x.png": "9a9f9cbe1cb00b14289b5732770a25155eb7c4653d62d08939c14016de220890",
+          "native-short-mini.png": "b2bd93df71fc70bb18312b9a4e5b1f68b83176f6893fcfa865106526b015f050",
+          "native-short-mini-4x.png": "d96d7ead4cb333f22117c7d2dc3761276aade4870278d39d80797a42eafd81c3"
+        }
+      }
+    },
+    {
+      "id": "04",
+      "name": "黑色短裙白靴",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "eligible-at-reviewed-coverage",
+      "concealedAssemblyPixels": 410,
+      "probeExposedPixels": 10,
+      "probeRestoredTransparentGapPixels": 0,
+      "reason": "黑色百褶衣摆、链饰、粉蝴蝶结与白靴完整归属；短裙探针所见10个补片边缘像素无新增断口。",
+      "limit": "所见只覆盖很小的半透明裙边接口；大面积上腿露出不在本次资格内。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "9f5c89150c28c882b5251df2eea57c9fed0883404469e97df70f517bcd811f71",
+        "source.png": "41e30e41e47d02836b34f787a3ec070ba99253b790487cdf3d067fffa52e7f22",
+        "source-4x.png": "19ccd7465be68b0ea1f725ea1caacad755f6557a00ebc9945bcc55bf09dff4cf",
+        "comparison.png": "31134db0e04aca379f31e9058d11ae2a55b0ae44d9bdd590ed061cd65cf81b7f",
+        "interface-comparison.png": "ac4a687fcdaa6149a2becb00b3f5a77b577accbabb192fe329cb5b8e1c9b3fe6",
+        "revision-comparison.png": "57520e359ea1d5346ba583e60c3a9ecab38864d04640d1ea28321d6fca38c3ed",
+        "legs.png": "ff62e7960a6c47fb10eac6e45e6e7d39247c3c32be7c99e44583cb7bd64c4ab7",
+        "legs-4x.png": "fc8b5c0515303a474ba2fe04536ecfd957f3e0c41e0399bd4c20c3f548c43126",
+        "hidden-patch-4x.png": "1a4702e5f790486615cd96028e0a79cbb462da5fd407b2b7a0549c862a907793",
+        "gemini-filled.png": "912ce3f7735a45735435d272199b7b5d0f7c68310d7ab5d1dab915ec6bfb3d89",
+        "gemini-filled-4x.png": "288162bac0225fc5d988edf6977a818de00ce35e9de8a14f143a937b07f864d4",
+        "old02-probe-replay.png": "90e49de132ab846dd8cb13229454386a12d101e0bbaa592b3e04e9a7aa487e9e"
+      },
+      "validation": {
+        "id": "04",
+        "name": "黑色短裙白靴",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 410,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 10,
+        "probeRestored": 0,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163
+          ],
+          [
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "9f5c89150c28c882b5251df2eea57c9fed0883404469e97df70f517bcd811f71",
+          "source.png": "41e30e41e47d02836b34f787a3ec070ba99253b790487cdf3d067fffa52e7f22",
+          "source-4x.png": "19ccd7465be68b0ea1f725ea1caacad755f6557a00ebc9945bcc55bf09dff4cf",
+          "comparison.png": "31134db0e04aca379f31e9058d11ae2a55b0ae44d9bdd590ed061cd65cf81b7f",
+          "interface-comparison.png": "ac4a687fcdaa6149a2becb00b3f5a77b577accbabb192fe329cb5b8e1c9b3fe6",
+          "revision-comparison.png": "57520e359ea1d5346ba583e60c3a9ecab38864d04640d1ea28321d6fca38c3ed",
+          "legs.png": "ff62e7960a6c47fb10eac6e45e6e7d39247c3c32be7c99e44583cb7bd64c4ab7",
+          "legs-4x.png": "fc8b5c0515303a474ba2fe04536ecfd957f3e0c41e0399bd4c20c3f548c43126",
+          "hidden-patch-4x.png": "1a4702e5f790486615cd96028e0a79cbb462da5fd407b2b7a0549c862a907793",
+          "gemini-filled.png": "912ce3f7735a45735435d272199b7b5d0f7c68310d7ab5d1dab915ec6bfb3d89",
+          "gemini-filled-4x.png": "288162bac0225fc5d988edf6977a818de00ce35e9de8a14f143a937b07f864d4",
+          "old02-probe-replay.png": "90e49de132ab846dd8cb13229454386a12d101e0bbaa592b3e04e9a7aa487e9e"
+        }
+      }
+    },
+    {
+      "id": "05",
+      "name": "红腰带牛仔迷你裙",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "no-concealed-pixels-exposed",
+      "concealedAssemblyPixels": 111,
+      "probeExposedPixels": 0,
+      "probeRestoredTransparentGapPixels": 0,
+      "reason": "白锯齿牛仔毛边完整，原误带入裙层的裸腿已归腿，交叠腿与白靴红鞋端保持。",
+      "limit": "当前探针未露111像素补片；上腿扩展只可作为有来源的候选，不能作官方裸模真值。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "86ec2a59e1c57aac3f30b8df2f853c6b0d28b99f620021bf7e2a11f8b6de0396",
+        "source.png": "5ce9c1a8c1b0df2f84d7bdcd00950bd7e25912ff209dd37a3c4d5ea7b20732e1",
+        "source-4x.png": "8c8954849937c413e61cf3fa8b89a3d088821fcd951c16a4cc1372ac3e144554",
+        "comparison.png": "9369472c720e74128ee29794659283fef7d3e4f13c8c0c0dbd2615679ce0a2f1",
+        "interface-comparison.png": "b33f1a704242dbf08a772ccc1c9d93bb5ad003073703bf8227290e21d0509844",
+        "revision-comparison.png": "b9fa943856d130842636d8b3938a91644818f723fec2eecb33d572e17c086f02",
+        "legs.png": "14864a59bd2df5f9c4472aadf2ef41a39cc7e4186ae76498f1a800c6d8be2548",
+        "legs-4x.png": "0a2d05df0d875d4c22aecd30c08cfff7cbf959beaf69bab26a37cef8a88bbbe6",
+        "hidden-patch-4x.png": "014e75acb1d9c0cddbabe6bce6d34f7fc0ef7f27f53ef8fd9b6fdfd258ffdccf",
+        "gemini-filled.png": "7a8f4799ead0fc0ef5dde65d4544686d5d08fa15b7f340249a7e3b86d9715f5d",
+        "gemini-filled-4x.png": "c8f637b7412dc9bbb4c5050b828b60b8e4a2bbe48df66dc3b094b5f6c4e57c5c",
+        "old02-probe-replay.png": "6f3c762a45c88e1bf8c253c92093f71dbecea944e99482e90d280c9dc55a558e"
+      },
+      "validation": {
+        "id": "05",
+        "name": "红腰带牛仔迷你裙",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 111,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 0,
+        "probeRestored": 0,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            144,
+            146,
+            147,
+            148,
+            149
+          ],
+          [
+            144,
+            146,
+            147,
+            148,
+            149
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "86ec2a59e1c57aac3f30b8df2f853c6b0d28b99f620021bf7e2a11f8b6de0396",
+          "source.png": "5ce9c1a8c1b0df2f84d7bdcd00950bd7e25912ff209dd37a3c4d5ea7b20732e1",
+          "source-4x.png": "8c8954849937c413e61cf3fa8b89a3d088821fcd951c16a4cc1372ac3e144554",
+          "comparison.png": "9369472c720e74128ee29794659283fef7d3e4f13c8c0c0dbd2615679ce0a2f1",
+          "interface-comparison.png": "b33f1a704242dbf08a772ccc1c9d93bb5ad003073703bf8227290e21d0509844",
+          "revision-comparison.png": "b9fa943856d130842636d8b3938a91644818f723fec2eecb33d572e17c086f02",
+          "legs.png": "14864a59bd2df5f9c4472aadf2ef41a39cc7e4186ae76498f1a800c6d8be2548",
+          "legs-4x.png": "0a2d05df0d875d4c22aecd30c08cfff7cbf959beaf69bab26a37cef8a88bbbe6",
+          "hidden-patch-4x.png": "014e75acb1d9c0cddbabe6bce6d34f7fc0ef7f27f53ef8fd9b6fdfd258ffdccf",
+          "gemini-filled.png": "7a8f4799ead0fc0ef5dde65d4544686d5d08fa15b7f340249a7e3b86d9715f5d",
+          "gemini-filled-4x.png": "c8f637b7412dc9bbb4c5050b828b60b8e4a2bbe48df66dc3b094b5f6c4e57c5c",
+          "old02-probe-replay.png": "6f3c762a45c88e1bf8c253c92093f71dbecea944e99482e90d280c9dc55a558e"
+        }
+      }
+    },
+    {
+      "id": "06",
+      "name": "粉色百褶短裙",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "eligible-at-reviewed-coverage",
+      "concealedAssemblyPixels": 474,
+      "probeExposedPixels": 63,
+      "probeRestoredTransparentGapPixels": 27,
+      "reason": "粉裙流苏、星纹及右侧彩虹长绳随服装，独立星点、交叠腿和靴随腿；当前63个露出补片像素未见新直杆或悬空缝。",
+      "limit": "近端有多行映射色簇，不能把未露出的整个474像素区域一并认证为所有裙型兼容。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "a0e32d2d81782e983183ea36c6730e6cf4befa60716c7e6c49b440a83d11ab55",
+        "source.png": "84135554b0f7da7465b46640bd28500ea1c32e64055b92c4d8fef809f0691a85",
+        "source-4x.png": "52a0b59fcf1570f377b2cb81ec49e496a43258bbd4168c58f64d835dd610ed5c",
+        "comparison.png": "827db2fcc0a4749be872a5992a9289589826291d31ef9a41d305aafa58ebb975",
+        "interface-comparison.png": "9bd9a2203723a4cb077d32fd63c84ed19d2386672be6cbf9be541b67560ae5ca",
+        "revision-comparison.png": "f5fbe4f6eb0440049671208c0845ae07fdb47aed7e15cce73d1ad078420969f6",
+        "legs.png": "cf271a0868f310cabc65139848f42305ef2dfb433d4cb45ac1cd0e81476dca6f",
+        "legs-4x.png": "7ed5790a2211aa059cd6b60631fc4c16b86f37ecb754b3abc850a281ac925d30",
+        "hidden-patch-4x.png": "7315afb29d82f78a2dfdb78fc03791b8c2b93ee3599269f21ccdb148779daee2",
+        "gemini-filled.png": "1a858071743defdb9546748b8aad5e5a7515a93e85a968aad886b29c77b61390",
+        "gemini-filled-4x.png": "7b77688999b82483becdfcd45ab3236f7e565ca3ca77593eb3f92debe98003a0",
+        "old02-probe-replay.png": "44d840d72dcc1f9d5eb26783c32966c6d8b3fa78aadca724954259cdb882391a"
+      },
+      "validation": {
+        "id": "06",
+        "name": "粉色百褶短裙",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 474,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 63,
+        "probeRestored": 27,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168
+          ],
+          [
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "a0e32d2d81782e983183ea36c6730e6cf4befa60716c7e6c49b440a83d11ab55",
+          "source.png": "84135554b0f7da7465b46640bd28500ea1c32e64055b92c4d8fef809f0691a85",
+          "source-4x.png": "52a0b59fcf1570f377b2cb81ec49e496a43258bbd4168c58f64d835dd610ed5c",
+          "comparison.png": "827db2fcc0a4749be872a5992a9289589826291d31ef9a41d305aafa58ebb975",
+          "interface-comparison.png": "9bd9a2203723a4cb077d32fd63c84ed19d2386672be6cbf9be541b67560ae5ca",
+          "revision-comparison.png": "f5fbe4f6eb0440049671208c0845ae07fdb47aed7e15cce73d1ad078420969f6",
+          "legs.png": "cf271a0868f310cabc65139848f42305ef2dfb433d4cb45ac1cd0e81476dca6f",
+          "legs-4x.png": "7ed5790a2211aa059cd6b60631fc4c16b86f37ecb754b3abc850a281ac925d30",
+          "hidden-patch-4x.png": "7315afb29d82f78a2dfdb78fc03791b8c2b93ee3599269f21ccdb148779daee2",
+          "gemini-filled.png": "1a858071743defdb9546748b8aad5e5a7515a93e85a968aad886b29c77b61390",
+          "gemini-filled-4x.png": "7b77688999b82483becdfcd45ab3236f7e565ca3ca77593eb3f92debe98003a0",
+          "old02-probe-replay.png": "44d840d72dcc1f9d5eb26783c32966c6d8b3fa78aadca724954259cdb882391a"
+        }
+      }
+    },
+    {
+      "id": "07",
+      "name": "白色低腰裤",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "eligible-at-reviewed-coverage",
+      "concealedAssemblyPixels": 286,
+      "probeExposedPixels": 18,
+      "probeRestoredTransparentGapPixels": 2,
+      "reason": "白裤腰胯片与原裤裆曲线分开，阔裤腿、鞋和附着闪光仍完整；隐藏裤料复制同坐标原像素。",
+      "limit": "本件是带裤腿的派生分件，18个探针露出像素仅说明此接口可复看，不是裸腿或任意裤裆互换基准。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "d89f3bb13af8f3c9b7f76f9e4afd5840b696c46bf0b7b0ffb3cbcbdf22b1de57",
+        "source.png": "0fca9ae3b5851a87e01e9eb4698fd2986ebfdd797edf9fd4bddb15de195741f1",
+        "source-4x.png": "bcd4d40e9029b6dc070e3713fc15df634695fcb67c5ffbef75a1220949cf820d",
+        "comparison.png": "34a7bb6d9650a3f2414a6ca7ea8f0f7c564ec27be476287bd13bec43b39040e2",
+        "interface-comparison.png": "d449ebd56d3b431f5ee7959d79aed90e341d3e3db08e4db83914f1787d64c8e3",
+        "revision-comparison.png": "38754bc73b0eb38adc6581e0e23a69fdaf1bc2aa0308a23ba0e9d49df2bfa32c",
+        "legs.png": "d2301b304ec5d7e08105e01b496a32cc931bac597abf4592595674068f4011d9",
+        "legs-4x.png": "fa99430b5eed4dfc606e3f9a34ad052bd92c7e041362fa04d94da38c70210874",
+        "hidden-patch-4x.png": "2983124a46c0b1708eca65a64aff9ea2fa6bcadeb3a5cfd04cdbc96d4e321e3a",
+        "gemini-filled.png": "391eb648f756bebdcf35cb13c982f271db1ecebe0ca085f1b8503e42c781f09a",
+        "gemini-filled-4x.png": "909bc065b4c3cb3dc552a533443b637008e731e7dd3db1a53ec745d3788d5257",
+        "old02-probe-replay.png": "d3bb45380f3a06a0c5f14128b6597618c4a83698eb7adfe64f7e76ceb886faf9"
+      },
+      "validation": {
+        "id": "07",
+        "name": "白色低腰裤",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 286,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 18,
+        "probeRestored": 2,
+        "explicitLegPoints": [],
+        "donorRows": [
+          []
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "d89f3bb13af8f3c9b7f76f9e4afd5840b696c46bf0b7b0ffb3cbcbdf22b1de57",
+          "source.png": "0fca9ae3b5851a87e01e9eb4698fd2986ebfdd797edf9fd4bddb15de195741f1",
+          "source-4x.png": "bcd4d40e9029b6dc070e3713fc15df634695fcb67c5ffbef75a1220949cf820d",
+          "comparison.png": "34a7bb6d9650a3f2414a6ca7ea8f0f7c564ec27be476287bd13bec43b39040e2",
+          "interface-comparison.png": "d449ebd56d3b431f5ee7959d79aed90e341d3e3db08e4db83914f1787d64c8e3",
+          "revision-comparison.png": "38754bc73b0eb38adc6581e0e23a69fdaf1bc2aa0308a23ba0e9d49df2bfa32c",
+          "legs.png": "d2301b304ec5d7e08105e01b496a32cc931bac597abf4592595674068f4011d9",
+          "legs-4x.png": "fa99430b5eed4dfc606e3f9a34ad052bd92c7e041362fa04d94da38c70210874",
+          "hidden-patch-4x.png": "2983124a46c0b1708eca65a64aff9ea2fa6bcadeb3a5cfd04cdbc96d4e321e3a",
+          "gemini-filled.png": "391eb648f756bebdcf35cb13c982f271db1ecebe0ca085f1b8503e42c781f09a",
+          "gemini-filled-4x.png": "909bc065b4c3cb3dc552a533443b637008e731e7dd3db1a53ec745d3788d5257",
+          "old02-probe-replay.png": "d3bb45380f3a06a0c5f14128b6597618c4a83698eb7adfe64f7e76ceb886faf9"
+        }
+      }
+    },
+    {
+      "id": "08",
+      "name": "灰牛仔半裙",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "no-concealed-pixels-exposed",
+      "concealedAssemblyPixels": 312,
+      "probeExposedPixels": 0,
+      "probeRestoredTransparentGapPixels": 0,
+      "reason": "六个指定肤色像素均精确归腿，灰色破洞纤维、流苏、外缘残线和右侧白闪光仍归衣；裸腿明暗与鞋袜保留。",
+      "limit": "当前探针未露312像素隐藏补片；穿回原裙可恢复破洞肤色，不把孤立破洞像素误说成新画皮肤。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "f95b7c803ef622eef51a4fe5c054ab3f321381f84754f2afa61b065c68749824",
+        "source.png": "8ce42fca81e91086b02ecf11b8dc455c7721be249bf4934f76c67d3ab66d1ac6",
+        "source-4x.png": "ff1fb600ab89ca88c80672e7e2480b2b97884ec7b46c28edbf5ff090f6636fc5",
+        "comparison.png": "c265f3b12292a770ffca34f7b1dfbecf5fffa162e8fdbd025eaaa0ba12c8c25f",
+        "interface-comparison.png": "88b21e0303c4027392aaed05c81add15218e4d29359b8f1f186a913b2231b2fe",
+        "revision-comparison.png": "23361f4d067e234e4133e16931733c052214d3804fe62511a92f972f32c1d582",
+        "legs.png": "f7bb0b321419678d77639422aad7060906e557cbea81153daf7974d69a2ab878",
+        "legs-4x.png": "dd843151d10a81d8b355e4c9f3a0c0e96b699e74de38451945b9c74bcb6cd87a",
+        "hidden-patch-4x.png": "78f20d4958d72fea2e0c1880c87daeb408982cbc062a85c659d3f1e32aad9a2f",
+        "gemini-filled.png": "e463b75fadebe95e400bd11c11d8d16d3ff698a4a51935ab25a0466d64a10b3e",
+        "gemini-filled-4x.png": "9b17c33eb4fa1b6e5800a6693d30946ffef36c2445e03d943abeb2060b5657c9",
+        "old02-probe-replay.png": "9262230ec00f258190c0feb1e85cd83112fb88aa6eaffce11e391219c6268a6b"
+      },
+      "validation": {
+        "id": "08",
+        "name": "灰牛仔半裙",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 312,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 0,
+        "probeRestored": 0,
+        "explicitLegPoints": [
+          {
+            "x": 58,
+            "y": 142,
+            "hex": "df9045",
+            "sourceRGBA": [
+              223,
+              144,
+              69,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 59,
+            "y": 142,
+            "hex": "fee8cf",
+            "sourceRGBA": [
+              254,
+              232,
+              207,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 60,
+            "y": 142,
+            "hex": "fee8cf",
+            "sourceRGBA": [
+              254,
+              232,
+              207,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 61,
+            "y": 142,
+            "hex": "fee8cf",
+            "sourceRGBA": [
+              254,
+              232,
+              207,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 62,
+            "y": 142,
+            "hex": "df9045",
+            "sourceRGBA": [
+              223,
+              144,
+              69,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 82,
+            "y": 148,
+            "hex": "e29a55",
+            "sourceRGBA": [
+              226,
+              154,
+              85,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          }
+        ],
+        "donorRows": [
+          [
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159
+          ],
+          [
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "f95b7c803ef622eef51a4fe5c054ab3f321381f84754f2afa61b065c68749824",
+          "source.png": "8ce42fca81e91086b02ecf11b8dc455c7721be249bf4934f76c67d3ab66d1ac6",
+          "source-4x.png": "ff1fb600ab89ca88c80672e7e2480b2b97884ec7b46c28edbf5ff090f6636fc5",
+          "comparison.png": "c265f3b12292a770ffca34f7b1dfbecf5fffa162e8fdbd025eaaa0ba12c8c25f",
+          "interface-comparison.png": "88b21e0303c4027392aaed05c81add15218e4d29359b8f1f186a913b2231b2fe",
+          "revision-comparison.png": "23361f4d067e234e4133e16931733c052214d3804fe62511a92f972f32c1d582",
+          "legs.png": "f7bb0b321419678d77639422aad7060906e557cbea81153daf7974d69a2ab878",
+          "legs-4x.png": "dd843151d10a81d8b355e4c9f3a0c0e96b699e74de38451945b9c74bcb6cd87a",
+          "hidden-patch-4x.png": "78f20d4958d72fea2e0c1880c87daeb408982cbc062a85c659d3f1e32aad9a2f",
+          "gemini-filled.png": "e463b75fadebe95e400bd11c11d8d16d3ff698a4a51935ab25a0466d64a10b3e",
+          "gemini-filled-4x.png": "9b17c33eb4fa1b6e5800a6693d30946ffef36c2445e03d943abeb2060b5657c9",
+          "old02-probe-replay.png": "9262230ec00f258190c0feb1e85cd83112fb88aa6eaffce11e391219c6268a6b"
+        }
+      }
+    },
+    {
+      "id": "09",
+      "name": "黑曜长靴短裙",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "no-concealed-pixels-exposed",
+      "concealedAssemblyPixels": 282,
+      "probeExposedPixels": 0,
+      "probeRestoredTransparentGapPixels": 0,
+      "reason": "二十个裙下肤色边缘精确归腿，黑后裙衬及裙口/靴端闪光按附着区域保留；不对原生颜色或腿姿扣分。",
+      "limit": "当前探针未露282像素隐藏补片；高开口下近端亮暗重复、旧裙接触边须另审。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "abe275120dc0dfb4ddaeb0f8f7e287dae0872201e32d51e4fd40dc3cc4af1418",
+        "source.png": "78a25ed4b37bd2dd175e9f8e63b4804049167e191166be8d18f70186736ad61a",
+        "source-4x.png": "c4c78ea6861ed898f71e473179d303fff2443c00c2e025db0cbd1febb5313689",
+        "comparison.png": "f644595757d83a2a032a8e223561e68534e879e29c3c92aa1b6b11463d55fda0",
+        "interface-comparison.png": "b3d5816798fa108013201f63196cccdd5e8d62466380b046817f56e11dfcd2bc",
+        "revision-comparison.png": "23bb1cafd97005eb7e842dfb0ad2a737cd998748775d8a7567d9366cda05644b",
+        "legs.png": "98623312953505ce1dd0a38caaf1c8dfd86188b675d957d460d96ab2b9af331c",
+        "legs-4x.png": "8d40acc1d2887a71da2398ac83cf65dadf9f674b53adfa0e1c87ae14297aae40",
+        "hidden-patch-4x.png": "a56b9e01c932c80e1784ce72630ff950980fad765b1e7ad0929baddb8c7e81f6",
+        "gemini-filled.png": "2eb9838937932a659206000b33cdd150866908c2ac958d9c3e24921c3aaec7ef",
+        "gemini-filled-4x.png": "30fa58b32324228c691c1b5f1619670160985107e2068559a092c3ad06cac06d",
+        "old02-probe-replay.png": "8afa3b17bd5b53291cb58d3278e21976861225996cdf93adf07e9616c9360fb8"
+      },
+      "validation": {
+        "id": "09",
+        "name": "黑曜长靴短裙",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 282,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 0,
+        "probeRestored": 0,
+        "explicitLegPoints": [
+          {
+            "x": 59,
+            "y": 147,
+            "hex": "fcd7b3",
+            "sourceRGBA": [
+              252,
+              215,
+              179,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 60,
+            "y": 147,
+            "hex": "fac794",
+            "sourceRGBA": [
+              250,
+              199,
+              148,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 58,
+            "y": 148,
+            "hex": "f5be89",
+            "sourceRGBA": [
+              245,
+              190,
+              137,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 59,
+            "y": 148,
+            "hex": "fed9b5",
+            "sourceRGBA": [
+              254,
+              217,
+              181,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 61,
+            "y": 148,
+            "hex": "fac794",
+            "sourceRGBA": [
+              250,
+              199,
+              148,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 58,
+            "y": 149,
+            "hex": "fdce9e",
+            "sourceRGBA": [
+              253,
+              206,
+              158,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 59,
+            "y": 149,
+            "hex": "fce2ca",
+            "sourceRGBA": [
+              252,
+              226,
+              202,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 60,
+            "y": 149,
+            "hex": "fbddc1",
+            "sourceRGBA": [
+              251,
+              221,
+              193,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 58,
+            "y": 150,
+            "hex": "fbdcbe",
+            "sourceRGBA": [
+              251,
+              220,
+              190,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 59,
+            "y": 150,
+            "hex": "feecd8",
+            "sourceRGBA": [
+              254,
+              236,
+              216,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 60,
+            "y": 150,
+            "hex": "fee9d1",
+            "sourceRGBA": [
+              254,
+              233,
+              209,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 58,
+            "y": 151,
+            "hex": "fee9d1",
+            "sourceRGBA": [
+              254,
+              233,
+              209,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 59,
+            "y": 151,
+            "hex": "feecd8",
+            "sourceRGBA": [
+              254,
+              236,
+              216,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 60,
+            "y": 151,
+            "hex": "fee9d1",
+            "sourceRGBA": [
+              254,
+              233,
+              209,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 58,
+            "y": 152,
+            "hex": "fee9d1",
+            "sourceRGBA": [
+              254,
+              233,
+              209,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 59,
+            "y": 152,
+            "hex": "feead4",
+            "sourceRGBA": [
+              254,
+              234,
+              212,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 60,
+            "y": 152,
+            "hex": "fee9d1",
+            "sourceRGBA": [
+              254,
+              233,
+              209,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 58,
+            "y": 153,
+            "hex": "fee9d1",
+            "sourceRGBA": [
+              254,
+              233,
+              209,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 59,
+            "y": 153,
+            "hex": "feead4",
+            "sourceRGBA": [
+              254,
+              234,
+              212,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          },
+          {
+            "x": 60,
+            "y": 153,
+            "hex": "fee9d1",
+            "sourceRGBA": [
+              254,
+              233,
+              209,
+              255
+            ],
+            "bottomAlpha": 0,
+            "unfilledMatches": true,
+            "finalMatches": true,
+            "patchAlpha": 0
+          }
+        ],
+        "donorRows": [
+          [
+            158,
+            159,
+            160,
+            161,
+            162,
+            163
+          ],
+          [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "abe275120dc0dfb4ddaeb0f8f7e287dae0872201e32d51e4fd40dc3cc4af1418",
+          "source.png": "78a25ed4b37bd2dd175e9f8e63b4804049167e191166be8d18f70186736ad61a",
+          "source-4x.png": "c4c78ea6861ed898f71e473179d303fff2443c00c2e025db0cbd1febb5313689",
+          "comparison.png": "f644595757d83a2a032a8e223561e68534e879e29c3c92aa1b6b11463d55fda0",
+          "interface-comparison.png": "b3d5816798fa108013201f63196cccdd5e8d62466380b046817f56e11dfcd2bc",
+          "revision-comparison.png": "23bb1cafd97005eb7e842dfb0ad2a737cd998748775d8a7567d9366cda05644b",
+          "legs.png": "98623312953505ce1dd0a38caaf1c8dfd86188b675d957d460d96ab2b9af331c",
+          "legs-4x.png": "8d40acc1d2887a71da2398ac83cf65dadf9f674b53adfa0e1c87ae14297aae40",
+          "hidden-patch-4x.png": "a56b9e01c932c80e1784ce72630ff950980fad765b1e7ad0929baddb8c7e81f6",
+          "gemini-filled.png": "2eb9838937932a659206000b33cdd150866908c2ac958d9c3e24921c3aaec7ef",
+          "gemini-filled-4x.png": "30fa58b32324228c691c1b5f1619670160985107e2068559a092c3ad06cac06d",
+          "old02-probe-replay.png": "8afa3b17bd5b53291cb58d3278e21976861225996cdf93adf07e9616c9360fb8"
+        }
+      }
+    },
+    {
+      "id": "10",
+      "name": "红色半裙棕长靴",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "eligible-at-reviewed-coverage",
+      "concealedAssemblyPixels": 694,
+      "probeExposedPixels": 262,
+      "probeRestoredTransparentGapPixels": 191,
+      "reason": "整条红裙及白花不再被水平截断；网袜肤底与交叉暗线共同归腿，棕靴完整。当前262像素露出区域续接原网袜，未见突兀接缝或异色。",
+      "limit": "上腿使用声明的四行网纹复制及逐行宽度映射，存在周期性；本轮当前探针可用，不外推更大露肤、其他腿宽或动画。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "a6f2f2eb4c2eec9aa70642ffbfc4c214b255fa5641b1b9102de970338a50ed22",
+        "source.png": "6e33402a5a100a3938825f5d1a3fc8560025c98aa033811c30497e865e0347d5",
+        "source-4x.png": "fdf032c0bc7796d77f9c47591490d97ec6a6c9c41c0b17cb8ea2f53e7ddd8756",
+        "comparison.png": "227672b6eb9fbddc5bd0b9a190cf68f2db78ee699e20685316685ac1cd291f12",
+        "interface-comparison.png": "750fe44145253310ccf02411df7b1445caa4dcfc3073a768702a97821ca37d1d",
+        "revision-comparison.png": "9bfc7177a7207e0ca230a6ad474c84a5ec0f923560898d2c4d7b6531fc225b3f",
+        "legs.png": "2a0bf890e4ec6b7745367043a412c3b4f4223d66dec32bc5d9fa569569cc3764",
+        "legs-4x.png": "a2dac73e95b8bf50a0f3055a7159aca7805aaa0d096dbb4ddd76c9b037fa3531",
+        "hidden-patch-4x.png": "0519209561ade7d2784a8f96d5d432677738f8c6c0584aaac53851a314da2f58",
+        "gemini-filled.png": "ed7e2985813b71107e8d26f577c625ce5f0b2296de65e749b0c1aab1f3e59422",
+        "gemini-filled-4x.png": "f7d3a5c24f7a35cd8e9ae1432b29ddd68dbb875a3b40be46252ac63af8ba0f76",
+        "old02-probe-replay.png": "d3817bca198d626a02d97aa4d413ae8c344ce85c349a2a3e5f2ab4836f365b47"
+      },
+      "validation": {
+        "id": "10",
+        "name": "红色半裙棕长靴",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 694,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 262,
+        "probeRestored": 191,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            169,
+            170,
+            171,
+            172
+          ],
+          [
+            169,
+            170,
+            171,
+            172
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "a6f2f2eb4c2eec9aa70642ffbfc4c214b255fa5641b1b9102de970338a50ed22",
+          "source.png": "6e33402a5a100a3938825f5d1a3fc8560025c98aa033811c30497e865e0347d5",
+          "source-4x.png": "fdf032c0bc7796d77f9c47591490d97ec6a6c9c41c0b17cb8ea2f53e7ddd8756",
+          "comparison.png": "227672b6eb9fbddc5bd0b9a190cf68f2db78ee699e20685316685ac1cd291f12",
+          "interface-comparison.png": "750fe44145253310ccf02411df7b1445caa4dcfc3073a768702a97821ca37d1d",
+          "revision-comparison.png": "9bfc7177a7207e0ca230a6ad474c84a5ec0f923560898d2c4d7b6531fc225b3f",
+          "legs.png": "2a0bf890e4ec6b7745367043a412c3b4f4223d66dec32bc5d9fa569569cc3764",
+          "legs-4x.png": "a2dac73e95b8bf50a0f3055a7159aca7805aaa0d096dbb4ddd76c9b037fa3531",
+          "hidden-patch-4x.png": "0519209561ade7d2784a8f96d5d432677738f8c6c0584aaac53851a314da2f58",
+          "gemini-filled.png": "ed7e2985813b71107e8d26f577c625ce5f0b2296de65e749b0c1aab1f3e59422",
+          "gemini-filled-4x.png": "f7d3a5c24f7a35cd8e9ae1432b29ddd68dbb875a3b40be46252ac63af8ba0f76",
+          "old02-probe-replay.png": "d3817bca198d626a02d97aa4d413ae8c344ce85c349a2a3e5f2ab4836f365b47"
+        }
+      }
+    },
+    {
+      "id": "11",
+      "name": "落日蛋糕短裙",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "eligible-at-reviewed-coverage",
+      "concealedAssemblyPixels": 376,
+      "probeExposedPixels": 4,
+      "probeRestoredTransparentGapPixels": 0,
+      "reason": "蛋糕裙最后一层深红波浪边与凹口肤色分离，原膝亮块、左右腿姿和奶油长靴保留。",
+      "limit": "本探针仅露4个补片边缘像素，不能用此证明其余372像素在高开口下的自然程度。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "aecbdb59015066cc1cd472d7bc8338773f413f7cd5272fc5e12843f88a26c629",
+        "source.png": "aec7464fd2a4997070fe22a31cc0ebf4a043eaf529f1b6465283be11d79559e1",
+        "source-4x.png": "e3a7cf33696a7104fe2bcc3c7feb113963926d5fd445c2fa1856827c27b2a790",
+        "comparison.png": "77e158c52ab6cfddd81329aa01e2bdfb96005bf615f6371bfe84e7b1b794a341",
+        "interface-comparison.png": "aa6e322a4519c640e1048422c4978baf8d21ff752634f30cc020e6ef4e559c84",
+        "revision-comparison.png": "dd69b336753480e6115044611759601f5c5493d999c1c671a99c6b9337d4751a",
+        "legs.png": "83e3ce863b4178e1ac23034a13dc97b303037c3814d55f6268cfc2a7f1be710f",
+        "legs-4x.png": "faefb38ccd0aba7b444f4c6a579ac820b5c33dd4f31bb09f4c681c0be0adcdde",
+        "hidden-patch-4x.png": "47e0033b20ef86e9865e86d3009e029ddf5ee7516b84a85fc4d9e783e7943d10",
+        "gemini-filled.png": "81e6f64aa5afdc91b009c50e661ce2b3163bbd404145996f3f9484df4904b694",
+        "gemini-filled-4x.png": "1abe74d5458e4097697d41d83163c8a0c414ef63a795f94c9a5c69510558d7bb",
+        "old02-probe-replay.png": "4fda99f48a7111ceba4ed3aea94d8c051a3da7e802de401a5734c14b57fe4734"
+      },
+      "validation": {
+        "id": "11",
+        "name": "落日蛋糕短裙",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 376,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 4,
+        "probeRestored": 0,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163
+          ],
+          [
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "aecbdb59015066cc1cd472d7bc8338773f413f7cd5272fc5e12843f88a26c629",
+          "source.png": "aec7464fd2a4997070fe22a31cc0ebf4a043eaf529f1b6465283be11d79559e1",
+          "source-4x.png": "e3a7cf33696a7104fe2bcc3c7feb113963926d5fd445c2fa1856827c27b2a790",
+          "comparison.png": "77e158c52ab6cfddd81329aa01e2bdfb96005bf615f6371bfe84e7b1b794a341",
+          "interface-comparison.png": "aa6e322a4519c640e1048422c4978baf8d21ff752634f30cc020e6ef4e559c84",
+          "revision-comparison.png": "dd69b336753480e6115044611759601f5c5493d999c1c671a99c6b9337d4751a",
+          "legs.png": "83e3ce863b4178e1ac23034a13dc97b303037c3814d55f6268cfc2a7f1be710f",
+          "legs-4x.png": "faefb38ccd0aba7b444f4c6a579ac820b5c33dd4f31bb09f4c681c0be0adcdde",
+          "hidden-patch-4x.png": "47e0033b20ef86e9865e86d3009e029ddf5ee7516b84a85fc4d9e783e7943d10",
+          "gemini-filled.png": "81e6f64aa5afdc91b009c50e661ce2b3163bbd404145996f3f9484df4904b694",
+          "gemini-filled-4x.png": "1abe74d5458e4097697d41d83163c8a0c414ef63a795f94c9a5c69510558d7bb",
+          "old02-probe-replay.png": "4fda99f48a7111ceba4ed3aea94d8c051a3da7e802de401a5734c14b57fe4734"
+        }
+      }
+    },
+    {
+      "id": "12",
+      "name": "紧身浅蓝牛仔裤",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "no-concealed-pixels-exposed",
+      "concealedAssemblyPixels": 294,
+      "probeExposedPixels": 0,
+      "probeRestoredTransparentGapPixels": 0,
+      "reason": "紧身交叠蓝裤、高靴和金色腰带按本源裆线分层，隐藏上裤料为同坐标复制，无新裸腿几何。",
+      "limit": "本探针不露补片；保留带裤腿属性，异源腰胯/裤裆互换需独立检查。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "f299379650c39a92a16f801f23852297731bc88874adb67ec8433408804359d1",
+        "source.png": "4b901d3ad6da3f29019db2b2a615646c4be444bcfe2d02e149ebdb9946f99188",
+        "source-4x.png": "09a9213db50b7be3827920b3ac84c579632e01c1fd7f7d5b60034e8ae570b1cb",
+        "comparison.png": "a3cd681c5a17309d3754b13690f1fc60c04189681df4a2a0b1cbc6fe435026d2",
+        "interface-comparison.png": "401a0cbb79317d554352ca491d8db001271020473794600f703daf4627c6eb2e",
+        "revision-comparison.png": "d8abf999be9ca0ee864a0977b85383586c795484e122c16799c7bc499ae9dcc9",
+        "legs.png": "ba2e37a7422dcb02eb66e0141a76f4cb0713fb4a64dd95064b995ddea45071c8",
+        "legs-4x.png": "c215633c62679493dbfdc5e62457b3fef0f0dc94740c74590a4ca11ec913bf8a",
+        "hidden-patch-4x.png": "7a14c9aa933acd63a2e055d16b170d77176854d148a0228d041234bdda35beac",
+        "gemini-filled.png": "45d03186c23e66a2d7bf1384604675dad8199cf47878a0ddc93c5b0a94428dda",
+        "gemini-filled-4x.png": "0cde3c0861b31c9e54a9f489787bb70d29c18c20104097c9dd27c569b56759a1",
+        "old02-probe-replay.png": "f78fd6c12b12b2d06df0ab24d6559427a984e0f2a1f544152a0280c428aab50e"
+      },
+      "validation": {
+        "id": "12",
+        "name": "紧身浅蓝牛仔裤",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 294,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 0,
+        "probeRestored": 0,
+        "explicitLegPoints": [],
+        "donorRows": [
+          []
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "f299379650c39a92a16f801f23852297731bc88874adb67ec8433408804359d1",
+          "source.png": "4b901d3ad6da3f29019db2b2a615646c4be444bcfe2d02e149ebdb9946f99188",
+          "source-4x.png": "09a9213db50b7be3827920b3ac84c579632e01c1fd7f7d5b60034e8ae570b1cb",
+          "comparison.png": "a3cd681c5a17309d3754b13690f1fc60c04189681df4a2a0b1cbc6fe435026d2",
+          "interface-comparison.png": "401a0cbb79317d554352ca491d8db001271020473794600f703daf4627c6eb2e",
+          "revision-comparison.png": "d8abf999be9ca0ee864a0977b85383586c795484e122c16799c7bc499ae9dcc9",
+          "legs.png": "ba2e37a7422dcb02eb66e0141a76f4cb0713fb4a64dd95064b995ddea45071c8",
+          "legs-4x.png": "c215633c62679493dbfdc5e62457b3fef0f0dc94740c74590a4ca11ec913bf8a",
+          "hidden-patch-4x.png": "7a14c9aa933acd63a2e055d16b170d77176854d148a0228d041234bdda35beac",
+          "gemini-filled.png": "45d03186c23e66a2d7bf1384604675dad8199cf47878a0ddc93c5b0a94428dda",
+          "gemini-filled-4x.png": "0cde3c0861b31c9e54a9f489787bb70d29c18c20104097c9dd27c569b56759a1",
+          "old02-probe-replay.png": "f78fd6c12b12b2d06df0ab24d6559427a984e0f2a1f544152a0280c428aab50e"
+        }
+      }
+    },
+    {
+      "id": "13",
+      "name": "浅蓝牛仔半裙绑带鞋",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "eligible-at-reviewed-coverage",
+      "concealedAssemblyPixels": 433,
+      "probeExposedPixels": 45,
+      "probeRestoredTransparentGapPixels": 10,
+      "reason": "浅蓝反折边、垂落破边完整归衣，相交大腿与蓝色绑带随腿；当前45像素露出补片顺接所见轮廓，未见新缺口。",
+      "limit": "近端宽度和明暗来自有声明的同源重排；更高开口不能自动继承本探针资格。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "d63811ea1f28e494fcc1b44c82847898e8383f517088b3b0f7ee5242876b6277",
+        "source.png": "0ba18bbe92f0d1fa775476f4f3f9bcfafdbe0248385c34e4d042af876896e9c7",
+        "source-4x.png": "9c357c356e6091834bdbacb86f55d894cd5675861a0ecef9f1cf251b71a7fc2e",
+        "comparison.png": "a5cca38b8e0bed4cec33f216f9a3bcc57ed3ede557e27ec50a9e73cd7a4e8a76",
+        "interface-comparison.png": "bb57a8681bcaef63946fa6a802ed6000f25d5e94750cdd75414f14ebc60fbe26",
+        "revision-comparison.png": "6816baed0c2fe2f76cf280c2fa97ed7e75bc0aa83de0329976bd4ea956ab6276",
+        "legs.png": "cdaa613134ec76afd3720a7c47a0ff2aac06e2ed0436b37323af8c6a150abd31",
+        "legs-4x.png": "6bf56ea6903116411bcdc6ba13413d76cac4ee4f8fbd81bbb710b16a576942a6",
+        "hidden-patch-4x.png": "bc4d3703c17603b25d1201cf62fbbd478261dd1da4e9b7716b5622f4d293daa0",
+        "gemini-filled.png": "6c2e1efc68a9725f61e279626353311e797f29c05cd9ee9cbc195e3d3536c053",
+        "gemini-filled-4x.png": "1d834edeb47db75782bfdddc21dc9979a2f9ce7101c8e0937f2b23660525be2f",
+        "old02-probe-replay.png": "fa967ee2fdd97f7db5b7c7edc85fddb2260d0ed9f36a4a30ffb078237a000723"
+      },
+      "validation": {
+        "id": "13",
+        "name": "浅蓝牛仔半裙绑带鞋",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 433,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 45,
+        "probeRestored": 10,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166
+          ],
+          [
+            161,
+            162,
+            163,
+            164,
+            165,
+            166
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "d63811ea1f28e494fcc1b44c82847898e8383f517088b3b0f7ee5242876b6277",
+          "source.png": "0ba18bbe92f0d1fa775476f4f3f9bcfafdbe0248385c34e4d042af876896e9c7",
+          "source-4x.png": "9c357c356e6091834bdbacb86f55d894cd5675861a0ecef9f1cf251b71a7fc2e",
+          "comparison.png": "a5cca38b8e0bed4cec33f216f9a3bcc57ed3ede557e27ec50a9e73cd7a4e8a76",
+          "interface-comparison.png": "bb57a8681bcaef63946fa6a802ed6000f25d5e94750cdd75414f14ebc60fbe26",
+          "revision-comparison.png": "6816baed0c2fe2f76cf280c2fa97ed7e75bc0aa83de0329976bd4ea956ab6276",
+          "legs.png": "cdaa613134ec76afd3720a7c47a0ff2aac06e2ed0436b37323af8c6a150abd31",
+          "legs-4x.png": "6bf56ea6903116411bcdc6ba13413d76cac4ee4f8fbd81bbb710b16a576942a6",
+          "hidden-patch-4x.png": "bc4d3703c17603b25d1201cf62fbbd478261dd1da4e9b7716b5622f4d293daa0",
+          "gemini-filled.png": "6c2e1efc68a9725f61e279626353311e797f29c05cd9ee9cbc195e3d3536c053",
+          "gemini-filled-4x.png": "1d834edeb47db75782bfdddc21dc9979a2f9ce7101c8e0937f2b23660525be2f",
+          "old02-probe-replay.png": "fa967ee2fdd97f7db5b7c7edc85fddb2260d0ed9f36a4a30ffb078237a000723"
+        }
+      }
+    },
+    {
+      "id": "14",
+      "name": "美式复古黑色短裙",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "eligible-at-reviewed-coverage",
+      "concealedAssemblyPixels": 417,
+      "probeExposedPixels": 25,
+      "probeRestoredTransparentGapPixels": 6,
+      "reason": "抬膝、后侧裙衬、灰紫鞋口、粉鞋舌和条纹袜按本源姿态分开；当前25像素露出补片未见新鞋裙串层。",
+      "limit": "此源是抬腿重叠姿态，不能改成default直腿规避难度；更高开口须检查隐藏腿前后关系和膝上明暗。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "b69c89f68e81bd7149a2ce2f176f190f0310064fd7a4d0bc80baef0c8011287c",
+        "source.png": "3bee71d412a14436775700218c75393949ff3f97377aa977257a3540750aa280",
+        "source-4x.png": "5bb96fdb8168efd4d74f4e8d2dca70aa679f72a9a78bc0409e6b1da65b95f872",
+        "comparison.png": "aee7e8aafcc3cd3a1944173715e6e854ee7bd823f21ad9964137ba1486a5242e",
+        "interface-comparison.png": "47d821853b24c84f3f8612869681d905227f19ef1c9896e11168aa01a7868193",
+        "revision-comparison.png": "7029a967772611884f8cb09942670d8fabc4ff47c3b9cecd2c819c14fe14ff4e",
+        "legs.png": "d6ef7c4bfbfaaa4130584be479f10cf0390fa87aa57224bbb425efeaec9fe709",
+        "legs-4x.png": "c19f9c4e8e1d3e21f78134275775ee9822d13bc96d1d82f773ef0c502b5bd7e0",
+        "hidden-patch-4x.png": "7e3a7e55db5b58bf6bd8a79a8d7b43d48dd481967d961ddb7b6152fc832158e6",
+        "gemini-filled.png": "33f009f0916201b12fba0ab450a99babdccc8252d719318f64bcfc333fc6fbb7",
+        "gemini-filled-4x.png": "ff0162ef4d4548d76869f3d48647409e70f259a109a3f96edf871296a77c3226",
+        "old02-probe-replay.png": "195883b12d54f00a5f51db71fde3c3d3603127693b84ebfc093f727dddd6fe47"
+      },
+      "validation": {
+        "id": "14",
+        "name": "美式复古黑色短裙",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 417,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 25,
+        "probeRestored": 6,
+        "explicitLegPoints": [],
+        "donorRows": [
+          [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163
+          ],
+          [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164
+          ]
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "b69c89f68e81bd7149a2ce2f176f190f0310064fd7a4d0bc80baef0c8011287c",
+          "source.png": "3bee71d412a14436775700218c75393949ff3f97377aa977257a3540750aa280",
+          "source-4x.png": "5bb96fdb8168efd4d74f4e8d2dca70aa679f72a9a78bc0409e6b1da65b95f872",
+          "comparison.png": "aee7e8aafcc3cd3a1944173715e6e854ee7bd823f21ad9964137ba1486a5242e",
+          "interface-comparison.png": "47d821853b24c84f3f8612869681d905227f19ef1c9896e11168aa01a7868193",
+          "revision-comparison.png": "7029a967772611884f8cb09942670d8fabc4ff47c3b9cecd2c819c14fe14ff4e",
+          "legs.png": "d6ef7c4bfbfaaa4130584be479f10cf0390fa87aa57224bbb425efeaec9fe709",
+          "legs-4x.png": "c19f9c4e8e1d3e21f78134275775ee9822d13bc96d1d82f773ef0c502b5bd7e0",
+          "hidden-patch-4x.png": "7e3a7e55db5b58bf6bd8a79a8d7b43d48dd481967d961ddb7b6152fc832158e6",
+          "gemini-filled.png": "33f009f0916201b12fba0ab450a99babdccc8252d719318f64bcfc333fc6fbb7",
+          "gemini-filled-4x.png": "ff0162ef4d4548d76869f3d48647409e70f259a109a3f96edf871296a77c3226",
+          "old02-probe-replay.png": "195883b12d54f00a5f51db71fde3c3d3603127693b84ebfc093f727dddd6fe47"
+        }
+      }
+    },
+    {
+      "id": "15",
+      "name": "紫兰牛仔阔腿裤",
+      "eligibility": "eligible-derived-reference-with-coverage-limits",
+      "partition": "eligible",
+      "currentR3Probe": "no-concealed-pixels-exposed",
+      "concealedAssemblyPixels": 285,
+      "probeExposedPixels": 0,
+      "probeRestoredTransparentGapPixels": 0,
+      "reason": "紫腰带、银链与上胯随衣，宽大裤腿和鞋按原分叉曲线保留，隐藏裤料同坐标复制。",
+      "limit": "本探针未露补片；这是裤装派生腿，不构成裸体解剖或任意窄裙兼容证明。",
+      "previousNativeLayers": {
+        "bottom": true,
+        "legs": true,
+        "legs-unfilled": true,
+        "hidden-patch": true
+      },
+      "evidence": {
+        "metadata.json": "55f1a9612c3dfcaf9c22e29c129cc40ce7060b575232a368138f3e6b5f3a0fc0",
+        "source.png": "5dfc6f0e5bdda63edaec0b803340331b93b186f7b67ea3547f0cc4d3788f430e",
+        "source-4x.png": "a3df010e016dc127a483edc37dfde7d4a4ed25cb3dc2bebdad54996cec4a0c13",
+        "comparison.png": "a3c8c72ea7734add48d423fbb6049692df64712a523a426f8bc878fad70a123b",
+        "interface-comparison.png": "8c50d1c43bff5357b80b58cec89d256f08fb4ecf4d728032c99539e1e9827467",
+        "revision-comparison.png": "6c921b1809bb78c6e9ff8fc244beb62051cc85c7f3b725c4ffb9f124dc853cdb",
+        "legs.png": "1bae0bc9808b4f2bfded2bd22d5e52d0fd2f35f8eb9342f08cb371b6edac0740",
+        "legs-4x.png": "599fe11c3bf4a38435bdf628a5021c09b2a7069359dd4a5bd52ae2dee9b10bfa",
+        "hidden-patch-4x.png": "9152f88804d8dfe11e90876c03c215ab689deaf746276098f44f7c3b177b823d",
+        "gemini-filled.png": "243af281ceeb1c278671087fa6a426e2b029732f8faa689147661d43fc39cf15",
+        "gemini-filled-4x.png": "af2db1ccdbbd66ed26bd080840107054a47cfe1022d06229cda2fd37f30aa761",
+        "old02-probe-replay.png": "98b6f7de3c62d1ded81bba70966c5293340c860d790b32b5e9ea4c0dcab72aba"
+      },
+      "validation": {
+        "id": "15",
+        "name": "紫兰牛仔阔腿裤",
+        "sourceFileHashMatches": true,
+        "sourceRGBAHashMatches": true,
+        "sourceArtifactVisibleDiff": 0,
+        "partitionMissing": 0,
+        "partitionOverlap": 0,
+        "partitionAltered": 0,
+        "patchCount": 285,
+        "patchOutsideOpaqueCloth": 0,
+        "patchOverVisibleLeg": 0,
+        "donorMismatch": 0,
+        "fillFinalMismatch": 0,
+        "probeExposed": 0,
+        "probeRestored": 0,
+        "explicitLegPoints": [],
+        "donorRows": [
+          []
+        ],
+        "previousByteMatches": {
+          "bottom": true,
+          "legs": true,
+          "legs-unfilled": true,
+          "hidden-patch": true
+        },
+        "changedFrom02": [],
+        "changedOutsideAllowedPatch": 0,
+        "changedOriginal": 0,
+        "patchCountMatches": true,
+        "patchRawHashMatches": true,
+        "actualCompositeDiff": 0,
+        "recomposedArtifactDiff": 0,
+        "apiArtifactsMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "fileHashesMatch": {
+          "bottom": true,
+          "legs": true,
+          "unfilled": true,
+          "patch": true
+        },
+        "mixedArtifactDiff": 0,
+        "unfilledMixedArtifactDiff": 0,
+        "previousLegCurrentArtifactDiff": 0,
+        "oldProbeReplayArtifactDiff": 0,
+        "exposureMatches": true,
+        "restoreMatches": true,
+        "scaledVisibleDiff": 0,
+        "evidence": {
+          "metadata.json": "55f1a9612c3dfcaf9c22e29c129cc40ce7060b575232a368138f3e6b5f3a0fc0",
+          "source.png": "5dfc6f0e5bdda63edaec0b803340331b93b186f7b67ea3547f0cc4d3788f430e",
+          "source-4x.png": "a3df010e016dc127a483edc37dfde7d4a4ed25cb3dc2bebdad54996cec4a0c13",
+          "comparison.png": "a3c8c72ea7734add48d423fbb6049692df64712a523a426f8bc878fad70a123b",
+          "interface-comparison.png": "8c50d1c43bff5357b80b58cec89d256f08fb4ecf4d728032c99539e1e9827467",
+          "revision-comparison.png": "6c921b1809bb78c6e9ff8fc244beb62051cc85c7f3b725c4ffb9f124dc853cdb",
+          "legs.png": "1bae0bc9808b4f2bfded2bd22d5e52d0fd2f35f8eb9342f08cb371b6edac0740",
+          "legs-4x.png": "599fe11c3bf4a38435bdf628a5021c09b2a7069359dd4a5bd52ae2dee9b10bfa",
+          "hidden-patch-4x.png": "9152f88804d8dfe11e90876c03c215ab689deaf746276098f44f7c3b177b823d",
+          "gemini-filled.png": "243af281ceeb1c278671087fa6a426e2b029732f8faa689147661d43fc39cf15",
+          "gemini-filled-4x.png": "af2db1ccdbbd66ed26bd080840107054a47cfe1022d06229cda2fd37f30aa761",
+          "old02-probe-replay.png": "98b6f7de3c62d1ded81bba70966c5293340c860d790b32b5e9ea4c0dcab72aba"
+        }
+      }
+    }
+  ],
+  "admissionConditions": [
+    "保留native-derived标记、原源hash、逐行donor映射、原可见像素保护及覆盖限制；不得将隐藏区域说成官方裸模真值。",
+    "保留全部15原源及弯膝、网袜、抬腿、阔裤难姿态，不通过删除难例规避。",
+    "原生完整组合100按用户规则保持；原生派生混搭、原生+多个AI部件仍依实际组合评审，不能以本报告自动赋100/98。",
+    "各AI98融合/90立绘必须另交独立评审，包含default+20身体语料、角色MD、真实React随机多组件组合与Blingee Pixel/pixel背景维度。",
+    "更高/更宽开口、其他腰胯宽度或前后关系不在已审范围时，必须看新的实际组合；覆盖不足只记待审，不能把可追溯像素当自然解剖证明。"
+  ],
+  "unresolvedBlockingFindingsForThisReferenceInputScope": [],
+  "verificationLimits": [
+    "Only static frame0 and audited exact-source RGBA are accepted by the module.",
+    "Native source pose/colour differences are preserved, not scored down to match default mechanically.",
+    "Future files or future live probe changes are outside the frozen candidate03 evidence; candidate02 digest covers exactly337 frozen files.",
+    "Reviewer did not apply a pool, modify source art, build, write tests, or issue any AI98/90 score."
+  ]
+}

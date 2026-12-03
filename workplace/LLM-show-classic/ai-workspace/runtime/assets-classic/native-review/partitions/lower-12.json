@@ -1,0 +1,203 @@
+{
+  "schema": "classic-native-lower-semantic-v3-candidate",
+  "revision": "candidate-03-awaiting-independent-QC",
+  "sourceName": "紧身浅蓝牛仔裤",
+  "source": "qq-show-classic/bottom/紧身浅蓝牛仔裤.gif",
+  "sourceFrame": 0,
+  "sourceRawHash": "946b8ba6e69145a4b475286d2dc44d3bdee36fb9ba195c440e901d8afa08baef",
+  "sourcePngHash": "4b901d3ad6da3f29019db2b2a615646c4be444bcfe2d02e149ebdb9946f99188",
+  "dimensions": [
+    140,
+    226
+  ],
+  "classification": "trousers",
+  "reason": "保留紧身交叠裤腿和蓝色高靴；按本源实际裆线派生腰胯片和裤腿，弧线不等同其他白裤或阔腿裤的分界。",
+  "method": "source-specific spatial mask + exact source skin palette; original RGBA pixels assigned once, followed by explicitly concealed native-pixel duplicates",
+  "mask": {
+    "hemBand": null,
+    "crotchBoundary": [
+      [
+        56,
+        146
+      ],
+      [
+        61,
+        147
+      ],
+      [
+        65,
+        146
+      ],
+      [
+        68,
+        143
+      ],
+      [
+        71,
+        145
+      ],
+      [
+        76,
+        147
+      ],
+      [
+        83,
+        146
+      ]
+    ],
+    "attachedRibbon": null,
+    "skinSampleBoxes": [],
+    "skinColors": [
+      "df9045",
+      "df9146",
+      "e09248",
+      "fbdabb",
+      "fdc58e",
+      "fdc68f",
+      "fdc996",
+      "fde7cf",
+      "fee8cf",
+      "ffc597",
+      "fffaf3"
+    ],
+    "explicitLegPixels": [],
+    "waistMaxY": 126,
+    "waistColors": [
+      "e09248",
+      "fdc68f",
+      "fbdabb",
+      "fee8cf",
+      "fffaf3",
+      "fde7cf",
+      "df9045",
+      "fdc58e",
+      "df9146",
+      "fdc996",
+      "ffc597"
+    ],
+    "maskHash": "d7558932c00256f0188604672c35499c8d1a43413d96572bb2409bf51d84ad30",
+    "specHash": "3cd7300f7ffcccecacf664d198fb958156e62279c8c6eae36acd8161bedd2042"
+  },
+  "semantics": {
+    "bottom": "complete visible garment / waistband and hip panel for trousers",
+    "legs": "visible native waist skin, thighs, calves, hosiery, shoes and trouser legs; source-specific pose, plus explicitly concealed native-pixel assemblies",
+    "officialIndependentParts": false,
+    "nativeDerivedPartition": true,
+    "hiddenFill": true,
+    "hiddenSkinFill": false,
+    "externalPixelSources": [],
+    "limitations": [
+      "原件为同源下装合成图，本切分为原生像素派生，不是官方独立裙/腿/鞋。",
+      "不可见解剖没有真值；隐藏补片为同源原生肤色/网袜/裤料像素组装，按各自腿姿衔接，不宣称官方裸模。",
+      "不同源的胯宽、腿姿和裤裆并不自动兼容；同源0差不代表任意交叉混搭无接缝。",
+      "腰间可见肤色因当前11槽没有独立腰肤槽，保留在腿层；不冒充完整素体。"
+    ]
+  },
+  "concealedAssembly": {
+    "enabled": true,
+    "nativeDerivedAssembly": true,
+    "notAnatomicalGroundTruth": true,
+    "independentQC": {
+      "status": "pending; candidate-03 is not a 100-point native baseline",
+      "score": null,
+      "eligibleAsNativeBaseline": false
+    },
+    "defaultDonorUsed": false,
+    "donorSources": [
+      "qq-show-classic/bottom/紧身浅蓝牛仔裤.gif"
+    ],
+    "noRecolouring": true,
+    "noColourInterpolation": true,
+    "nearestNeighbourCoordinateRemapping": true,
+    "allPlacementPixelsOpaqueClothCovered": true,
+    "visibleSourcePixelsModified": 0,
+    "placedPixels": 294,
+    "placementHash": "21727ccfffb89bd28a41d56c6d36f4ab839ac47f9987e4ea561514cd2c26d071",
+    "patchRawHash": "bda4d85bd9f51f995075aa199744155693753f47a31fabc75427e074fb6af238",
+    "maps": [
+      {
+        "donor": "same source original opaque trouser upper-leg pixels",
+        "sourceRegion": [
+          50,
+          136,
+          86,
+          148
+        ],
+        "transform": "identity; duplicate only behind original hip panel",
+        "reason": "保留已知真实裤料，不为裤装推测或添加裸肤。"
+      }
+    ],
+    "limitation": "补片是可否决的原生像素派生体块，不继承原生100分；新露区域仍需独立QC。原源可见阴影不能在同源0差约束下擦掉，须与新增过渡区别审查。"
+  },
+  "waistContext": {
+    "method": "exact original unfilled-leg waist pixels at y<=126; no generated fill",
+    "source": "qq-show-classic/bottom/紧身浅蓝牛仔裤.gif",
+    "pixels": 20,
+    "artworkHash": "6eaa5b6797762c0cdda1a6999f62451784204e4d00de47551357d76d2bc7e97c",
+    "generatedInterface": false
+  },
+  "preservedOriginalDeepInterface": null,
+  "measurement": {
+    "bottomPixels": 696,
+    "legsPixelsBeforeFill": 1014,
+    "legsPixelsAfterFill": 1308,
+    "waistSkinPixels": 20,
+    "movedFromLegacyLegsToBottom": 51,
+    "movedFromLegacyBottomToLegs": 21,
+    "changedVisiblePixels": 0,
+    "maxChannelError": 0,
+    "assignmentOverlapPixelsBeforeFill": 0,
+    "fullyConcealedOverlapPixelsAfterFill": 294,
+    "missingPixels": 0,
+    "filledCompositeChangedPixels": 0,
+    "bottomHash": "c965c3a4f93425e7a5a18a459d038802e1601d668dae07866bd5a7550b7d40d2",
+    "legsHash": "ba2e37a7422dcb02eb66e0141a76f4cb0713fb4a64dd95064b995ddea45071c8",
+    "unfilledLegsHash": "0df859fc5a378964398e73cee1886742abf9c41838efac9ff7e2309cac3e2a20",
+    "hiddenPatchHash": "a364d0b0ca8621cfc6e68d21a49bdac490ef2c3c3b3896e393c58c004ca07839",
+    "recomposedVisibleHash": "946b8ba6e69145a4b475286d2dc44d3bdee36fb9ba195c440e901d8afa08baef"
+  },
+  "provenance": {
+    "policy": "native-lower-provenance-v1",
+    "sourceKey": "native-lower-12",
+    "source": "qq-show-classic/bottom/紧身浅蓝牛仔裤.gif",
+    "sourceFileHash": "bfa2b5ebd501928347e94dc1ad378c37e41a5da0a13d164235fc7a1b3431de78",
+    "sourceRawHash": "946b8ba6e69145a4b475286d2dc44d3bdee36fb9ba195c440e901d8afa08baef",
+    "originalFull": {
+      "src": "/assets-classic/native-review/lower-12-original-full.png",
+      "svg": "/assets-classic/native-review/lower-12-original-full.svg",
+      "artworkHash": "4b901d3ad6da3f29019db2b2a615646c4be444bcfe2d02e149ebdb9946f99188"
+    },
+    "originalFullSrc": "/assets-classic/native-review/lower-12-original-full.png",
+    "originalFullHash": "4b901d3ad6da3f29019db2b2a615646c4be444bcfe2d02e149ebdb9946f99188",
+    "visibleBottom": {
+      "src": "/assets-classic/native-review/bottom-12.png",
+      "svg": "/assets-classic/native-review/bottom-12.svg",
+      "artworkHash": "c965c3a4f93425e7a5a18a459d038802e1601d668dae07866bd5a7550b7d40d2"
+    },
+    "visibleLegs": {
+      "src": "/assets-classic/native-review/legs-12.png",
+      "svg": "/assets-classic/native-review/legs-12.svg",
+      "artworkHash": "0df859fc5a378964398e73cee1886742abf9c41838efac9ff7e2309cac3e2a20"
+    },
+    "hiddenPatch": {
+      "src": "/assets-classic/native-review/lower-12-interface-patch.png",
+      "svg": "/assets-classic/native-review/lower-12-interface-patch.svg",
+      "artworkHash": "a364d0b0ca8621cfc6e68d21a49bdac490ef2c3c3b3896e393c58c004ca07839",
+      "pixels": 294,
+      "generatedInterface": true,
+      "reviewScope": "AI bottom replacement interface; fusion>=98; not native100"
+    },
+    "waistContext": {
+      "src": "/assets-classic/native-review/lower-12-waist-context.png",
+      "svg": "/assets-classic/native-review/lower-12-waist-context.svg",
+      "artworkHash": "6eaa5b6797762c0cdda1a6999f62451784204e4d00de47551357d76d2bc7e97c",
+      "pixels": 20,
+      "nativeOriginal": true
+    },
+    "metadataSrc": "/assets-classic/native-review/partitions/lower-12.json",
+    "qcReport": "ai-workspace/previews/native-lower-audit/revision-03/independent-review.json",
+    "qcReportHash": "7c151e487bcc9f9956825159efb03a6a4e7107c0adbed0499db25c95faa1b568",
+    "qcScope": "Eligible derived reference inputs with documented limits; generated interfaces remain subject to AI fusion review",
+    "officialSeparateShoes": false
+  }
+}

@@ -1,4 +1,4 @@
-> 下次评分先读 [统一执行口径](NEXT_REVIEW.md)。本文件中的R25/R26、本期停手及旧归档描述仅属历史，不自动延续；证据已删除时须重新取证。
+> 本页保留 2026-11-10 的历史人评和当时口径。下一轮的门槛、抽样、取证和返修按 [现行评审口径](NEXT_REVIEW.md)。历史材质、体态和接口反例可供对照。
 
 # 2026-11-10 人类审校后的改进规则
 
@@ -52,6 +52,6 @@
 
 用户再次明确“使用内置浏览器验收”：正式证据来自 Codex 内置浏览器的真实 React 页面，并与当前 source/body/complete/部件版族、seed、pool、corpus 和可见范围绑定。外部浏览器旧图、作者离屏合成、打开请求 queued 或工具启动均不代替本轮内置浏览器证据。实际视口不足时按五对与20例的真实可见覆盖分段，不预设 fullPage 可用，也不为塞下矩阵任意放大视口。
 
-用户此前要求“再改两轮就先停手”，随后最新明确“这轮评完就停吧，整理好相关文件做好归档就行”。最新要求覆盖旧计划：当前R25七人独立复评结束后只整理归档并停手，不执行R26，不因低分自动返工。GPT16、DeepSeek10、Claude12、Grok13及被中断的Qwen11属于未采用私稿归档（历史文件已不可用），未apply、未验收，不计新完成轮；Gemini和GLM不再起新稿。98/90门槛保持；未通过、待审及历史技术问题继续保留，目标按用户要求暂停，停手不能写成通过。当前有效范围、台账和交付要求见[本期收尾规定](TWO_ROUND_CLOSEOUT_20261110.md)。
+用户此前要求“再改两轮就先停手”，随后最新明确“这轮评完就停吧，整理好相关文件做好归档就行”。最新要求覆盖旧计划：当前R25七人独立复评结束后只整理归档并停手，不执行R26，不因低分自动返工。GPT16、DeepSeek10、Claude12、Grok13及被中断的Qwen11属于未采用私稿归档（历史文件已不可用），未apply、未验收，不计新完成轮；Gemini和GLM不再起新稿。98/90门槛保持；未通过、待审及历史技术问题继续保留，目标按用户要求暂停，停手不能写成通过。当前有效范围、台账和交付要求见[本期收尾规定](../../../to_delete/2026-11-26-cleanup/workplace/LLM-show-classic/rating-rules/TWO_ROUND_CLOSEOUT_20261110.md)。
 
-原生观察资料分为 [R01–R12手部](../ai-workspace/previews/native-hand-reference-20261110/README.md) 与 [M01–M12衣料/发束](../ai-workspace/previews/native-material-reference-20261110/README.md)，均保留源图、SHA和裁框。两类编号与 bodyCorpus 样例编号互不等同；被遮挡的裸腕、掌跟或布内结构仍未知。借用可见原像素并重建隐藏桥接后，新增部分属于AI派生接口，不能整体继承原生100。
+原生观察资料分为 [R01–R12手部](../../../to_delete/2026-11-26-cleanup/workplace/LLM-show-classic/ai-workspace/previews/native-hand-reference-20261110/README.md) 与 [M01–M12衣料/发束](../../../to_delete/2026-11-26-cleanup/workplace/LLM-show-classic/ai-workspace/previews/native-material-reference-20261110/README.md)，均保留源图、SHA和裁框。两类编号与 bodyCorpus 样例编号互不等同；被遮挡的裸腕、掌跟或布内结构仍未知。借用可见原像素并重建隐藏桥接后，新增部分属于AI派生接口，不能整体继承原生100。

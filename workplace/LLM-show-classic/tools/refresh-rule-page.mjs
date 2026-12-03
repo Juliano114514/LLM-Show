@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const rules=path.join(root,'rating-rules');
+const escape=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const files=(await fs.readdir(rules)).filter(name=>name.endsWith('.md')&&!/^(README|STATE|CURRENT_STATE|CHECKPOINT)/.test(name)).sort();
+const sections=await Promise.all(files.map(async name=>`<details><summary>${escape(name.slice(0,-3))}</summary><p><a href="${name}">Markdown 原文</a></p><pre style="white-space:pre-wrap;font:15px/1.8 system-ui">${escape(await fs.readFile(path.join(rules,name),'utf8'))}</pre></details>`));
+const title=path.basename(root).replace('LLM-show-','')+' · 打分细则';
+await fs.writeFile(path.join(rules,'index.html.next'),`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><link rel="stylesheet" href="../../frontend/portal.css"></head><body><main><h1>${title}</h1><p><a href="README.md">规则目录</a> · <a href="../results/index.html">结果与评分</a></p>${sections.join('')}</main></body></html>`);
+await fs.rename(path.join(rules,'index.html.next'),path.join(rules,'index.html'));
+console.log('Updated '+path.join(rules,'index.html'));
