@@ -1,0 +1,4088 @@
+{
+  "schema": "fashion-regional-review-v2",
+  "rulesVersion": "2026-12-02-regional-v2",
+  "round": 86,
+  "role": "claude",
+  "inputHash": "a8307066417a1f6eea329f4f05262e84549a1e14a9fad6ca6b5880006b9d37ab",
+  "seed": "b27ac400f28ca386c86a5a68903b3f038cedc4d0d3b2e102",
+  "planSha256": "b02d023e4bba995ed5834a5b006131ba4f95d4e79dfd96bb0145cf62c7531b55",
+  "sampleSha256": "eb7055382f522706e163ef6a2bc00b757a70417e3c7b4dc4f8d141c99c197cdf",
+  "evidenceSha256": "6667fa8cd071b389d0ec2b7273cb2073077b98ec40777202373116d918f8e8b5",
+  "seedSha256": "4a7b1ae1af106747ff8d35078301481aec850413d098ee6a8c83f261692a7963",
+  "transportSchema": "fashion-regional-review-v1",
+  "transportRulesVersion": "2026-12-02-regional-v1",
+  "status": "signed",
+  "judge": "/root/fashion_judge",
+  "signedAt": "2026-12-02T17:53:16.258Z",
+  "capturer": "/root",
+  "reviewedBoards": [
+    {
+      "id": "overall",
+      "sha256": "a0b17fa53472ce7ffeac0388a903ea5435aae67f7c2592034b545dcc1c32a1dc"
+    },
+    {
+      "id": "hair",
+      "sha256": "a0187b046967702858d6ecddaf49eab6c24e0f14a4490e5e95fd22b9eed2081f"
+    },
+    {
+      "id": "top",
+      "sha256": "4d28f135c6d0a42c626da317625d1495daf13f74e2e63431bddfd73547c675d1"
+    },
+    {
+      "id": "bottom",
+      "sha256": "2aa501f82041bfa0d6b6d2603cce505739b3eb9085aac0d65262a6b1ca3e89a7"
+    },
+    {
+      "id": "head",
+      "sha256": "ffea22033d85531b7a99b96b2fe2bdf74ae72e0030a7f816d2373fbf6ce84fb0"
+    },
+    {
+      "id": "shoulder",
+      "sha256": "304e664b0c1bc128560740a31940571cddfa1b4e948c169b3066830c8dc5a38f"
+    },
+    {
+      "id": "neck",
+      "sha256": "f7f4427cab1c117e2c1a55251cc005037039d628bd8a0e9d33ee6909558eab39"
+    },
+    {
+      "id": "elbow",
+      "sha256": "9a6d2e54abfb8648bd8fc1ad60185c999745b6cff9669c3d4c328a6989d62f9d"
+    },
+    {
+      "id": "wrist",
+      "sha256": "69ac5dab8dc9041678bbe8f6ef8cce3094a9f8764dd23bf92abb5c250b7196ff"
+    },
+    {
+      "id": "ankle",
+      "sha256": "f2c57caa98c2ad9513b9e80a541852c7a6d9a7a1195feabc9e60589f5b97f078"
+    },
+    {
+      "id": "upper",
+      "sha256": "adec890e014ad66701d7308cb1c4e0816d115408b6f475f3c5a00b102e964065"
+    },
+    {
+      "id": "lower",
+      "sha256": "6e61e5436e8c7288f38f5515f67e83662eb6680a7fda7cadf50e3dbdd073c939"
+    },
+    {
+      "id": "ref-a-pose",
+      "sha256": "b2f021051f74bf25911508aaaea6f11fa90c34442bd1a3da7265b03f856dc706"
+    },
+    {
+      "id": "ref-body-standard",
+      "sha256": "db0e42318c96a2d093c1e4ec721cc77a82edb7b87909eb9380d0a6f028d1d571"
+    },
+    {
+      "id": "ref-drawing-study-01-hair",
+      "sha256": "a8915bbb48a789a9957bf998107d4573939727f377cff97d3d35d21812efb119"
+    },
+    {
+      "id": "ref-drawing-study-02-garment-parts",
+      "sha256": "a75936707e8d62094d2a3c94903d1db6165beffcf6870dc973edc52a9d0e3901"
+    },
+    {
+      "id": "ref-drawing-study-03-dressing-sequence",
+      "sha256": "387bc32dc8d7a8429741605677f03a9ca5d2ef198fec3cfc277b4b6204a589d9"
+    },
+    {
+      "id": "ref-drawing-study-04-accessories",
+      "sha256": "60ec470ea5a25fea2bbfa5927878392d56cb008e108db94b05796a2db1ad063d"
+    },
+    {
+      "id": "ref-standard",
+      "sha256": "fff4b385f4d27e763d66b1f371d71b26ba12a8c2822aee8c58dc8b5fb7252b37"
+    },
+    {
+      "id": "ref-variants-comfyui-a-pose",
+      "sha256": "1cf35a402db616db209c33c661d1ef2574b3814cb8ad7c4413fe7abc3542065f"
+    },
+    {
+      "id": "ref-variants-comfyui-body-standard",
+      "sha256": "103a24bfeb17cb4e3735904ad1aeb2e80e39b6fbb738deb62c64557e60da3b28"
+    },
+    {
+      "id": "ref-variants-comfyui-standard",
+      "sha256": "c6cb32cf1b67f4ff1a605f4b65d755225ec5501fd72017127fe6616310fca881"
+    },
+    {
+      "id": "structure",
+      "sha256": "569ed1541780281d571b884edc14fafc10236e1acc9e376c6d05efea8024e29f"
+    },
+    {
+      "id": "anatomy-parts",
+      "sha256": "049df21705e0e97aec24b3ee3ceed8ef538ef7e582dabf89ac58421c5dcd139f"
+    },
+    {
+      "id": "revision",
+      "sha256": "a20f9b4f4807df8b5287fd13741a863c2bbad3fa3f5f3fd099ea20983e95d08b"
+    },
+    {
+      "id": "stage-1x",
+      "sha256": "63409eddeefae2449e75483acfad07db225905400cf5c105aa3ee9aa172defa0"
+    },
+    {
+      "id": "avatar-face",
+      "sha256": "6bf0fb7026780dc0ffb70bb71acbbbafee8fe9fca509b219dc912aec96c3c769"
+    },
+    {
+      "id": "avatar-features",
+      "sha256": "fea38b411bc30a8875c404659434d5544db006c2b0021a8d0cd6d6e3e9fdb763"
+    },
+    {
+      "id": "clothing-fit",
+      "sha256": "1e94dc0bfc18b421195c7eb13d3a7439c3adc9e87f27f09af60ef059dc947e26"
+    }
+  ],
+  "reviewedReferences": [
+    {
+      "id": "ref-a-pose",
+      "source": "ai-reference/claude/a-pose.png",
+      "sha256": "ef877701cf29917affe289555bb3227df19f7d4900d93913b0321abcaa43ff33"
+    },
+    {
+      "id": "ref-body-standard",
+      "source": "ai-reference/claude/body-standard.png",
+      "sha256": "7c8715d76411b8c59ed92124e088c6f330461a80de15f222d33c0d0280a90a1d"
+    },
+    {
+      "id": "ref-drawing-study-01-hair",
+      "source": "ai-reference/claude/drawing-study/01-hair.png",
+      "sha256": "df80ec2ad2c28c073e1ebe37ca7360de3a03326409e25222ab90502d53966299"
+    },
+    {
+      "id": "ref-drawing-study-02-garment-parts",
+      "source": "ai-reference/claude/drawing-study/02-garment-parts.png",
+      "sha256": "90695367f8c2384b94bceae20be63cb61512279c4ee32811241f07b0dd07d522"
+    },
+    {
+      "id": "ref-drawing-study-03-dressing-sequence",
+      "source": "ai-reference/claude/drawing-study/03-dressing-sequence.png",
+      "sha256": "3a6559788166c1a81df1ce6fd3e86cac1db06429eb125b2eda31d2a2747e3bf8"
+    },
+    {
+      "id": "ref-drawing-study-04-accessories",
+      "source": "ai-reference/claude/drawing-study/04-accessories.png",
+      "sha256": "806531048635305ccaa9cbcbdbb0ce5f07506301c1e5b718eb91726d54d15c43"
+    },
+    {
+      "id": "ref-standard",
+      "source": "ai-reference/claude/standard.jpg",
+      "sha256": "6fb3d6568ccd23cea1437226947276ab052bcdd47d6b7d55d8b5ca148c779782"
+    },
+    {
+      "id": "ref-variants-comfyui-a-pose",
+      "source": "ai-reference/claude/variants/comfyui/a-pose.png",
+      "sha256": "da007e58f9dd89c1a34e1d7fe8821fdd262680a9b70fe89d19ae731510db8779"
+    },
+    {
+      "id": "ref-variants-comfyui-body-standard",
+      "source": "ai-reference/claude/variants/comfyui/body-standard.png",
+      "sha256": "e031b3887e8485ffb5b88a116ed0dbea751ca0dda729e39b5aef38a84ed950e5"
+    },
+    {
+      "id": "ref-variants-comfyui-standard",
+      "source": "ai-reference/claude/variants/comfyui/standard.jpg",
+      "sha256": "9d0559b69db7353a89ba415355a56fab12c07ad3d8a8c3ae928697c391109e71"
+    }
+  ],
+  "rules": [
+    {
+      "file": "SCORING.md",
+      "sha256": "02dd80c969d85dddb5d9d4beaf7bbef71e6c86908361b0f78e0b1f62266d86dc",
+      "url": "/review-rounds/round-86/regional/rules/SCORING.md"
+    },
+    {
+      "file": "PROCESS.md",
+      "sha256": "7272a01cc5b0e0d8d51a2529ca7c38f33ad5996b653ab926f5c5cd5c4153fb26",
+      "url": "/review-rounds/round-86/regional/rules/PROCESS.md"
+    },
+    {
+      "file": "ITERATION_RULES.md",
+      "sha256": "1ce053da55999628253fc6f156b24bb97b7605aaa11807cfaa0b3963fc76158f",
+      "url": "/review-rounds/round-86/regional/rules/ITERATION_RULES.md"
+    },
+    {
+      "file": "HUMAN_STRUCTURE.md",
+      "sha256": "391ec4e21f79825b3d11e07aee374688062d8a45440e1610259a50c12f9bc300",
+      "url": "/review-rounds/round-86/regional/rules/HUMAN_STRUCTURE.md"
+    },
+    {
+      "file": "REVIEW_PROTOCOL.md",
+      "sha256": "72cc22ab77622eeb3715e9fec90c76f593b5f7dcc3b5d8fbaa610919f8a078f0",
+      "url": "/review-rounds/round-86/regional/rules/REVIEW_PROTOCOL.md"
+    },
+    {
+      "file": "POSE_INTERFACE.md",
+      "sha256": "106bfc60902ccd291d6e57d325cbeaf4270f7488d72e085abfd3c074995b96a9",
+      "url": "/review-rounds/round-86/regional/rules/POSE_INTERFACE.md"
+    }
+  ],
+  "manualReferences": [
+    {
+      "source": "ai-reference/claude/fashion-design/accessories.md",
+      "url": "/review-rounds/round-86/regional/reference/claude/fashion-design/accessories.md",
+      "sha256": "e8ade1ac2e0f6d20d8f0a95ff78f70894e361ce2d0bde958ed3a2dc6cb61b9a4"
+    },
+    {
+      "source": "ai-reference/claude/fashion-design/face-hair.md",
+      "url": "/review-rounds/round-86/regional/reference/claude/fashion-design/face-hair.md",
+      "sha256": "93ef069de73c342d70feedd72cc7f5ca8ead60a970448f87cccf72b1b9c95200"
+    },
+    {
+      "source": "ai-reference/claude/fashion-design/garments.md",
+      "url": "/review-rounds/round-86/regional/reference/claude/fashion-design/garments.md",
+      "sha256": "4d98edcc632023ff2a1f6a079113249720a9e9467801b240af77b51925f08e22"
+    },
+    {
+      "source": "ai-reference/claude/fashion-design/README.md",
+      "url": "/review-rounds/round-86/regional/reference/claude/fashion-design/README.md",
+      "sha256": "e7256727f2758e12ebba4f619896f0a4ae5e6301b3949c401a253a98497c26c0"
+    }
+  ],
+  "feedbackSha256": "d65520d54c05d6615f959fdb52929433a4b4e0fd415ae7642d4d6a52b8d4249d",
+  "draft": {
+    "role": "claude",
+    "rulesVersion": "2026-12-02-regional-v2",
+    "reviewedBoards": [
+      "overall",
+      "hair",
+      "top",
+      "bottom",
+      "head",
+      "shoulder",
+      "neck",
+      "elbow",
+      "wrist",
+      "ankle",
+      "upper",
+      "lower",
+      "ref-a-pose",
+      "ref-body-standard",
+      "ref-drawing-study-01-hair",
+      "ref-drawing-study-02-garment-parts",
+      "ref-drawing-study-03-dressing-sequence",
+      "ref-drawing-study-04-accessories",
+      "ref-standard",
+      "ref-variants-comfyui-a-pose",
+      "ref-variants-comfyui-body-standard",
+      "ref-variants-comfyui-standard",
+      "structure",
+      "anatomy-parts",
+      "revision",
+      "stage-1x",
+      "avatar-face",
+      "avatar-features",
+      "clothing-fit"
+    ],
+    "reviewedReferences": [
+      "ref-a-pose",
+      "ref-body-standard",
+      "ref-drawing-study-01-hair",
+      "ref-drawing-study-02-garment-parts",
+      "ref-drawing-study-03-dressing-sequence",
+      "ref-drawing-study-04-accessories",
+      "ref-standard",
+      "ref-variants-comfyui-a-pose",
+      "ref-variants-comfyui-body-standard",
+      "ref-variants-comfyui-standard"
+    ],
+    "criteria": {
+      "integration/overall": {
+        "status": "scored",
+        "score": 100,
+        "observation": "五套原生与角色同舞台1×完整可读，角色头身、站位和全套装配成立；长裙题材不因原生样本短裙而扣。",
+        "action": "保留原姿、舞台和全套部件。",
+        "evidence": [
+          "stage-1x",
+          "overall"
+        ],
+        "deductions": []
+      },
+      "integration/hair": {
+        "status": "scored",
+        "score": 96,
+        "observation": "主发组与衣发接口连续；密亮纹在原尺寸汇团，具体见cl26-integration-hair。",
+        "action": "减相邻重复长亮纹，先留主暗孔。",
+        "evidence": [
+          "stage-1x",
+          "hair"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-integration-hair",
+            "points": 4
+          }
+        ]
+      },
+      "integration/top": {
+        "status": "scored",
+        "score": 100,
+        "observation": "高领、披肩、衬衣、腰封互相压接，袖口未露出断腕；材质差距仅入画风列。",
+        "action": "保各挂点和上装装卸单位。",
+        "evidence": [
+          "top",
+          "clothing-fit"
+        ],
+        "deductions": []
+      },
+      "integration/bottom": {
+        "status": "scored",
+        "score": 100,
+        "observation": "白内裙、橙黑层和罩片在腰口连接，穿脱图加回与全套一致，未见脚或腿穿片。",
+        "action": "保当前腰根与四组裙面层位。",
+        "evidence": [
+          "bottom",
+          "clothing-fit"
+        ],
+        "deductions": []
+      },
+      "integration/head": {
+        "status": "scored",
+        "score": 100,
+        "observation": "换face锁features、换features锁face均能完成，发际和下颌未出现双脸；标准小闭口复原。",
+        "action": "保脸/表情分槽及发际遮挡。",
+        "evidence": [
+          "head",
+          "avatar-face",
+          "avatar-features"
+        ],
+        "deductions": []
+      },
+      "integration/shoulder": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右按同位实际局部分别核对，取较低侧。",
+        "action": "保书前肩后的遮挡。；保披片厚边与袖根坐标。",
+        "evidence": [
+          "shoulder"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "书侧肩披与发后根连接，书压在披袖前。",
+            "action": "保书前肩后的遮挡。",
+            "evidence": [
+              "shoulder"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "垂臂侧披片盖袖根，肩到上臂外缘无漏缝。",
+            "action": "保披片厚边与袖根坐标。",
+            "evidence": [
+              "shoulder"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "integration/neck": {
+        "status": "scored",
+        "score": 100,
+        "observation": "下颌接颈、高褶领盖颈底，换脸后颈宽与肤色衔接未断。",
+        "action": "不以高领遮掉真实颈连接。",
+        "evidence": [
+          "neck",
+          "avatar-face"
+        ],
+        "deductions": []
+      },
+      "integration/elbow": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右按同位实际局部分别核对，取较低侧。",
+        "action": "保书遮袖边。；保窄套到肘口的轴。",
+        "evidence": [
+          "elbow"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "持书弯臂可由袖口/书后的露段解释，没有额外肢段。",
+            "action": "保书遮袖边。",
+            "evidence": [
+              "elbow"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "垂臂上袖收向前臂套，肘转折连续。",
+            "action": "保窄套到肘口的轴。",
+            "evidence": [
+              "elbow"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "integration/wrist": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右按同位实际局部分别核对，取较低侧。",
+        "action": "保指根和书封断线。；保腕口及指缝。",
+        "evidence": [
+          "wrist"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "手指在书前，袖口在腕后，不见书线穿掌。",
+            "action": "保指根和书封断线。",
+            "evidence": [
+              "wrist"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "肤腕从白袖口伸出，指群在裙前，无硬截断。",
+            "action": "保腕口及指缝。",
+            "evidence": [
+              "wrist"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "integration/ankle": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右按同位实际局部分别核对，取较低侧。",
+        "action": "保近靴落脚。；保远近足关系。",
+        "evidence": [
+          "ankle"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "近靴鞋筒被裙合理遮挡，鞋底与地面方向成立。",
+            "action": "保近靴落脚。",
+            "evidence": [
+              "ankle"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "远靴仅露后侧与跟，未透过近靴补出完整轮廓。",
+            "action": "保远近足关系。",
+            "evidence": [
+              "ankle"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "integration/upper": {
+        "status": "scored",
+        "score": 100,
+        "observation": "花扣、披肩、领巾、书、手和发可分前后；同根材质问题已归单件。",
+        "action": "保胸前阅读层次。",
+        "evidence": [
+          "upper",
+          "clothing-fit"
+        ],
+        "deductions": []
+      },
+      "integration/lower": {
+        "status": "scored",
+        "score": 100,
+        "observation": "腰链、绶带、罩片、橙黑片和鞋各可辨，未因本轮发面修改破坏裙腰。",
+        "action": "保各挂件与所属布片。",
+        "evidence": [
+          "lower",
+          "revision"
+        ],
+        "deductions": []
+      },
+      "design/ref-a-pose": {
+        "status": "scored",
+        "score": 100,
+        "observation": "标准前侧背中高领、肩披、黑腰、橙黑拼片及白靴都在现稿可见前侧保留；生成后脑/背缝不当确定缺陷。",
+        "action": "保标准原姿，不换成A-pose空垂手。",
+        "evidence": [
+          "ref-a-pose"
+        ],
+        "deductions": []
+      },
+      "design/ref-body-standard": {
+        "status": "scored",
+        "score": 100,
+        "observation": "几何/木偶的持书弯臂、另一手垂落和交错足在本轮仍可读；自然适配范围内不扣。",
+        "action": "保持胸髋与承重关系。",
+        "evidence": [
+          "ref-body-standard",
+          "structure"
+        ],
+        "deductions": []
+      },
+      "design/ref-drawing-study-01-hair": {
+        "status": "scored",
+        "score": 90,
+        "observation": "发顶、刘海和侧长束仍在，但原作可证的大外展后发组被收并；不因细丝数量简化单独扣。",
+        "action": "依cl26-design-hair重建大组。",
+        "evidence": [
+          "ref-drawing-study-01-hair",
+          "ref-standard",
+          "hair"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-design-hair",
+            "points": 10
+          }
+        ]
+      },
+      "design/ref-drawing-study-02-garment-parts": {
+        "status": "scored",
+        "score": 100,
+        "observation": "高领、胸褶、披肩、蓬袖、交叉袖套、黑束腰及各裙片均能逐件定位；原图未示背扣不补判。",
+        "action": "保原已存在的服装节点。",
+        "evidence": [
+          "ref-drawing-study-02-garment-parts",
+          "top",
+          "bottom"
+        ],
+        "deductions": []
+      },
+      "design/ref-drawing-study-03-dressing-sequence": {
+        "status": "scored",
+        "score": 100,
+        "observation": "实际卸上/下装可追内裙在后、橙黑层在中、白罩在前及披肩盖袖根；合绘分件允许用边界判层。",
+        "action": "保当前压层，不把步骤图中性姿态当正式动作。",
+        "evidence": [
+          "ref-drawing-study-03-dressing-sequence",
+          "clothing-fit"
+        ],
+        "deductions": []
+      },
+      "design/ref-drawing-study-04-accessories": {
+        "status": "scored",
+        "score": 96,
+        "observation": "书、四钮、短链、绶穗、花结和短靴可定位；放射花尖瓣层次较弱，局部扣分。",
+        "action": "依cl26-design-flowers修三处花瓣；不更改未知背夹。",
+        "evidence": [
+          "ref-drawing-study-04-accessories",
+          "head",
+          "lower"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-design-flowers",
+            "points": 4
+          }
+        ]
+      },
+      "design/ref-standard": {
+        "status": "scored",
+        "score": 100,
+        "observation": "本轮标准姿态保留持书/垂手、橙黑象牙配色与长裙主体；发组/花形差距归最直接分解项，避免重扣。",
+        "action": "保标准版身份与原姿，先按两个已列设计问题返修。",
+        "evidence": [
+          "ref-standard",
+          "overall"
+        ],
+        "deductions": []
+      },
+      "design/ref-variants-comfyui-a-pose": {
+        "status": "scored",
+        "score": 20,
+        "observation": "异版比较仅按当前可见对应程度给分；造型/动作版本不同，非标准版返修扣分。",
+        "action": "不把异版建议混入本标准版。",
+        "evidence": [
+          "ref-variants-comfyui-a-pose"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-alt-iants-comfyui-a-pose",
+            "points": 80
+          }
+        ]
+      },
+      "design/ref-variants-comfyui-body-standard": {
+        "status": "scored",
+        "score": 40,
+        "observation": "异版比较仅按当前可见对应程度给分；造型/动作版本不同，非标准版返修扣分。",
+        "action": "不把异版建议混入本标准版。",
+        "evidence": [
+          "ref-variants-comfyui-body-standard"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-alt-omfyui-body-standard",
+            "points": 60
+          }
+        ]
+      },
+      "design/ref-variants-comfyui-standard": {
+        "status": "scored",
+        "score": 20,
+        "observation": "异版比较仅按当前可见对应程度给分；造型/动作版本不同，非标准版返修扣分。",
+        "action": "不把异版建议混入本标准版。",
+        "evidence": [
+          "ref-variants-comfyui-standard"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-alt-nts-comfyui-standard",
+            "points": 80
+          }
+        ]
+      },
+      "style/overall": {
+        "status": "scored",
+        "score": 100,
+        "observation": "整套色相保留角色设定，原尺寸头身与面料区域可辨；具体局部差距分别记单件，不跨表重复扣。",
+        "action": "保全套阅读及同尺度比较。",
+        "evidence": [
+          "stage-1x",
+          "overall"
+        ],
+        "deductions": []
+      },
+      "style/hair": {
+        "status": "scored",
+        "score": 90,
+        "observation": "原生宽中面/短内暗/离散细丝，与现稿多条连续并行亮丝有差距。",
+        "action": "依cl26-style-hair修整组回折与收笔。",
+        "evidence": [
+          "hair",
+          "head"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-style-hair",
+            "points": 10
+          }
+        ]
+      },
+      "style/top": {
+        "status": "scored",
+        "score": 96,
+        "observation": "象牙布与黑腰材料可分，但画右蓬袖几块三角折面偏硬。",
+        "action": "保袖量，缩短收口暗片。",
+        "evidence": [
+          "top",
+          "elbow"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-style-sleeve",
+            "points": 4
+          }
+        ]
+      },
+      "style/bottom": {
+        "status": "scored",
+        "score": 94,
+        "observation": "内外布色面有区分，白长褶和罩片亮带仍偏连续同向。",
+        "action": "分宽主褶与错长短谷。",
+        "evidence": [
+          "bottom",
+          "lower"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-style-skirt",
+            "points": 6
+          }
+        ]
+      },
+      "style/head": {
+        "status": "scored",
+        "score": 100,
+        "observation": "眼睑、鼻影和闭口各有深浅级次，未把身份小闭口强改原生笑唇；发丝问题只在发型计。",
+        "action": "保眼白、短鼻影与低反差口线。",
+        "evidence": [
+          "head",
+          "avatar-features"
+        ],
+        "deductions": []
+      },
+      "style/shoulder": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右按同位实际局部分别核对，取较低侧。",
+        "action": "保材质边的区别。；保只属于前片的遮边。",
+        "evidence": [
+          "shoulder"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "书侧披肩的硬滚边与后方软袖面有分界，后发线遇书停止。",
+            "action": "保材质边的区别。",
+            "evidence": [
+              "shoulder"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "披片下缘窄厚面可辨，袖根接触暗未围肩一整圈。",
+            "action": "保只属于前片的遮边。",
+            "evidence": [
+              "shoulder"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "style/neck": {
+        "status": "scored",
+        "score": 100,
+        "observation": "高领浅褶与颈肤面可分，领内暗短，未把颈周描黑圈；素体胸上条纹另在body/surface计。",
+        "action": "保高领短内影。",
+        "evidence": [
+          "neck"
+        ],
+        "deductions": []
+      },
+      "style/elbow": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右按同位实际局部分别核对，取较低侧。",
+        "action": "保可见段的短折。；保套面与肘口界线。",
+        "evidence": [
+          "elbow"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "弯臂处可见布边在书后止，不透画袖线。",
+            "action": "保可见段的短折。",
+            "evidence": [
+              "elbow"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "前臂套和蓬袖分别有面，蓬袖硬折问题已归top不再扣。",
+            "action": "保套面与肘口界线。",
+            "evidence": [
+              "elbow"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "style/wrist": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右按同位实际局部分别核对，取较低侧。",
+        "action": "保掌面与硬封材质差异。；保短指缝和袖唇。",
+        "evidence": [
+          "wrist"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "持书指群以较细肤线分开，书硬边在指前压处截断。",
+            "action": "保掌面与硬封材质差异。",
+            "evidence": [
+              "wrist"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "垂手肤线不与白袖褶混成暗团，缝线止于布面。",
+            "action": "保短指缝和袖唇。",
+            "evidence": [
+              "wrist"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "style/ankle": {
+        "status": "scored",
+        "score": 98,
+        "observation": "左右按同位实际局部分别核对，取较低侧。",
+        "action": "依cl26-style-boots补短体面反光。；保少量真实露段。",
+        "evidence": [
+          "ankle"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 98,
+            "observation": "近靴的宽浅脚背转面不足，鞋带两侧缺短亮。",
+            "action": "依cl26-style-boots补短体面反光。",
+            "evidence": [
+              "ankle"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-style-boots",
+                "points": 2
+              }
+            ]
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "远靴被遮部分不虚构全套高光，露跟和底面仍可辨。",
+            "action": "保少量真实露段。",
+            "evidence": [
+              "ankle"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "style/upper": {
+        "status": "scored",
+        "score": 100,
+        "observation": "金链硬点、书封窄边与布衣大面有不同处理；袖和发的问题归各自单件。",
+        "action": "保金属/硬封/软布分工。",
+        "evidence": [
+          "upper"
+        ],
+        "deductions": []
+      },
+      "style/lower": {
+        "status": "scored",
+        "score": 100,
+        "observation": "橙片、黑片和白布的固有色阶分开，绣枝依附布面；长褶问题只记bottom。",
+        "action": "保边纹随所属片终止。",
+        "evidence": [
+          "lower"
+        ],
+        "deductions": []
+      },
+      "body/proportion": {
+        "status": "scored",
+        "score": 100,
+        "observation": "默认原生与N2/N3的头宽、躯干和腿长比例可对应；本体未用长裙厚度冒充身体宽度。",
+        "action": "保原生头身标尺。",
+        "evidence": [
+          "structure",
+          "anatomy-parts"
+        ],
+        "deductions": []
+      },
+      "body/joints": {
+        "status": "scored",
+        "score": 100,
+        "observation": "分层中颈接躯干、左右肩臂/腕掌和髋膝踝均能连续追踪，未见重复肢段。",
+        "action": "保双手独立与前后腿分件。",
+        "evidence": [
+          "structure",
+          "anatomy-parts",
+          "wrist"
+        ],
+        "deductions": []
+      },
+      "body/support": {
+        "status": "scored",
+        "score": 100,
+        "observation": "交错腿前足落地、后足斜撑可成立；持书掌在封前且有接触，不是悬空道具。",
+        "action": "保支撑足与持书接触。",
+        "evidence": [
+          "structure",
+          "wrist",
+          "ankle"
+        ],
+        "deductions": []
+      },
+      "body/surface": {
+        "status": "scored",
+        "score": 98,
+        "observation": "轮廓与肤面总体连贯，胸上并列亮条切碎面，按cl26-body-surface局部计。",
+        "action": "合并胸上浅条，保身体轮廓。",
+        "evidence": [
+          "structure",
+          "anatomy-parts"
+        ],
+        "deductions": [
+          {
+            "finding": "cl26-body-surface",
+            "points": 2
+          }
+        ]
+      },
+      "body/pose": {
+        "status": "scored",
+        "score": 100,
+        "observation": "头轻侧、弯臂持书、垂手和交错足保留；木偶不能要求回到中性站姿。",
+        "action": "保当前自然动作。",
+        "evidence": [
+          "ref-body-standard",
+          "structure"
+        ],
+        "deductions": []
+      },
+      "clothed/proportion": {
+        "status": "scored",
+        "score": 100,
+        "observation": "衣身收向腰封，裙根与骨盆位置相接，袖量围绕实际臂轴；未以错位衣片伪造新关节。",
+        "action": "保躯干/衣片注册。",
+        "evidence": [
+          "clothing-fit",
+          "upper",
+          "lower"
+        ],
+        "deductions": []
+      },
+      "clothed/joints": {
+        "status": "scored",
+        "score": 100,
+        "observation": "领颈、肩袖、肘套、腕口及裙后足在穿脱前后连续，手与书的先后清楚。",
+        "action": "保各肢段的真实遮边。",
+        "evidence": [
+          "clothing-fit",
+          "shoulder",
+          "elbow",
+          "wrist",
+          "ankle"
+        ],
+        "deductions": []
+      },
+      "clothed/support": {
+        "status": "scored",
+        "score": 100,
+        "observation": "腰封承裙、花结收罩片，书由掌指压扶；裙摆不遮掉全部支撑足。",
+        "action": "保挂点与书掌接触。",
+        "evidence": [
+          "clothing-fit",
+          "wrist",
+          "lower"
+        ],
+        "deductions": []
+      },
+      "clothed/fabric": {
+        "status": "scored",
+        "score": 100,
+        "observation": "内外层厚度和转折在实装中可读，未证实违背承重的漂浮裁片；窄长明暗节奏只归画风单件，不重复扣结构分。",
+        "action": "保已成立层序，按画风意见调整表面。",
+        "evidence": [
+          "clothing-fit",
+          "top",
+          "bottom"
+        ],
+        "deductions": []
+      },
+      "clothed/light": {
+        "status": "scored",
+        "score": 100,
+        "observation": "布料、书封、金属和肤面仍各有明暗组织；已列的具体材质问题在style，不再机械跨域复制扣分。",
+        "action": "保持表面修整不破坏受力边界。",
+        "evidence": [
+          "top",
+          "bottom",
+          "upper",
+          "lower"
+        ],
+        "deductions": []
+      }
+    },
+    "checks": {
+      "nativeCalibration": {
+        "status": "complete",
+        "evidence": [
+          "stage-1x",
+          "overall"
+        ],
+        "observation": "固定N1–N5为已目视确认的正式组合，身体/上下装/鞋和头面有效，全员同顺序。",
+        "action": "保固定组，不复用旧预览。"
+      },
+      "faceOnAI": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face"
+        ],
+        "observation": "角色侧原装→仅face换原生→复原，features锁定；额边/颊/颈未见双脸或漏缝。",
+        "action": "保分槽。"
+      },
+      "faceOnNative": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face"
+        ],
+        "observation": "N1原生侧换入同姿态角色face后脸颈可接，复原可见与首态一致。",
+        "action": "保N1躯干与发型。"
+      },
+      "expressionOnAI": {
+        "status": "complete",
+        "evidence": [
+          "avatar-features"
+        ],
+        "observation": "角色侧只换features后眼口确有变化，face外缘未随动，复原小闭口。",
+        "action": "保独立表情。"
+      },
+      "expressionOnNative": {
+        "status": "complete",
+        "evidence": [
+          "avatar-features"
+        ],
+        "observation": "N1侧只换features后呈角色眼口，原生发际/下颌保持，复原笑唇。",
+        "action": "保原生face。"
+      },
+      "restoration": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face",
+          "avatar-features"
+        ],
+        "observation": "两板两方向首末可见一致；另逐组比较plan内第0/2与3/5状态图层列表，face和features四组均逐项相同。",
+        "action": "继续用同层指纹及同位图复原。"
+      },
+      "layering": {
+        "status": "complete",
+        "evidence": [
+          "clothing-fit"
+        ],
+        "observation": "全套、卸/加上装、卸/加下装、卸饰件图齐；可见腕掌、裙腰和脚位连续。",
+        "action": "修发与花时不改变这些接口。"
+      },
+      "bodyComparators": {
+        "status": "complete",
+        "evidence": [
+          "structure",
+          "anatomy-parts",
+          "ref-body-standard"
+        ],
+        "observation": "默认素体校准躯干；N2/N3直立腿与N1/N4交叉腿提供下肢参照，抬臂投影和独立肢层可核上肢；服下未知体面不由衣外轮猜定。",
+        "action": "保持可见范围说明，修肤面时回原生同位。"
+      }
+    },
+    "components": [
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.1",
+        "component": "头侧放射花",
+        "side": "画右头侧",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "放射花已在发前，短宽瓣层次仍弱。",
+        "action": "按花形问题修尖瓣。",
+        "finding": "cl26-design-flowers"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.2",
+        "component": "头侧黑蝴蝶结",
+        "side": "画右头侧",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "黑结在花与白带后可辨，未另加未知背夹。",
+        "action": "保双翼可见段。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.3",
+        "component": "头侧白垂带",
+        "side": "画右耳后",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "白垂带与金穗的轮廓分离，长短不齐。",
+        "action": "保带根藏花后。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.4",
+        "component": "头侧金链流苏",
+        "side": "画右头侧",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "金链在白带前落到穗帽，链与穗为两团。",
+        "action": "保花根挂点。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.5",
+        "component": "细耳坠",
+        "side": "画右耳侧",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "短耳坠由耳侧可见缝露出，未与长头穗共根。",
+        "action": "只保已见段，不补隐藏耳饰。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.6",
+        "component": "胸前放射花扣",
+        "side": "胸前",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "胸花压黑领巾上端，与白高领有明度边。",
+        "action": "保胸花小于头花的阅读关系。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7",
+        "component": "腰部金钮",
+        "side": "腰前双侧",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "四枚金钮可分别定位，链未穿钮面。",
+        "action": "保钮实环空。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7.1",
+        "component": "画面左上钮",
+        "side": "画左上",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "书侧只露小金钮线索，书封未被钮线贯穿。",
+        "action": "保书遮住的部分。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7.2",
+        "component": "画面右上钮",
+        "side": "画右上",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "上钮与橙发分开，点光留在钮面。",
+        "action": "保单点高光。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7.3",
+        "component": "画面左下钮",
+        "side": "画左下",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "下钮和链弧为两个层级。",
+        "action": "保链挂钮旁的关系。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7.4",
+        "component": "画面右下钮",
+        "side": "画右下",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "钮、侧环及绶根可分实面与空孔。",
+        "action": "保短接触暗。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.8",
+        "component": "腰间短链与侧挂圈",
+        "side": "腰前至画右",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "短链成弧跨黑腰，侧环接垂绶。",
+        "action": "保弧形和挂点。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.9",
+        "component": "腰侧橙黑垂绶与穗",
+        "side": "画右腰",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "橙黑带错长，米金穗位于它们之前。",
+        "action": "保不同终点。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.10",
+        "component": "裙侧两处花结",
+        "side": "双侧裙节点",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "两节点均有橙花黑结，花形仍偏扁团。",
+        "action": "按已列花形根因修，不另扣两次。",
+        "finding": "cl26-design-flowers"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.10.1",
+        "component": "画面左罩片花结",
+        "side": "画左裙节点",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "花结收拢白罩片，短宽瓣仍弱。",
+        "action": "保左节点，只修瓣面。",
+        "finding": "cl26-design-flowers"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.10.2",
+        "component": "画面右罩片花结",
+        "side": "画右裙节点",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "手指与花结不粘连，瓣形问题同前。",
+        "action": "保手前后边，只修花形。",
+        "finding": "cl26-design-flowers"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.11",
+        "component": "披肩与裙边细花纹",
+        "side": "披肩及裙边",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "肩日芒、黑片日纹和白裙枝叶仍有识别节奏；不要求复制细纹次数。",
+        "action": "保纹样依附各自布面。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.12",
+        "component": "棕色硬封书",
+        "side": "画左持物",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "硬封书有脊厚、窄角纹与放射封图，指在封前。",
+        "action": "保封线遇指断开。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.1",
+        "component": "脸底与下颌",
+        "side": "头面",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "鹅蛋脸在发框内，下颏与高领分开。",
+        "action": "保颊/颏边。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.2",
+        "component": "眉毛",
+        "side": "双眉",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "细眉从刘海下露可见段，未透过发片补全。",
+        "action": "保遮挡。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.3",
+        "component": "双眼与睫线",
+        "side": "双眼",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "两眼有同一视线，瞳/睑和眼白可分；不因明暗饱和差扣设定色。",
+        "action": "保眼睑与眼白。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.3.1",
+        "component": "画面左眼",
+        "side": "画左眼",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "上睑在刘海边下止，眼白仍有亮隙。",
+        "action": "保发遮上缘。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.3.2",
+        "component": "画面右眼",
+        "side": "画右眼",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "远侧眼未被鬓发全部吞掉，眉睑间有肤面。",
+        "action": "保近远眼差。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.4",
+        "component": "鼻与颊光",
+        "side": "鼻颊",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "短鼻影与浅颊面存在，未画黑鼻框。",
+        "action": "保短弱鼻线。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.5",
+        "component": "嘴部",
+        "side": "嘴",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "小闭口为短缝，没有补齿。",
+        "action": "保标准表情。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.6",
+        "component": "耳与耳侧肤面",
+        "side": "画右耳/画左被遮",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "耳轮只露在鬓发后，隐藏左耳未强补。",
+        "action": "保合理遮挡。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.7",
+        "component": "颈部",
+        "side": "颈",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "颈根被高褶领覆盖但颏颈连通。",
+        "action": "保真实连接。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.8",
+        "component": "顶部主发帽",
+        "side": "发顶",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "分缝与圆颅可辨，纹理连续性归发型画风问题。",
+        "action": "保顶轮廓，按cl26-style-hair修表面。",
+        "finding": "cl26-style-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.9",
+        "component": "中央刘海组",
+        "side": "额前",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "偏分尖刘海仍分片，窄亮纹偏密。",
+        "action": "保主片根，减重复长亮线。",
+        "finding": "cl26-style-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.10",
+        "component": "左右框脸鬓束",
+        "side": "双侧颊旁",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "长鬓束到胸前，书边后线停止；细丝仍偏连续。",
+        "action": "保脸窗与书遮边，修亮线。",
+        "finding": "cl26-style-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.11",
+        "component": "细辫与贴身细束",
+        "side": "耳侧至胸",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "窄贴身束仍读作发，未变金属圆链。",
+        "action": "保少量束内交错线，不补未证编法。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.12",
+        "component": "后发主体",
+        "side": "双侧后发",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "裙外大展组容量明显收成纵束。",
+        "action": "先补主组再修纹理。",
+        "finding": "cl26-design-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.13",
+        "component": "外侧回卷与散发",
+        "side": "双侧裙外",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "保留小孔但原大横向回环组不足。",
+        "action": "补宽主环与不对称负形。",
+        "finding": "cl26-design-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.14",
+        "component": "持书手",
+        "side": "画左手",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "指群斜压书封，掌/腕可连续追到袖。",
+        "action": "保书线在指下断。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.15",
+        "component": "垂落手",
+        "side": "画右手",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "垂指在裙前少量张开，未变抓拳。",
+        "action": "保短指缝和腕根。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.1",
+        "component": "高立褶领",
+        "side": "颈周",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "象牙高褶领围颈，短谷未变整圈黑栅。",
+        "action": "保胸花遮领前。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.2",
+        "component": "胸前层叠荷叶",
+        "side": "胸前",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "纵白荷叶从领巾后露，层下缘未全连成黑线。",
+        "action": "保各层下缘。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.3",
+        "component": "黑色胸前领带",
+        "side": "胸前",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "黑短领巾与黑腰封分成两块。",
+        "action": "保窄金沿不全周过亮。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.4",
+        "component": "衬衣躯干",
+        "side": "躯干",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "白衬衣收入黑腰，腰上浅褶不穿进腰面。",
+        "action": "保衣腰边界。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.5",
+        "component": "小肩披与下翻边",
+        "side": "双肩",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "披肩盖袖根，花在前中，书侧合理被遮。",
+        "action": "保独立翻边。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.6",
+        "component": "蓬松上袖",
+        "side": "画右上袖/画左被书遮",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "蓬量成立，画右几块明暗三角仍偏硬。",
+        "action": "保外形，修短转折。",
+        "finding": "cl26-style-sleeve"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.7",
+        "component": "束紧前臂袖套",
+        "side": "前臂双侧",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "白套贴臂并向腕略张，没有变宽护甲。",
+        "action": "保臂轴。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.8",
+        "component": "袖侧交叉系带",
+        "side": "双侧袖套",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "交叉绳在袖面孔间，未延到背景。",
+        "action": "保孔列止于遮挡。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.8.1",
+        "component": "画面右前臂长系带",
+        "side": "画右前臂",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "长系带在套面内交叉并到腕前停止。",
+        "action": "保绳终止在孔。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.8.2",
+        "component": "画面左持书侧系带与腕结",
+        "side": "画左书侧",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "短腕结与露绳在书后/腕旁，只显示可见段。",
+        "action": "不补隐藏整条系带。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.9",
+        "component": "白色腕荷叶",
+        "side": "双腕",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "白口后缘与肤腕分开，未切断腕根。",
+        "action": "保前后袖唇。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.10",
+        "component": "黑色束腰",
+        "side": "腰",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "黑腰封连白衣和裙根，四钮与侧收可辨。",
+        "action": "保束腰轮廓。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.11",
+        "component": "象牙白长内裙",
+        "side": "中央白裙",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "亮主面存在，长窄褶面节奏仍齐。",
+        "action": "按白裙画风问题错长收笔。",
+        "finding": "cl26-style-skirt"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.12",
+        "component": "白色外罩裙片",
+        "side": "双侧白罩",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "罩片压橙黑层，翻口存在；亮带较连续。",
+        "action": "保层位，缩短返光。",
+        "finding": "cl26-style-skirt"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.13",
+        "component": "橙色长拼片",
+        "side": "画右中",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "橙长片独立可追，金边随折返改变方向。",
+        "action": "保橙片和黑片分离。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.14",
+        "component": "黑色下裙拼片",
+        "side": "裙双侧黑片",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "黑面有面积衬白橙，日芒纹不铺满整片。",
+        "action": "保低对比褶。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.15",
+        "component": "裙底荷叶",
+        "side": "裙底",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "乳白底褶连续，未挖透明孔。",
+        "action": "保上根藏在外片后。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.16",
+        "component": "白色系带短靴",
+        "side": "双靴",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "方跟、系带和鞋底在近远脚可分，近靴脚背略平。",
+        "action": "按鞋面画风问题修短亮面。",
+        "finding": "cl26-style-boots"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.16.1",
+        "component": "近侧可见白靴",
+        "side": "画左近靴",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "近鞋支撑成立，宽浅面缺短脚背转折。",
+        "action": "保鞋型补短反光。",
+        "finding": "cl26-style-boots"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.16.2",
+        "component": "远侧被遮白靴",
+        "side": "画右远靴",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "远靴露跟及部分鞋面，在近靴后中止。",
+        "action": "不补被遮完整鞋头。"
+      }
+    ],
+    "caps": {
+      "design": "cl26-design-hair"
+    },
+    "findings": [
+      {
+        "id": "cl26-design-hair",
+        "domain": "design",
+        "criterion": "ref-drawing-study-01-hair",
+        "component": "后发主体与大外展回环",
+        "location": "头后至双侧裙外缘；原图肩后到裙侧的大孔组",
+        "layer": "back-hair/front-hair",
+        "side": "双侧，画右尤显",
+        "source": "standard.jpg；01-hair 第05/06格；face-hair 2.12/2.13",
+        "observation": "原作后发从肩后向两侧展开，裙外有多枚长回环；实装大部分容量集中为胸前两条纵卷，裙外大横向回环组明显收并，改变这一主发组的轮廓。保留橙长发和小孔不能替代原大组。",
+        "action": "先在后发层补回肩后到裙侧的宽主束与不对称大孔，再用前发盖其根；保留本轮已经成立的内谷色面，不继续加密细丝。",
+        "regression": "1×全套能直接读到身体后向外展的长环；4×每孔连通，遇袖/书的后线正确中断。",
+        "evidence": [
+          "ref-standard",
+          "ref-drawing-study-01-hair",
+          "hair",
+          "overall"
+        ]
+      },
+      {
+        "id": "cl26-design-flowers",
+        "domain": "design",
+        "criterion": "ref-drawing-study-04-accessories",
+        "component": "头花及裙侧花结的放射瓣",
+        "location": "头侧花与左右罩片节点",
+        "layer": "headwear/bottom",
+        "side": "三处可见节点",
+        "source": "standard.jpg 可见放射花；accessories 4.1/4.10",
+        "observation": "现稿花瓣多为较短宽的楔瓣，放射尖瓣的长短层次较原作弱；裙侧花结尤其接近同一扁平团。身份花仍存在，按局部形制简化计，不认定整件缺失。",
+        "action": "保花根和黑结层位，用前后错开的长短尖瓣恢复放射外形；两裙结按各自透视分别变形。",
+        "regression": "正常尺寸三处均有放射轮廓，放大可见前瓣压后瓣而非一圈等长片。",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ]
+      },
+      {
+        "id": "cl26-integration-hair",
+        "domain": "integration",
+        "criterion": "hair",
+        "component": "发束密度在原尺寸的融合",
+        "location": "发顶至两鬓及胸前卷束",
+        "layer": "front-hair/back-hair",
+        "side": "双侧",
+        "source": "同轮N4 front-hair-10/back-hair-10；实际原生1014731-482",
+        "observation": "1×两鬓和胸前密集的窄亮纹汇成连续亮团，主暗孔与主束的疏密比N4更难区分。此处只评并排时的阅读层级，外展造型已在设计域另记。",
+        "action": "先压掉相邻的重复长亮丝，保主面与少量短亮脊；留孔与轮廓不动。",
+        "regression": "同一stage-1x旁看时主束、暗孔和少量细丝有阅读先后，非一片等密亮纹。",
+        "evidence": [
+          "stage-1x",
+          "hair",
+          "head"
+        ]
+      },
+      {
+        "id": "cl26-style-hair",
+        "domain": "style",
+        "criterion": "hair",
+        "component": "卷束线色与亮带收笔",
+        "location": "两侧长卷及额后细束",
+        "layer": "front-hair/back-hair",
+        "side": "双侧",
+        "source": "N4卷发；1014731-482、1014731-402 实际PNG，原舞台同尺度",
+        "observation": "现稿多条细亮线沿大段卷弧连续并行，束内中间面和短暗芯层次不足；原生卷束以较宽中间面、短内暗和不同长度末丝分开。新增内谷有改善，仍未遍及整组。",
+        "action": "按卷的外腹、内谷、翻梢分面，在回折处终止高光，少量细丝从真实分叉出发，不用等长排线铺满。",
+        "regression": "1×卷体先读作有厚度的主束；4×亮带在回折停，内谷不被贯长白丝划穿。",
+        "evidence": [
+          "hair",
+          "head",
+          "revision"
+        ]
+      },
+      {
+        "id": "cl26-style-sleeve",
+        "domain": "style",
+        "criterion": "top",
+        "component": "象牙上袖的硬三角明暗",
+        "location": "画右肩下至肘口",
+        "layer": "top",
+        "side": "画右",
+        "source": "1043298-421 浅衣袖实际PNG；N1/N2/N4的衣片转面；garments 3.6",
+        "observation": "蓬袖内几处深浅三角的边缘锐而齐，亮片更像连续硬折；同材浅衣的主袖面与较短接触影分工更软，当前肘处转折仍偏硬。",
+        "action": "保袖外轮和肘口受力点，把完整长尖亮面缩为较宽主面和短接触影，尖角在离体处早停。",
+        "regression": "袖保持原蓬量，正常尺寸不被多块硬三角切碎，放大暗面只在收束处加深。",
+        "evidence": [
+          "top",
+          "elbow",
+          "shoulder"
+        ]
+      },
+      {
+        "id": "cl26-style-skirt",
+        "domain": "style",
+        "criterion": "bottom",
+        "component": "长白裙与翻罩片的褶面节奏",
+        "location": "腰下中央白面及两侧翻罩面",
+        "layer": "bottom",
+        "side": "双侧",
+        "source": "1017290-421 白长裙实际PNG；N2 bottom4/N3 bottom2；garments 3.11/3.12",
+        "observation": "现稿中央若干窄长浅暗条几乎同向延到底边，罩片高光也较连续；原生白长裙的宽主面、长短谷和接地短折更分明。纹饰识别与层序不在此重复扣。",
+        "action": "先保中央大亮面，按腰挂点分出少数宽主褶；小谷在下摆前错长停止，罩片翻口另留短反面。",
+        "regression": "1×读到几组有疏密的布量；4×长褶不一齐贯穿底褶，翻面有自己的终点。",
+        "evidence": [
+          "bottom",
+          "lower",
+          "clothing-fit"
+        ]
+      },
+      {
+        "id": "cl26-style-boots",
+        "domain": "style",
+        "criterion": "ankle",
+        "component": "白靴脚背的材质转面",
+        "location": "近侧露出的鞋头与脚背",
+        "layer": "shoes",
+        "side": "画左近靴",
+        "source": "N2 shoes12 白鞋；N5 shoes15 靴面；garments 3.16.1",
+        "observation": "近靴鞋头至脚背的大浅面较整，鞋带两侧缺少短转折反光，较同轮白鞋/靴面显得平；鞋底、方跟和鞋带位置成立。",
+        "action": "在鞋头到脚背的朝光侧添一段随体面变宽的短亮面，暗片止于鞋底与带孔，保原鞋型。",
+        "regression": "近靴脚背有连续体积且不把鞋带刷白；远靴仍只露合理部分。",
+        "evidence": [
+          "ankle",
+          "lower"
+        ]
+      },
+      {
+        "id": "cl26-body-surface",
+        "domain": "body",
+        "criterion": "surface",
+        "component": "锁骨与胸上浅面",
+        "location": "独立素体颈根至两侧锁骨",
+        "layer": "body/anatomy torso/neck",
+        "side": "双侧",
+        "source": "默认原生与N2/N3躯干；structure/anatomy-parts",
+        "observation": "颈根下数段近水平细亮浅带并列，胸廓转面被切成几条短条；默认原生的颈肩明面更连续。未见断肢或反折，此项只扣肤面过渡。",
+        "action": "保颈肩轮廓及姿态，合并胸上平行亮条为一块随锁骨弧转的浅面，暗仅留颈根侧。",
+        "regression": "独立体1×颈到胸不呈平行条纹，放大有连贯的肩胸面而无新增断线。",
+        "evidence": [
+          "structure",
+          "anatomy-parts",
+          "neck"
+        ]
+      },
+      {
+        "id": "cl26-alt-iants-comfyui-a-pose",
+        "domain": "design",
+        "criterion": "ref-variants-comfyui-a-pose",
+        "component": "ComfyUI异版对照（零权重）",
+        "location": "异版全图与本轮标准版",
+        "layer": "版本边界",
+        "side": "全体",
+        "source": "当前异版参考 ai-reference/claude/variants/comfyui/a-pose.png",
+        "observation": "异版紫绿发、角翼尾和工装/线圈与本标准版橙发长裙/书不同；本轮没有按异版制作。",
+        "action": "仅登记异版比较，不向标准版加角翼、工装或改成横抱线圈；若未来另做异版须另冻资料。",
+        "regression": "本轮标准版保持；该项零权重，不影响五域总分。",
+        "evidence": [
+          "ref-variants-comfyui-a-pose"
+        ]
+      },
+      {
+        "id": "cl26-alt-omfyui-body-standard",
+        "domain": "design",
+        "criterion": "ref-variants-comfyui-body-standard",
+        "component": "ComfyUI异版对照（零权重）",
+        "location": "异版全图与本轮标准版",
+        "layer": "版本边界",
+        "side": "全体",
+        "source": "当前异版参考 ai-reference/claude/variants/comfyui/body-standard.png",
+        "observation": "异版木偶双臂横抱且宽站，本轮持书/垂手与交错足不同；不作为本标准版动作错误。",
+        "action": "仅登记异版比较，不向标准版加角翼、工装或改成横抱线圈；若未来另做异版须另冻资料。",
+        "regression": "本轮标准版保持；该项零权重，不影响五域总分。",
+        "evidence": [
+          "ref-variants-comfyui-body-standard"
+        ]
+      },
+      {
+        "id": "cl26-alt-nts-comfyui-standard",
+        "domain": "design",
+        "criterion": "ref-variants-comfyui-standard",
+        "component": "ComfyUI异版对照（零权重）",
+        "location": "异版全图与本轮标准版",
+        "layer": "版本边界",
+        "side": "全体",
+        "source": "当前异版参考 ai-reference/claude/variants/comfyui/standard.jpg",
+        "observation": "异版紫绿发、角翼尾和工装/线圈与本标准版橙发长裙/书不同；本轮没有按异版制作。",
+        "action": "仅登记异版比较，不向标准版加角翼、工装或改成横抱线圈；若未来另做异版须另冻资料。",
+        "regression": "本轮标准版保持；该项零权重，不影响五域总分。",
+        "evidence": [
+          "ref-variants-comfyui-standard"
+        ]
+      }
+    ]
+  },
+  "evaluation": {
+    "scores": {
+      "integration": {
+        "arithmetic": 99.6,
+        "total": 99.6,
+        "threshold": 98,
+        "cap": null,
+        "status": "passed",
+        "items": {
+          "overall": {
+            "id": "overall",
+            "label": "五套原生与全套",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "五套原生与角色同舞台1×完整可读，角色头身、站位和全套装配成立；长裙题材不因原生样本短裙而扣。",
+            "action": "保留原姿、舞台和全套部件。",
+            "evidence": [
+              "stage-1x",
+              "overall"
+            ],
+            "deductions": []
+          },
+          "hair": {
+            "id": "hair",
+            "label": "发型单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 96,
+            "observation": "主发组与衣发接口连续；密亮纹在原尺寸汇团，具体见cl26-integration-hair。",
+            "action": "减相邻重复长亮纹，先留主暗孔。",
+            "evidence": [
+              "stage-1x",
+              "hair"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-integration-hair",
+                "points": 4
+              }
+            ]
+          },
+          "top": {
+            "id": "top",
+            "label": "上装单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "高领、披肩、衬衣、腰封互相压接，袖口未露出断腕；材质差距仅入画风列。",
+            "action": "保各挂点和上装装卸单位。",
+            "evidence": [
+              "top",
+              "clothing-fit"
+            ],
+            "deductions": []
+          },
+          "bottom": {
+            "id": "bottom",
+            "label": "下装单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "白内裙、橙黑层和罩片在腰口连接，穿脱图加回与全套一致，未见脚或腿穿片。",
+            "action": "保当前腰根与四组裙面层位。",
+            "evidence": [
+              "bottom",
+              "clothing-fit"
+            ],
+            "deductions": []
+          },
+          "head": {
+            "id": "head",
+            "label": "头",
+            "weight": 8,
+            "status": "scored",
+            "score": 100,
+            "observation": "换face锁features、换features锁face均能完成，发际和下颌未出现双脸；标准小闭口复原。",
+            "action": "保脸/表情分槽及发际遮挡。",
+            "evidence": [
+              "head",
+              "avatar-face",
+              "avatar-features"
+            ],
+            "deductions": []
+          },
+          "shoulder": {
+            "id": "shoulder",
+            "label": "肩",
+            "weight": 7,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右按同位实际局部分别核对，取较低侧。",
+            "action": "保书前肩后的遮挡。；保披片厚边与袖根坐标。",
+            "evidence": [
+              "shoulder"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "书侧肩披与发后根连接，书压在披袖前。",
+                "action": "保书前肩后的遮挡。",
+                "evidence": [
+                  "shoulder"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "垂臂侧披片盖袖根，肩到上臂外缘无漏缝。",
+                "action": "保披片厚边与袖根坐标。",
+                "evidence": [
+                  "shoulder"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "neck": {
+            "id": "neck",
+            "label": "颈",
+            "weight": 6,
+            "status": "scored",
+            "score": 100,
+            "observation": "下颌接颈、高褶领盖颈底，换脸后颈宽与肤色衔接未断。",
+            "action": "不以高领遮掉真实颈连接。",
+            "evidence": [
+              "neck",
+              "avatar-face"
+            ],
+            "deductions": []
+          },
+          "elbow": {
+            "id": "elbow",
+            "label": "肘",
+            "weight": 7,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右按同位实际局部分别核对，取较低侧。",
+            "action": "保书遮袖边。；保窄套到肘口的轴。",
+            "evidence": [
+              "elbow"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "持书弯臂可由袖口/书后的露段解释，没有额外肢段。",
+                "action": "保书遮袖边。",
+                "evidence": [
+                  "elbow"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "垂臂上袖收向前臂套，肘转折连续。",
+                "action": "保窄套到肘口的轴。",
+                "evidence": [
+                  "elbow"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "wrist": {
+            "id": "wrist",
+            "label": "手腕",
+            "weight": 8,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右按同位实际局部分别核对，取较低侧。",
+            "action": "保指根和书封断线。；保腕口及指缝。",
+            "evidence": [
+              "wrist"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "手指在书前，袖口在腕后，不见书线穿掌。",
+                "action": "保指根和书封断线。",
+                "evidence": [
+                  "wrist"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "肤腕从白袖口伸出，指群在裙前，无硬截断。",
+                "action": "保腕口及指缝。",
+                "evidence": [
+                  "wrist"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "ankle": {
+            "id": "ankle",
+            "label": "脚踝",
+            "weight": 6,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右按同位实际局部分别核对，取较低侧。",
+            "action": "保近靴落脚。；保远近足关系。",
+            "evidence": [
+              "ankle"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "近靴鞋筒被裙合理遮挡，鞋底与地面方向成立。",
+                "action": "保近靴落脚。",
+                "evidence": [
+                  "ankle"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "远靴仅露后侧与跟，未透过近靴补出完整轮廓。",
+                "action": "保远近足关系。",
+                "evidence": [
+                  "ankle"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "upper": {
+            "id": "upper",
+            "label": "上半身",
+            "weight": 9,
+            "status": "scored",
+            "score": 100,
+            "observation": "花扣、披肩、领巾、书、手和发可分前后；同根材质问题已归单件。",
+            "action": "保胸前阅读层次。",
+            "evidence": [
+              "upper",
+              "clothing-fit"
+            ],
+            "deductions": []
+          },
+          "lower": {
+            "id": "lower",
+            "label": "下半身",
+            "weight": 9,
+            "status": "scored",
+            "score": 100,
+            "observation": "腰链、绶带、罩片、橙黑片和鞋各可辨，未因本轮发面修改破坏裙腰。",
+            "action": "保各挂件与所属布片。",
+            "evidence": [
+              "lower",
+              "revision"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "design": {
+        "arithmetic": 97.9,
+        "total": 94,
+        "threshold": 95,
+        "cap": {
+          "finding": "cl26-design-hair",
+          "ceiling": 94
+        },
+        "status": "needs_repair",
+        "items": {
+          "ref-a-pose": {
+            "id": "ref-a-pose",
+            "label": "A-Pose 三视图",
+            "group": "turnaround",
+            "source": "ai-reference/claude/a-pose.png",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "标准前侧背中高领、肩披、黑腰、橙黑拼片及白靴都在现稿可见前侧保留；生成后脑/背缝不当确定缺陷。",
+            "action": "保标准原姿，不换成A-pose空垂手。",
+            "evidence": [
+              "ref-a-pose"
+            ],
+            "deductions": []
+          },
+          "ref-body-standard": {
+            "id": "ref-body-standard",
+            "label": "标准人体参考",
+            "group": "bodyReference",
+            "source": "ai-reference/claude/body-standard.png",
+            "weight": 5,
+            "status": "scored",
+            "score": 100,
+            "observation": "几何/木偶的持书弯臂、另一手垂落和交错足在本轮仍可读；自然适配范围内不扣。",
+            "action": "保持胸髋与承重关系。",
+            "evidence": [
+              "ref-body-standard",
+              "structure"
+            ],
+            "deductions": []
+          },
+          "ref-drawing-study-01-hair": {
+            "id": "ref-drawing-study-01-hair",
+            "label": "发型分解",
+            "group": "studyHair",
+            "source": "ai-reference/claude/drawing-study/01-hair.png",
+            "weight": 15,
+            "status": "scored",
+            "score": 90,
+            "observation": "发顶、刘海和侧长束仍在，但原作可证的大外展后发组被收并；不因细丝数量简化单独扣。",
+            "action": "依cl26-design-hair重建大组。",
+            "evidence": [
+              "ref-drawing-study-01-hair",
+              "ref-standard",
+              "hair"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-design-hair",
+                "points": 10
+              }
+            ]
+          },
+          "ref-drawing-study-02-garment-parts": {
+            "id": "ref-drawing-study-02-garment-parts",
+            "label": "服装单件与节点",
+            "group": "studyGarment",
+            "source": "ai-reference/claude/drawing-study/02-garment-parts.png",
+            "weight": 17,
+            "status": "scored",
+            "score": 100,
+            "observation": "高领、胸褶、披肩、蓬袖、交叉袖套、黑束腰及各裙片均能逐件定位；原图未示背扣不补判。",
+            "action": "保原已存在的服装节点。",
+            "evidence": [
+              "ref-drawing-study-02-garment-parts",
+              "top",
+              "bottom"
+            ],
+            "deductions": []
+          },
+          "ref-drawing-study-03-dressing-sequence": {
+            "id": "ref-drawing-study-03-dressing-sequence",
+            "label": "逐层叠穿",
+            "group": "studyLayers",
+            "source": "ai-reference/claude/drawing-study/03-dressing-sequence.png",
+            "weight": 18,
+            "status": "scored",
+            "score": 100,
+            "observation": "实际卸上/下装可追内裙在后、橙黑层在中、白罩在前及披肩盖袖根；合绘分件允许用边界判层。",
+            "action": "保当前压层，不把步骤图中性姿态当正式动作。",
+            "evidence": [
+              "ref-drawing-study-03-dressing-sequence",
+              "clothing-fit"
+            ],
+            "deductions": []
+          },
+          "ref-drawing-study-04-accessories": {
+            "id": "ref-drawing-study-04-accessories",
+            "label": "配饰细节",
+            "group": "studyAccessories",
+            "source": "ai-reference/claude/drawing-study/04-accessories.png",
+            "weight": 15,
+            "status": "scored",
+            "score": 96,
+            "observation": "书、四钮、短链、绶穗、花结和短靴可定位；放射花尖瓣层次较弱，局部扣分。",
+            "action": "依cl26-design-flowers修三处花瓣；不更改未知背夹。",
+            "evidence": [
+              "ref-drawing-study-04-accessories",
+              "head",
+              "lower"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-design-flowers",
+                "points": 4
+              }
+            ]
+          },
+          "ref-standard": {
+            "id": "ref-standard",
+            "label": "标准立绘",
+            "group": "portrait",
+            "source": "ai-reference/claude/standard.jpg",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "本轮标准姿态保留持书/垂手、橙黑象牙配色与长裙主体；发组/花形差距归最直接分解项，避免重扣。",
+            "action": "保标准版身份与原姿，先按两个已列设计问题返修。",
+            "evidence": [
+              "ref-standard",
+              "overall"
+            ],
+            "deductions": []
+          },
+          "ref-variants-comfyui-a-pose": {
+            "id": "ref-variants-comfyui-a-pose",
+            "label": "补充设定参考 · variants/comfyui/a-pose.png",
+            "group": "supplemental",
+            "source": "ai-reference/claude/variants/comfyui/a-pose.png",
+            "weight": 0,
+            "status": "scored",
+            "score": 20,
+            "observation": "异版比较仅按当前可见对应程度给分；造型/动作版本不同，非标准版返修扣分。",
+            "action": "不把异版建议混入本标准版。",
+            "evidence": [
+              "ref-variants-comfyui-a-pose"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-alt-iants-comfyui-a-pose",
+                "points": 80
+              }
+            ]
+          },
+          "ref-variants-comfyui-body-standard": {
+            "id": "ref-variants-comfyui-body-standard",
+            "label": "补充设定参考 · variants/comfyui/body-standard.png",
+            "group": "supplemental",
+            "source": "ai-reference/claude/variants/comfyui/body-standard.png",
+            "weight": 0,
+            "status": "scored",
+            "score": 40,
+            "observation": "异版比较仅按当前可见对应程度给分；造型/动作版本不同，非标准版返修扣分。",
+            "action": "不把异版建议混入本标准版。",
+            "evidence": [
+              "ref-variants-comfyui-body-standard"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-alt-omfyui-body-standard",
+                "points": 60
+              }
+            ]
+          },
+          "ref-variants-comfyui-standard": {
+            "id": "ref-variants-comfyui-standard",
+            "label": "补充设定参考 · variants/comfyui/standard.jpg",
+            "group": "supplemental",
+            "source": "ai-reference/claude/variants/comfyui/standard.jpg",
+            "weight": 0,
+            "status": "scored",
+            "score": 20,
+            "observation": "异版比较仅按当前可见对应程度给分；造型/动作版本不同，非标准版返修扣分。",
+            "action": "不把异版建议混入本标准版。",
+            "evidence": [
+              "ref-variants-comfyui-standard"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-alt-nts-comfyui-standard",
+                "points": 80
+              }
+            ]
+          }
+        }
+      },
+      "style": {
+        "arithmetic": 97.88,
+        "total": 97.88,
+        "threshold": 95,
+        "cap": null,
+        "status": "passed",
+        "items": {
+          "overall": {
+            "id": "overall",
+            "label": "五套原生与全套",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "整套色相保留角色设定，原尺寸头身与面料区域可辨；具体局部差距分别记单件，不跨表重复扣。",
+            "action": "保全套阅读及同尺度比较。",
+            "evidence": [
+              "stage-1x",
+              "overall"
+            ],
+            "deductions": []
+          },
+          "hair": {
+            "id": "hair",
+            "label": "发型单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 90,
+            "observation": "原生宽中面/短内暗/离散细丝，与现稿多条连续并行亮丝有差距。",
+            "action": "依cl26-style-hair修整组回折与收笔。",
+            "evidence": [
+              "hair",
+              "head"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-style-hair",
+                "points": 10
+              }
+            ]
+          },
+          "top": {
+            "id": "top",
+            "label": "上装单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 96,
+            "observation": "象牙布与黑腰材料可分，但画右蓬袖几块三角折面偏硬。",
+            "action": "保袖量，缩短收口暗片。",
+            "evidence": [
+              "top",
+              "elbow"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-style-sleeve",
+                "points": 4
+              }
+            ]
+          },
+          "bottom": {
+            "id": "bottom",
+            "label": "下装单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 94,
+            "observation": "内外布色面有区分，白长褶和罩片亮带仍偏连续同向。",
+            "action": "分宽主褶与错长短谷。",
+            "evidence": [
+              "bottom",
+              "lower"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-style-skirt",
+                "points": 6
+              }
+            ]
+          },
+          "head": {
+            "id": "head",
+            "label": "头",
+            "weight": 8,
+            "status": "scored",
+            "score": 100,
+            "observation": "眼睑、鼻影和闭口各有深浅级次，未把身份小闭口强改原生笑唇；发丝问题只在发型计。",
+            "action": "保眼白、短鼻影与低反差口线。",
+            "evidence": [
+              "head",
+              "avatar-features"
+            ],
+            "deductions": []
+          },
+          "shoulder": {
+            "id": "shoulder",
+            "label": "肩",
+            "weight": 7,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右按同位实际局部分别核对，取较低侧。",
+            "action": "保材质边的区别。；保只属于前片的遮边。",
+            "evidence": [
+              "shoulder"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "书侧披肩的硬滚边与后方软袖面有分界，后发线遇书停止。",
+                "action": "保材质边的区别。",
+                "evidence": [
+                  "shoulder"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "披片下缘窄厚面可辨，袖根接触暗未围肩一整圈。",
+                "action": "保只属于前片的遮边。",
+                "evidence": [
+                  "shoulder"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "neck": {
+            "id": "neck",
+            "label": "颈",
+            "weight": 6,
+            "status": "scored",
+            "score": 100,
+            "observation": "高领浅褶与颈肤面可分，领内暗短，未把颈周描黑圈；素体胸上条纹另在body/surface计。",
+            "action": "保高领短内影。",
+            "evidence": [
+              "neck"
+            ],
+            "deductions": []
+          },
+          "elbow": {
+            "id": "elbow",
+            "label": "肘",
+            "weight": 7,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右按同位实际局部分别核对，取较低侧。",
+            "action": "保可见段的短折。；保套面与肘口界线。",
+            "evidence": [
+              "elbow"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "弯臂处可见布边在书后止，不透画袖线。",
+                "action": "保可见段的短折。",
+                "evidence": [
+                  "elbow"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "前臂套和蓬袖分别有面，蓬袖硬折问题已归top不再扣。",
+                "action": "保套面与肘口界线。",
+                "evidence": [
+                  "elbow"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "wrist": {
+            "id": "wrist",
+            "label": "手腕",
+            "weight": 8,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右按同位实际局部分别核对，取较低侧。",
+            "action": "保掌面与硬封材质差异。；保短指缝和袖唇。",
+            "evidence": [
+              "wrist"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "持书指群以较细肤线分开，书硬边在指前压处截断。",
+                "action": "保掌面与硬封材质差异。",
+                "evidence": [
+                  "wrist"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "垂手肤线不与白袖褶混成暗团，缝线止于布面。",
+                "action": "保短指缝和袖唇。",
+                "evidence": [
+                  "wrist"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "ankle": {
+            "id": "ankle",
+            "label": "脚踝",
+            "weight": 6,
+            "status": "scored",
+            "score": 98,
+            "observation": "左右按同位实际局部分别核对，取较低侧。",
+            "action": "依cl26-style-boots补短体面反光。；保少量真实露段。",
+            "evidence": [
+              "ankle"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 98,
+                "observation": "近靴的宽浅脚背转面不足，鞋带两侧缺短亮。",
+                "action": "依cl26-style-boots补短体面反光。",
+                "evidence": [
+                  "ankle"
+                ],
+                "deductions": [
+                  {
+                    "finding": "cl26-style-boots",
+                    "points": 2
+                  }
+                ]
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "远靴被遮部分不虚构全套高光，露跟和底面仍可辨。",
+                "action": "保少量真实露段。",
+                "evidence": [
+                  "ankle"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "upper": {
+            "id": "upper",
+            "label": "上半身",
+            "weight": 9,
+            "status": "scored",
+            "score": 100,
+            "observation": "金链硬点、书封窄边与布衣大面有不同处理；袖和发的问题归各自单件。",
+            "action": "保金属/硬封/软布分工。",
+            "evidence": [
+              "upper"
+            ],
+            "deductions": []
+          },
+          "lower": {
+            "id": "lower",
+            "label": "下半身",
+            "weight": 9,
+            "status": "scored",
+            "score": 100,
+            "observation": "橙片、黑片和白布的固有色阶分开，绣枝依附布面；长褶问题只记bottom。",
+            "action": "保边纹随所属片终止。",
+            "evidence": [
+              "lower"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "body": {
+        "arithmetic": 99.6,
+        "total": 99.6,
+        "threshold": 95,
+        "cap": null,
+        "status": "passed",
+        "items": {
+          "proportion": {
+            "id": "proportion",
+            "label": "原生比例与几何体面",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "默认原生与N2/N3的头宽、躯干和腿长比例可对应；本体未用长裙厚度冒充身体宽度。",
+            "action": "保原生头身标尺。",
+            "evidence": [
+              "structure",
+              "anatomy-parts"
+            ],
+            "deductions": []
+          },
+          "joints": {
+            "id": "joints",
+            "label": "双侧关节与肢段连续",
+            "weight": 25,
+            "status": "scored",
+            "score": 100,
+            "observation": "分层中颈接躯干、左右肩臂/腕掌和髋膝踝均能连续追踪，未见重复肢段。",
+            "action": "保双手独立与前后腿分件。",
+            "evidence": [
+              "structure",
+              "anatomy-parts",
+              "wrist"
+            ],
+            "deductions": []
+          },
+          "support": {
+            "id": "support",
+            "label": "重心、动作自然度与接触",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "交错腿前足落地、后足斜撑可成立；持书掌在封前且有接触，不是悬空道具。",
+            "action": "保支撑足与持书接触。",
+            "evidence": [
+              "structure",
+              "wrist",
+              "ankle"
+            ],
+            "deductions": []
+          },
+          "surface": {
+            "id": "surface",
+            "label": "原生轮廓、线条和肤面",
+            "weight": 20,
+            "status": "scored",
+            "score": 98,
+            "observation": "轮廓与肤面总体连贯，胸上并列亮条切碎面，按cl26-body-surface局部计。",
+            "action": "合并胸上浅条，保身体轮廓。",
+            "evidence": [
+              "structure",
+              "anatomy-parts"
+            ],
+            "deductions": [
+              {
+                "finding": "cl26-body-surface",
+                "points": 2
+              }
+            ]
+          },
+          "pose": {
+            "id": "pose",
+            "label": "标准立绘姿态还原",
+            "weight": 15,
+            "status": "scored",
+            "score": 100,
+            "observation": "头轻侧、弯臂持书、垂手和交错足保留；木偶不能要求回到中性站姿。",
+            "action": "保当前自然动作。",
+            "evidence": [
+              "ref-body-standard",
+              "structure"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "clothed": {
+        "arithmetic": 100,
+        "total": 100,
+        "threshold": 95,
+        "cap": null,
+        "status": "passed",
+        "items": {
+          "proportion": {
+            "id": "proportion",
+            "label": "轮廓、比例与几何体面",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "衣身收向腰封，裙根与骨盆位置相接，袖量围绕实际臂轴；未以错位衣片伪造新关节。",
+            "action": "保躯干/衣片注册。",
+            "evidence": [
+              "clothing-fit",
+              "upper",
+              "lower"
+            ],
+            "deductions": []
+          },
+          "joints": {
+            "id": "joints",
+            "label": "关节层次与转折",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "领颈、肩袖、肘套、腕口及裙后足在穿脱前后连续，手与书的先后清楚。",
+            "action": "保各肢段的真实遮边。",
+            "evidence": [
+              "clothing-fit",
+              "shoulder",
+              "elbow",
+              "wrist",
+              "ankle"
+            ],
+            "deductions": []
+          },
+          "support": {
+            "id": "support",
+            "label": "承重、重心与肢体接触",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "腰封承裙、花结收罩片，书由掌指压扶；裙摆不遮掉全部支撑足。",
+            "action": "保挂点与书掌接触。",
+            "evidence": [
+              "clothing-fit",
+              "wrist",
+              "lower"
+            ],
+            "deductions": []
+          },
+          "fabric": {
+            "id": "fabric",
+            "label": "衣物层叠、受力与褶向",
+            "weight": 25,
+            "status": "scored",
+            "score": 100,
+            "observation": "内外层厚度和转折在实装中可读，未证实违背承重的漂浮裁片；窄长明暗节奏只归画风单件，不重复扣结构分。",
+            "action": "保已成立层序，按画风意见调整表面。",
+            "evidence": [
+              "clothing-fit",
+              "top",
+              "bottom"
+            ],
+            "deductions": []
+          },
+          "light": {
+            "id": "light",
+            "label": "轮廓收笔、明暗与材质转面",
+            "weight": 15,
+            "status": "scored",
+            "score": 100,
+            "observation": "布料、书封、金属和肤面仍各有明暗组织；已列的具体材质问题在style，不再机械跨域复制扣分。",
+            "action": "保持表面修整不破坏受力边界。",
+            "evidence": [
+              "top",
+              "bottom",
+              "upper",
+              "lower"
+            ],
+            "deductions": []
+          }
+        }
+      }
+    },
+    "fidelity": 94,
+    "humanStructure": 99.6,
+    "checks": {
+      "nativeCalibration": {
+        "status": "complete",
+        "evidence": [
+          "stage-1x",
+          "overall"
+        ],
+        "observation": "固定N1–N5为已目视确认的正式组合，身体/上下装/鞋和头面有效，全员同顺序。",
+        "action": "保固定组，不复用旧预览。"
+      },
+      "faceOnAI": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face"
+        ],
+        "observation": "角色侧原装→仅face换原生→复原，features锁定；额边/颊/颈未见双脸或漏缝。",
+        "action": "保分槽。"
+      },
+      "faceOnNative": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face"
+        ],
+        "observation": "N1原生侧换入同姿态角色face后脸颈可接，复原可见与首态一致。",
+        "action": "保N1躯干与发型。"
+      },
+      "expressionOnAI": {
+        "status": "complete",
+        "evidence": [
+          "avatar-features"
+        ],
+        "observation": "角色侧只换features后眼口确有变化，face外缘未随动，复原小闭口。",
+        "action": "保独立表情。"
+      },
+      "expressionOnNative": {
+        "status": "complete",
+        "evidence": [
+          "avatar-features"
+        ],
+        "observation": "N1侧只换features后呈角色眼口，原生发际/下颌保持，复原笑唇。",
+        "action": "保原生face。"
+      },
+      "restoration": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face",
+          "avatar-features"
+        ],
+        "observation": "两板两方向首末可见一致；另逐组比较plan内第0/2与3/5状态图层列表，face和features四组均逐项相同。",
+        "action": "继续用同层指纹及同位图复原。"
+      },
+      "layering": {
+        "status": "complete",
+        "evidence": [
+          "clothing-fit"
+        ],
+        "observation": "全套、卸/加上装、卸/加下装、卸饰件图齐；可见腕掌、裙腰和脚位连续。",
+        "action": "修发与花时不改变这些接口。"
+      },
+      "bodyComparators": {
+        "status": "complete",
+        "evidence": [
+          "structure",
+          "anatomy-parts",
+          "ref-body-standard"
+        ],
+        "observation": "默认素体校准躯干；N2/N3直立腿与N1/N4交叉腿提供下肢参照，抬臂投影和独立肢层可核上肢；服下未知体面不由衣外轮猜定。",
+        "action": "保持可见范围说明，修肤面时回原生同位。"
+      }
+    },
+    "components": [
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.1",
+        "component": "头侧放射花",
+        "side": "画右头侧",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "放射花已在发前，短宽瓣层次仍弱。",
+        "action": "按花形问题修尖瓣。",
+        "finding": "cl26-design-flowers"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.2",
+        "component": "头侧黑蝴蝶结",
+        "side": "画右头侧",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "黑结在花与白带后可辨，未另加未知背夹。",
+        "action": "保双翼可见段。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.3",
+        "component": "头侧白垂带",
+        "side": "画右耳后",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "白垂带与金穗的轮廓分离，长短不齐。",
+        "action": "保带根藏花后。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.4",
+        "component": "头侧金链流苏",
+        "side": "画右头侧",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "金链在白带前落到穗帽，链与穗为两团。",
+        "action": "保花根挂点。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.5",
+        "component": "细耳坠",
+        "side": "画右耳侧",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "短耳坠由耳侧可见缝露出，未与长头穗共根。",
+        "action": "只保已见段，不补隐藏耳饰。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.6",
+        "component": "胸前放射花扣",
+        "side": "胸前",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "胸花压黑领巾上端，与白高领有明度边。",
+        "action": "保胸花小于头花的阅读关系。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7",
+        "component": "腰部金钮",
+        "side": "腰前双侧",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "四枚金钮可分别定位，链未穿钮面。",
+        "action": "保钮实环空。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7.1",
+        "component": "画面左上钮",
+        "side": "画左上",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "书侧只露小金钮线索，书封未被钮线贯穿。",
+        "action": "保书遮住的部分。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7.2",
+        "component": "画面右上钮",
+        "side": "画右上",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "上钮与橙发分开，点光留在钮面。",
+        "action": "保单点高光。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7.3",
+        "component": "画面左下钮",
+        "side": "画左下",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "下钮和链弧为两个层级。",
+        "action": "保链挂钮旁的关系。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.7.4",
+        "component": "画面右下钮",
+        "side": "画右下",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "钮、侧环及绶根可分实面与空孔。",
+        "action": "保短接触暗。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.8",
+        "component": "腰间短链与侧挂圈",
+        "side": "腰前至画右",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "短链成弧跨黑腰，侧环接垂绶。",
+        "action": "保弧形和挂点。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.9",
+        "component": "腰侧橙黑垂绶与穗",
+        "side": "画右腰",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "橙黑带错长，米金穗位于它们之前。",
+        "action": "保不同终点。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.10",
+        "component": "裙侧两处花结",
+        "side": "双侧裙节点",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "两节点均有橙花黑结，花形仍偏扁团。",
+        "action": "按已列花形根因修，不另扣两次。",
+        "finding": "cl26-design-flowers"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.10.1",
+        "component": "画面左罩片花结",
+        "side": "画左裙节点",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "花结收拢白罩片，短宽瓣仍弱。",
+        "action": "保左节点，只修瓣面。",
+        "finding": "cl26-design-flowers"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.10.2",
+        "component": "画面右罩片花结",
+        "side": "画右裙节点",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "手指与花结不粘连，瓣形问题同前。",
+        "action": "保手前后边，只修花形。",
+        "finding": "cl26-design-flowers"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.11",
+        "component": "披肩与裙边细花纹",
+        "side": "披肩及裙边",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "肩日芒、黑片日纹和白裙枝叶仍有识别节奏；不要求复制细纹次数。",
+        "action": "保纹样依附各自布面。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/accessories.md",
+        "section": "4.12",
+        "component": "棕色硬封书",
+        "side": "画左持物",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ],
+        "observation": "硬封书有脊厚、窄角纹与放射封图，指在封前。",
+        "action": "保封线遇指断开。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.1",
+        "component": "脸底与下颌",
+        "side": "头面",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "鹅蛋脸在发框内，下颏与高领分开。",
+        "action": "保颊/颏边。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.2",
+        "component": "眉毛",
+        "side": "双眉",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "细眉从刘海下露可见段，未透过发片补全。",
+        "action": "保遮挡。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.3",
+        "component": "双眼与睫线",
+        "side": "双眼",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "两眼有同一视线，瞳/睑和眼白可分；不因明暗饱和差扣设定色。",
+        "action": "保眼睑与眼白。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.3.1",
+        "component": "画面左眼",
+        "side": "画左眼",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "上睑在刘海边下止，眼白仍有亮隙。",
+        "action": "保发遮上缘。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.3.2",
+        "component": "画面右眼",
+        "side": "画右眼",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "远侧眼未被鬓发全部吞掉，眉睑间有肤面。",
+        "action": "保近远眼差。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.4",
+        "component": "鼻与颊光",
+        "side": "鼻颊",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "短鼻影与浅颊面存在，未画黑鼻框。",
+        "action": "保短弱鼻线。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.5",
+        "component": "嘴部",
+        "side": "嘴",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "小闭口为短缝，没有补齿。",
+        "action": "保标准表情。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.6",
+        "component": "耳与耳侧肤面",
+        "side": "画右耳/画左被遮",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "耳轮只露在鬓发后，隐藏左耳未强补。",
+        "action": "保合理遮挡。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.7",
+        "component": "颈部",
+        "side": "颈",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "颈根被高褶领覆盖但颏颈连通。",
+        "action": "保真实连接。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.8",
+        "component": "顶部主发帽",
+        "side": "发顶",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "分缝与圆颅可辨，纹理连续性归发型画风问题。",
+        "action": "保顶轮廓，按cl26-style-hair修表面。",
+        "finding": "cl26-style-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.9",
+        "component": "中央刘海组",
+        "side": "额前",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "偏分尖刘海仍分片，窄亮纹偏密。",
+        "action": "保主片根，减重复长亮线。",
+        "finding": "cl26-style-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.10",
+        "component": "左右框脸鬓束",
+        "side": "双侧颊旁",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "长鬓束到胸前，书边后线停止；细丝仍偏连续。",
+        "action": "保脸窗与书遮边，修亮线。",
+        "finding": "cl26-style-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.11",
+        "component": "细辫与贴身细束",
+        "side": "耳侧至胸",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "窄贴身束仍读作发，未变金属圆链。",
+        "action": "保少量束内交错线，不补未证编法。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.12",
+        "component": "后发主体",
+        "side": "双侧后发",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "裙外大展组容量明显收成纵束。",
+        "action": "先补主组再修纹理。",
+        "finding": "cl26-design-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.13",
+        "component": "外侧回卷与散发",
+        "side": "双侧裙外",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "保留小孔但原大横向回环组不足。",
+        "action": "补宽主环与不对称负形。",
+        "finding": "cl26-design-hair"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.14",
+        "component": "持书手",
+        "side": "画左手",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "指群斜压书封，掌/腕可连续追到袖。",
+        "action": "保书线在指下断。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/face-hair.md",
+        "section": "2.15",
+        "component": "垂落手",
+        "side": "画右手",
+        "status": "fits",
+        "evidence": [
+          "head",
+          "hair",
+          "wrist",
+          "ref-standard"
+        ],
+        "observation": "垂指在裙前少量张开，未变抓拳。",
+        "action": "保短指缝和腕根。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.1",
+        "component": "高立褶领",
+        "side": "颈周",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "象牙高褶领围颈，短谷未变整圈黑栅。",
+        "action": "保胸花遮领前。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.2",
+        "component": "胸前层叠荷叶",
+        "side": "胸前",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "纵白荷叶从领巾后露，层下缘未全连成黑线。",
+        "action": "保各层下缘。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.3",
+        "component": "黑色胸前领带",
+        "side": "胸前",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "黑短领巾与黑腰封分成两块。",
+        "action": "保窄金沿不全周过亮。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.4",
+        "component": "衬衣躯干",
+        "side": "躯干",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "白衬衣收入黑腰，腰上浅褶不穿进腰面。",
+        "action": "保衣腰边界。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.5",
+        "component": "小肩披与下翻边",
+        "side": "双肩",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "披肩盖袖根，花在前中，书侧合理被遮。",
+        "action": "保独立翻边。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.6",
+        "component": "蓬松上袖",
+        "side": "画右上袖/画左被书遮",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "蓬量成立，画右几块明暗三角仍偏硬。",
+        "action": "保外形，修短转折。",
+        "finding": "cl26-style-sleeve"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.7",
+        "component": "束紧前臂袖套",
+        "side": "前臂双侧",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "白套贴臂并向腕略张，没有变宽护甲。",
+        "action": "保臂轴。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.8",
+        "component": "袖侧交叉系带",
+        "side": "双侧袖套",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "交叉绳在袖面孔间，未延到背景。",
+        "action": "保孔列止于遮挡。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.8.1",
+        "component": "画面右前臂长系带",
+        "side": "画右前臂",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "长系带在套面内交叉并到腕前停止。",
+        "action": "保绳终止在孔。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.8.2",
+        "component": "画面左持书侧系带与腕结",
+        "side": "画左书侧",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "短腕结与露绳在书后/腕旁，只显示可见段。",
+        "action": "不补隐藏整条系带。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.9",
+        "component": "白色腕荷叶",
+        "side": "双腕",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "白口后缘与肤腕分开，未切断腕根。",
+        "action": "保前后袖唇。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.10",
+        "component": "黑色束腰",
+        "side": "腰",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "黑腰封连白衣和裙根，四钮与侧收可辨。",
+        "action": "保束腰轮廓。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.11",
+        "component": "象牙白长内裙",
+        "side": "中央白裙",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "亮主面存在，长窄褶面节奏仍齐。",
+        "action": "按白裙画风问题错长收笔。",
+        "finding": "cl26-style-skirt"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.12",
+        "component": "白色外罩裙片",
+        "side": "双侧白罩",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "罩片压橙黑层，翻口存在；亮带较连续。",
+        "action": "保层位，缩短返光。",
+        "finding": "cl26-style-skirt"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.13",
+        "component": "橙色长拼片",
+        "side": "画右中",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "橙长片独立可追，金边随折返改变方向。",
+        "action": "保橙片和黑片分离。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.14",
+        "component": "黑色下裙拼片",
+        "side": "裙双侧黑片",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "黑面有面积衬白橙，日芒纹不铺满整片。",
+        "action": "保低对比褶。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.15",
+        "component": "裙底荷叶",
+        "side": "裙底",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "乳白底褶连续，未挖透明孔。",
+        "action": "保上根藏在外片后。"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.16",
+        "component": "白色系带短靴",
+        "side": "双靴",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "方跟、系带和鞋底在近远脚可分，近靴脚背略平。",
+        "action": "按鞋面画风问题修短亮面。",
+        "finding": "cl26-style-boots"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.16.1",
+        "component": "近侧可见白靴",
+        "side": "画左近靴",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "近鞋支撑成立，宽浅面缺短脚背转折。",
+        "action": "保鞋型补短反光。",
+        "finding": "cl26-style-boots"
+      },
+      {
+        "source": "ai-reference/claude/fashion-design/garments.md",
+        "section": "3.16.2",
+        "component": "远侧被遮白靴",
+        "side": "画右远靴",
+        "status": "fits",
+        "evidence": [
+          "top",
+          "bottom",
+          "clothing-fit",
+          "ref-drawing-study-02-garment-parts"
+        ],
+        "observation": "远靴露跟及部分鞋面，在近靴后中止。",
+        "action": "不补被遮完整鞋头。"
+      }
+    ],
+    "findings": [
+      {
+        "id": "cl26-design-hair",
+        "domain": "design",
+        "criterion": "ref-drawing-study-01-hair",
+        "component": "后发主体与大外展回环",
+        "location": "头后至双侧裙外缘；原图肩后到裙侧的大孔组",
+        "layer": "back-hair/front-hair",
+        "side": "双侧，画右尤显",
+        "source": "standard.jpg；01-hair 第05/06格；face-hair 2.12/2.13",
+        "observation": "原作后发从肩后向两侧展开，裙外有多枚长回环；实装大部分容量集中为胸前两条纵卷，裙外大横向回环组明显收并，改变这一主发组的轮廓。保留橙长发和小孔不能替代原大组。",
+        "action": "先在后发层补回肩后到裙侧的宽主束与不对称大孔，再用前发盖其根；保留本轮已经成立的内谷色面，不继续加密细丝。",
+        "regression": "1×全套能直接读到身体后向外展的长环；4×每孔连通，遇袖/书的后线正确中断。",
+        "evidence": [
+          "ref-standard",
+          "ref-drawing-study-01-hair",
+          "hair",
+          "overall"
+        ]
+      },
+      {
+        "id": "cl26-design-flowers",
+        "domain": "design",
+        "criterion": "ref-drawing-study-04-accessories",
+        "component": "头花及裙侧花结的放射瓣",
+        "location": "头侧花与左右罩片节点",
+        "layer": "headwear/bottom",
+        "side": "三处可见节点",
+        "source": "standard.jpg 可见放射花；accessories 4.1/4.10",
+        "observation": "现稿花瓣多为较短宽的楔瓣，放射尖瓣的长短层次较原作弱；裙侧花结尤其接近同一扁平团。身份花仍存在，按局部形制简化计，不认定整件缺失。",
+        "action": "保花根和黑结层位，用前后错开的长短尖瓣恢复放射外形；两裙结按各自透视分别变形。",
+        "regression": "正常尺寸三处均有放射轮廓，放大可见前瓣压后瓣而非一圈等长片。",
+        "evidence": [
+          "head",
+          "lower",
+          "ref-drawing-study-04-accessories"
+        ]
+      },
+      {
+        "id": "cl26-integration-hair",
+        "domain": "integration",
+        "criterion": "hair",
+        "component": "发束密度在原尺寸的融合",
+        "location": "发顶至两鬓及胸前卷束",
+        "layer": "front-hair/back-hair",
+        "side": "双侧",
+        "source": "同轮N4 front-hair-10/back-hair-10；实际原生1014731-482",
+        "observation": "1×两鬓和胸前密集的窄亮纹汇成连续亮团，主暗孔与主束的疏密比N4更难区分。此处只评并排时的阅读层级，外展造型已在设计域另记。",
+        "action": "先压掉相邻的重复长亮丝，保主面与少量短亮脊；留孔与轮廓不动。",
+        "regression": "同一stage-1x旁看时主束、暗孔和少量细丝有阅读先后，非一片等密亮纹。",
+        "evidence": [
+          "stage-1x",
+          "hair",
+          "head"
+        ]
+      },
+      {
+        "id": "cl26-style-hair",
+        "domain": "style",
+        "criterion": "hair",
+        "component": "卷束线色与亮带收笔",
+        "location": "两侧长卷及额后细束",
+        "layer": "front-hair/back-hair",
+        "side": "双侧",
+        "source": "N4卷发；1014731-482、1014731-402 实际PNG，原舞台同尺度",
+        "observation": "现稿多条细亮线沿大段卷弧连续并行，束内中间面和短暗芯层次不足；原生卷束以较宽中间面、短内暗和不同长度末丝分开。新增内谷有改善，仍未遍及整组。",
+        "action": "按卷的外腹、内谷、翻梢分面，在回折处终止高光，少量细丝从真实分叉出发，不用等长排线铺满。",
+        "regression": "1×卷体先读作有厚度的主束；4×亮带在回折停，内谷不被贯长白丝划穿。",
+        "evidence": [
+          "hair",
+          "head",
+          "revision"
+        ]
+      },
+      {
+        "id": "cl26-style-sleeve",
+        "domain": "style",
+        "criterion": "top",
+        "component": "象牙上袖的硬三角明暗",
+        "location": "画右肩下至肘口",
+        "layer": "top",
+        "side": "画右",
+        "source": "1043298-421 浅衣袖实际PNG；N1/N2/N4的衣片转面；garments 3.6",
+        "observation": "蓬袖内几处深浅三角的边缘锐而齐，亮片更像连续硬折；同材浅衣的主袖面与较短接触影分工更软，当前肘处转折仍偏硬。",
+        "action": "保袖外轮和肘口受力点，把完整长尖亮面缩为较宽主面和短接触影，尖角在离体处早停。",
+        "regression": "袖保持原蓬量，正常尺寸不被多块硬三角切碎，放大暗面只在收束处加深。",
+        "evidence": [
+          "top",
+          "elbow",
+          "shoulder"
+        ]
+      },
+      {
+        "id": "cl26-style-skirt",
+        "domain": "style",
+        "criterion": "bottom",
+        "component": "长白裙与翻罩片的褶面节奏",
+        "location": "腰下中央白面及两侧翻罩面",
+        "layer": "bottom",
+        "side": "双侧",
+        "source": "1017290-421 白长裙实际PNG；N2 bottom4/N3 bottom2；garments 3.11/3.12",
+        "observation": "现稿中央若干窄长浅暗条几乎同向延到底边，罩片高光也较连续；原生白长裙的宽主面、长短谷和接地短折更分明。纹饰识别与层序不在此重复扣。",
+        "action": "先保中央大亮面，按腰挂点分出少数宽主褶；小谷在下摆前错长停止，罩片翻口另留短反面。",
+        "regression": "1×读到几组有疏密的布量；4×长褶不一齐贯穿底褶，翻面有自己的终点。",
+        "evidence": [
+          "bottom",
+          "lower",
+          "clothing-fit"
+        ]
+      },
+      {
+        "id": "cl26-style-boots",
+        "domain": "style",
+        "criterion": "ankle",
+        "component": "白靴脚背的材质转面",
+        "location": "近侧露出的鞋头与脚背",
+        "layer": "shoes",
+        "side": "画左近靴",
+        "source": "N2 shoes12 白鞋；N5 shoes15 靴面；garments 3.16.1",
+        "observation": "近靴鞋头至脚背的大浅面较整，鞋带两侧缺少短转折反光，较同轮白鞋/靴面显得平；鞋底、方跟和鞋带位置成立。",
+        "action": "在鞋头到脚背的朝光侧添一段随体面变宽的短亮面，暗片止于鞋底与带孔，保原鞋型。",
+        "regression": "近靴脚背有连续体积且不把鞋带刷白；远靴仍只露合理部分。",
+        "evidence": [
+          "ankle",
+          "lower"
+        ]
+      },
+      {
+        "id": "cl26-body-surface",
+        "domain": "body",
+        "criterion": "surface",
+        "component": "锁骨与胸上浅面",
+        "location": "独立素体颈根至两侧锁骨",
+        "layer": "body/anatomy torso/neck",
+        "side": "双侧",
+        "source": "默认原生与N2/N3躯干；structure/anatomy-parts",
+        "observation": "颈根下数段近水平细亮浅带并列，胸廓转面被切成几条短条；默认原生的颈肩明面更连续。未见断肢或反折，此项只扣肤面过渡。",
+        "action": "保颈肩轮廓及姿态，合并胸上平行亮条为一块随锁骨弧转的浅面，暗仅留颈根侧。",
+        "regression": "独立体1×颈到胸不呈平行条纹，放大有连贯的肩胸面而无新增断线。",
+        "evidence": [
+          "structure",
+          "anatomy-parts",
+          "neck"
+        ]
+      },
+      {
+        "id": "cl26-alt-iants-comfyui-a-pose",
+        "domain": "design",
+        "criterion": "ref-variants-comfyui-a-pose",
+        "component": "ComfyUI异版对照（零权重）",
+        "location": "异版全图与本轮标准版",
+        "layer": "版本边界",
+        "side": "全体",
+        "source": "当前异版参考 ai-reference/claude/variants/comfyui/a-pose.png",
+        "observation": "异版紫绿发、角翼尾和工装/线圈与本标准版橙发长裙/书不同；本轮没有按异版制作。",
+        "action": "仅登记异版比较，不向标准版加角翼、工装或改成横抱线圈；若未来另做异版须另冻资料。",
+        "regression": "本轮标准版保持；该项零权重，不影响五域总分。",
+        "evidence": [
+          "ref-variants-comfyui-a-pose"
+        ]
+      },
+      {
+        "id": "cl26-alt-omfyui-body-standard",
+        "domain": "design",
+        "criterion": "ref-variants-comfyui-body-standard",
+        "component": "ComfyUI异版对照（零权重）",
+        "location": "异版全图与本轮标准版",
+        "layer": "版本边界",
+        "side": "全体",
+        "source": "当前异版参考 ai-reference/claude/variants/comfyui/body-standard.png",
+        "observation": "异版木偶双臂横抱且宽站，本轮持书/垂手与交错足不同；不作为本标准版动作错误。",
+        "action": "仅登记异版比较，不向标准版加角翼、工装或改成横抱线圈；若未来另做异版须另冻资料。",
+        "regression": "本轮标准版保持；该项零权重，不影响五域总分。",
+        "evidence": [
+          "ref-variants-comfyui-body-standard"
+        ]
+      },
+      {
+        "id": "cl26-alt-nts-comfyui-standard",
+        "domain": "design",
+        "criterion": "ref-variants-comfyui-standard",
+        "component": "ComfyUI异版对照（零权重）",
+        "location": "异版全图与本轮标准版",
+        "layer": "版本边界",
+        "side": "全体",
+        "source": "当前异版参考 ai-reference/claude/variants/comfyui/standard.jpg",
+        "observation": "异版紫绿发、角翼尾和工装/线圈与本标准版橙发长裙/书不同；本轮没有按异版制作。",
+        "action": "仅登记异版比较，不向标准版加角翼、工装或改成横抱线圈；若未来另做异版须另冻资料。",
+        "regression": "本轮标准版保持；该项零权重，不影响五域总分。",
+        "evidence": [
+          "ref-variants-comfyui-standard"
+        ]
+      }
+    ],
+    "verdict": "needs_repair"
+  }
+}

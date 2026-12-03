@@ -1,0 +1,535 @@
+{
+  "schema": "fashion-regional-review-v1",
+  "rulesVersion": "2026-12-02-regional-v1",
+  "round": 85,
+  "role": "glm",
+  "inputHash": "1b440e244f34bc09edf3506215526ae523f245889b3dd830bb2024e0dc69f539",
+  "seed": "36f2789f21da0b08659ec224e3a5de990aa6622bf7407302",
+  "planSha256": "b450ff5907b6407f3acac44846d2473c77e7d9fa2022875ce36169f6cabe28ee",
+  "sampleSha256": "0a187bbeaccaa163acf21c92f8062de651962a95cf825121261245b6082ec348",
+  "evidenceSha256": "328eff0eeef09e1776cbe28a9e8dd0ca0488227648a48c230ab8d9a40df49c6c",
+  "status": "signed",
+  "judge": "/root/fashion_judge",
+  "signedAt": "2026-12-02T05:26:01.935Z",
+  "capturer": "/root",
+  "reviewedBoards": [
+    {
+      "id": "overall",
+      "sha256": "f7ffe186317168911e19d0ba0436dca9cbecee174ee54fc9c9a1e19b036105ee"
+    },
+    {
+      "id": "hair",
+      "sha256": "b7e6cdec89ebac81ef51dc362be3dcffd18b06e285f90051572884b806ed2517"
+    },
+    {
+      "id": "top",
+      "sha256": "8ab80ec9dd45e567215f1683125027e0b75cf1acff8535cb21b1c1d02c8324bc"
+    },
+    {
+      "id": "bottom",
+      "sha256": "417644c80d98210d69edee4f8687329f54df240bb2fd99ea177a4e651d7fe1dc"
+    },
+    {
+      "id": "head",
+      "sha256": "335aae129d11e1dc759aa8b36d525ad14768e8dec11a7273109a53545c37007a"
+    },
+    {
+      "id": "shoulder",
+      "sha256": "7c21c460710983b0bf11f7356e82f92e708885c08f18e88bccaf579ffcba3eb3"
+    },
+    {
+      "id": "neck",
+      "sha256": "d660d9d0603ba3e4cd776274352b08d4b29fa19e9b8e61f5ebe7d6653eb0c6e8"
+    },
+    {
+      "id": "elbow",
+      "sha256": "920995503dd93846b2a2ca41feb32e945801d0f05047626cbc80b3caa6b7cf0f"
+    },
+    {
+      "id": "wrist",
+      "sha256": "af18b6af49011986aab36a052b5fa49a1159915e4ec90cc42cf4852a99d56b06"
+    },
+    {
+      "id": "ankle",
+      "sha256": "42002f473603f9adc19c42edd785f2b0d43a06840a738f6e97b74568915010dd"
+    },
+    {
+      "id": "upper",
+      "sha256": "ecbd584cbe732b17d878b10fbb2c3147eaf2a368466c5d8d49241b569d67f4d7"
+    },
+    {
+      "id": "lower",
+      "sha256": "65eec912d2b58a80d02c71e0d094faa545882e6f40dec190f1f380ba1fa3d005"
+    },
+    {
+      "id": "ref-a-pose",
+      "sha256": "c3ec89e5f866acbae6d92bac9c2b61d72ffa06b53fe60202387e4a4f938f2b22"
+    },
+    {
+      "id": "ref-body-standard",
+      "sha256": "4242216df091a2c0b80bfe1a78cec79d55872f2fe299d8c46b41cccceeb92742"
+    },
+    {
+      "id": "ref-drawing-study-01-hair",
+      "sha256": "88cf53b667747f7b1a3a1e0d20e331b4626bc213aa185b75ad6f993241e9cea2"
+    },
+    {
+      "id": "ref-drawing-study-02-garment-parts",
+      "sha256": "3df0bfe1b1cfcea51e58287b181cf1ca45cd09aa14629a721904613210117674"
+    },
+    {
+      "id": "ref-drawing-study-03-dressing-sequence",
+      "sha256": "4c8f2744c4d11052fc23cc52171a48ce6bf39d957a92e028863268a569031e36"
+    },
+    {
+      "id": "ref-drawing-study-04-accessories",
+      "sha256": "a80a052c4112d6369a3cfb041b3552e53570bf1a171c0530fe1c4c7fc0be5a33"
+    },
+    {
+      "id": "ref-standard",
+      "sha256": "cac6d322447102ae87ecc383c55fbb333c9013e9558b49e0f396f656f5924fa4"
+    },
+    {
+      "id": "structure",
+      "sha256": "b5e1b3c5a40cfc47d6282f0ea9892fdcb09efac32aecb609900b1a822123d34b"
+    },
+    {
+      "id": "anatomy-parts",
+      "sha256": "3b7432bb112860c226c97620f4827bea34a670e962aeb0187e2374ca17f99353"
+    },
+    {
+      "id": "revision",
+      "sha256": "7a5f88f5f5d0cca351cef6452856f12ba512db336f8f3d51f1b3547d074a4924"
+    }
+  ],
+  "reviewedReferences": [
+    {
+      "id": "ref-a-pose",
+      "source": "ai-reference/glm/a-pose.png",
+      "sha256": "00acc27d5b0215374318a9edab44578d956a43d46f98a8419d27a3f35eb27110"
+    },
+    {
+      "id": "ref-body-standard",
+      "source": "ai-reference/glm/body-standard.png",
+      "sha256": "f40662eb70ddd7443146dc2fdb268a30683a68529e1dba431cf399711752c2fa"
+    },
+    {
+      "id": "ref-drawing-study-01-hair",
+      "source": "ai-reference/glm/drawing-study/01-hair.png",
+      "sha256": "1548c1030423c71369d2573e2e07da34f0bd571001e75d66c539f529157aa670"
+    },
+    {
+      "id": "ref-drawing-study-02-garment-parts",
+      "source": "ai-reference/glm/drawing-study/02-garment-parts.png",
+      "sha256": "50c150e1fcd38611ca15f2ce23be895bdf5da62322e81579b3106cdad3faa21e"
+    },
+    {
+      "id": "ref-drawing-study-03-dressing-sequence",
+      "source": "ai-reference/glm/drawing-study/03-dressing-sequence.png",
+      "sha256": "92994828230f0ab5b2364045d4a9daf23f02041fd33191a6942c6d88e1fa53d5"
+    },
+    {
+      "id": "ref-drawing-study-04-accessories",
+      "source": "ai-reference/glm/drawing-study/04-accessories.png",
+      "sha256": "1922e541a4fd32c70e86388d8ed7a0711124f96e3e6f56ca58d1eb2740430f8d"
+    },
+    {
+      "id": "ref-standard",
+      "source": "ai-reference/glm/standard.jpg",
+      "sha256": "b15ddcb0cc9308087182da75e65e77b3ed14b8d20278b36f76e4712d2df965b8"
+    }
+  ],
+  "feedbackSha256": "f1fdfd7a1db2e9d8134a0d687815894792a157092f8f9d3a8fda3172705cf3cd",
+  "scores": {
+    "integration": {
+      "arithmetic": 97.96,
+      "total": 97.96,
+      "threshold": 98,
+      "cap": null,
+      "items": {
+        "overall": {
+          "label": "五套原生与本轮全套",
+          "weight": 10,
+          "boards": [
+            "overall"
+          ],
+          "score": 100,
+          "observation": "五新原生body1/4/5/6/7实阅，R25只改白侧披片，旧圆鼓回环改为斜垂宽面与尖返角；抱书、半睁闭口、单尾及既有衣层保持。",
+          "action": "保持当前原姿态与用户确认半睁眼/闭口，局部修后回五原生核。"
+        },
+        "hair": {
+          "label": "发型单件",
+          "weight": 10,
+          "boards": [
+            "hair"
+          ],
+          "score": 94,
+          "observation": "对native-back/front-hair-2、5、11，黑长发大暗面和细亮条较同向，末端分叉尖而回折面弱扣6。",
+          "action": "先画长发宽束转面/谷面，再加错长细丝，保留耳罩接口。"
+        },
+        "top": {
+          "label": "上装单件",
+          "weight": 10,
+          "boards": [
+            "top"
+          ],
+          "score": 95,
+          "observation": "对native-top-1、7，白胸袖的长硬尖亮面、领褶较等宽，软布体积变化不足扣5。",
+          "action": "胸前、袖垂面和压缩处分别给回光/短褶，领边保留薄翻面。"
+        },
+        "bottom": {
+          "label": "下装单件",
+          "weight": 10,
+          "boards": [
+            "bottom"
+          ],
+          "score": 96,
+          "observation": "对n1 bottom9、n2/n4 bottom2、n3 bottom3、n5 bottom5，R25白侧片有独立斜边/薄反面，鼓环感减弱；白前裙和深裙其余长尖槽与底褶过齐仍扣4。",
+          "action": "保留新侧片宽斜面与薄自由边；先细化前片宽窄垂褶和底缘局部短压褶。"
+        },
+        "head": {
+          "label": "头部",
+          "weight": 8,
+          "boards": [
+            "head"
+          ],
+          "score": 100,
+          "observation": "对native-face-15/4/2/5/3，眼罩/耳发脸边连续，用户确认困倦半睁与闭口已表现，不因表情不同扣。",
+          "action": "保持半睁眼和闭口，修发保留眼罩耳朵连接。"
+        },
+        "shoulder": {
+          "label": "肩部",
+          "weight": 7,
+          "boards": [
+            "shoulder"
+          ],
+          "score": 100,
+          "observation": "双肩由头发遮挡，人体分层与衣袖轮廓合看连续，书前臂不构成多肩。",
+          "action": "保持肩轴和发衣前后，别为露肩移走书。"
+        },
+        "neck": {
+          "label": "颈部",
+          "weight": 6,
+          "boards": [
+            "neck"
+          ],
+          "score": 100,
+          "observation": "下颌颈侧到白立领连续，颈扣饰在领前，未见断接。",
+          "action": "保持颈长与领口中轴，节点修复不压颈。"
+        },
+        "elbow": {
+          "label": "双肘",
+          "weight": 7,
+          "boards": [
+            "elbow"
+          ],
+          "score": 96,
+          "observation": "对body1/4/5，近脸侧肘内和抱书侧袖多长硬反光，压缩短褶不足扣4，关节轴仍顺。",
+          "action": "肘内增加短密压褶，外侧留宽长受拉面，保持书手位置。"
+        },
+        "wrist": {
+          "label": "双手腕",
+          "weight": 8,
+          "boards": [
+            "wrist"
+          ],
+          "score": 99,
+          "observation": "对native-hands-1，近脸指自然；抱书手掌/弯指抵住下缘，指根面略平扣1，接触成立。",
+          "action": "补指根小面和贴书薄接触影，保持下缘承托及书靠躯干。"
+        },
+        "ankle": {
+          "label": "双脚踝",
+          "weight": 6,
+          "boards": [
+            "ankle"
+          ],
+          "score": 97,
+          "observation": "对native-shoes-10/2/9/3/1，靴脚前后方向自然，黑鞋头大椭圆亮带、足口厚度简扣3。",
+          "action": "补脚背曲面和鞋口窄暗缘，保持鞋足落点。"
+        },
+        "upper": {
+          "label": "上半身",
+          "weight": 9,
+          "boards": [
+            "upper"
+          ],
+          "score": 100,
+          "observation": "头颈胸盆与双臂连续，书在身前、手在书下的关系可追踪，袖材料不重扣。",
+          "action": "保持原肩肘腕轴及书身接触，改衣不改身体。"
+        },
+        "lower": {
+          "label": "下半身",
+          "weight": 9,
+          "boards": [
+            "lower"
+          ],
+          "score": 100,
+          "observation": "长裙遮挡可由独立人体解释，前后腿足承重正常，尾根在身后。",
+          "action": "保持前后腿与单尾根，修裙不增第二尾/腿。"
+        }
+      }
+    },
+    "fidelity": {
+      "arithmetic": 96.11,
+      "total": 96.11,
+      "threshold": 95,
+      "cap": null,
+      "items": {
+        "ref-a-pose": {
+          "label": "A-Pose 三视图",
+          "group": "turnaround",
+          "source": "ai-reference/glm/a-pose.png",
+          "sourceSha256": "00acc27d5b0215374318a9edab44578d956a43d46f98a8419d27a3f35eb27110",
+          "boards": [
+            "ref-a-pose"
+          ],
+          "weight": 10,
+          "score": 100,
+          "observation": "前侧背支持耳罩、单长尾与抱书角色主层配置，未见主件侧别错置；背面隐藏部分不猜缺。",
+          "action": "保持同版耳/尾连接和佩戴侧，背面按三视图推定。"
+        },
+        "ref-body-standard": {
+          "label": "标准人体参考",
+          "group": "bodyReference",
+          "source": "ai-reference/glm/body-standard.png",
+          "sourceSha256": "f40662eb70ddd7443146dc2fdb268a30683a68529e1dba431cf399711752c2fa",
+          "boards": [
+            "ref-body-standard"
+          ],
+          "weight": 5,
+          "score": 100,
+          "observation": "近脸手/胸前抱书及交错足主意图保持，胸盆和关节方向自然。",
+          "action": "保持原姿态和书靠胸腰，不强改为A姿。"
+        },
+        "ref-drawing-study-01-hair": {
+          "label": "发型分解",
+          "group": "studyHair",
+          "source": "ai-reference/glm/drawing-study/01-hair.png",
+          "sourceSha256": "1548c1030423c71369d2573e2e07da34f0bd571001e75d66c539f529157aa670",
+          "boards": [
+            "ref-drawing-study-01-hair"
+          ],
+          "weight": 15,
+          "score": 94,
+          "observation": "原长发宽束多次松弯并向两侧铺散，当前束狭且较直、侧端细片化，扣6。",
+          "action": "恢复可见宽束松弯和发量外扩，谷面与细丝并用，保留黑发设定。"
+        },
+        "ref-drawing-study-02-garment-parts": {
+          "label": "服装单件与节点",
+          "group": "studyGarment",
+          "source": "ai-reference/glm/drawing-study/02-garment-parts.png",
+          "sourceSha256": "50c150e1fcd38611ca15f2ce23be895bdf5da62322e81579b3106cdad3faa21e",
+          "boards": [
+            "ref-drawing-study-02-garment-parts"
+          ],
+          "weight": 17,
+          "score": 90,
+          "observation": "白领袖与黑腰衣在；原领结双翼/结尾简为窄条扣3，马甲向下独立尖摆被短齐腰片替代扣5，上臂黑褶边弱扣2，共10。",
+          "action": "按原作恢复领结翼尾、马甲独立尖摆和上臂褶边；书遮住处按隔离确认而不乱加。"
+        },
+        "ref-drawing-study-03-dressing-sequence": {
+          "label": "逐层叠穿",
+          "group": "studyLayers",
+          "source": "ai-reference/glm/drawing-study/03-dressing-sequence.png",
+          "sourceSha256": "92994828230f0ab5b2364045d4a9daf23f02041fd33191a6942c6d88e1fa53d5",
+          "boards": [
+            "ref-drawing-study-03-dressing-sequence"
+          ],
+          "weight": 18,
+          "score": 99.5,
+          "observation": "R25三段侧片由鼓环变为可追腰根的宽斜面，独立尖角/薄返面和上下遮叠可见，原2分问题大部改善；末端折回仍过于规整、原自然自由边错落略弱扣0.5。黑内裙/白前片保持。",
+          "action": "保持新片面/反面与腰根遮叠；仅打散末端折回的等齐角度，按原作自由边作微小错落，不加厚鼓包。"
+        },
+        "ref-drawing-study-04-accessories": {
+          "label": "配饰细节",
+          "group": "studyAccessories",
+          "source": "ai-reference/glm/drawing-study/04-accessories.png",
+          "sourceSha256": "1922e541a4fd32c70e86388d8ed7a0711124f96e3e6f56ca58d1eb2740430f8d",
+          "boards": [
+            "ref-drawing-study-04-accessories"
+          ],
+          "weight": 15,
+          "score": 92,
+          "observation": "书/耳罩铃和白尖尾齐；腰Z徽章结带/蓝宝垂链简扣3，长带原黑白分区及节点弱扣2，鞋原高帮系带/独立后跟弱扣3，共8。",
+          "action": "恢复腰章结带与宝石链、长带原分区，补同版鞋带层/后跟；保持书下缘承托。"
+        },
+        "ref-standard": {
+          "label": "标准立绘",
+          "group": "portrait",
+          "source": "ai-reference/glm/standard.jpg",
+          "sourceSha256": "b15ddcb0cc9308087182da75e65e77b3ed14b8d20278b36f76e4712d2df965b8",
+          "boards": [
+            "ref-standard"
+          ],
+          "weight": 20,
+          "score": 100,
+          "observation": "眼罩、横耳黑长发/白尾尖、黑白长裙和Z书身份明确；表情按用户困倦半睁闭口，自然姿态差异0。",
+          "action": "保持当前同版身份/原姿态，细节点放对应分解，不按明暗色号重涂。"
+        }
+      }
+    },
+    "humanStructure": {
+      "arithmetic": 98.02,
+      "total": 98.02,
+      "threshold": 95,
+      "cap": null,
+      "items": {
+        "proportion": {
+          "label": "轮廓、比例与几何体面",
+          "weight": 20,
+          "boards": [
+            "structure",
+            "upper",
+            "lower",
+            "anatomy-parts"
+          ],
+          "score": 99,
+          "observation": "对五原生体块，头胸盆长肢合理，前掌足体积略圆扁扣1。",
+          "action": "补前掌和足弓体积，保持身体长度和落点。"
+        },
+        "joints": {
+          "label": "关节层次与转折",
+          "weight": 20,
+          "boards": [
+            "structure",
+            "shoulder",
+            "neck",
+            "elbow",
+            "wrist",
+            "ankle",
+            "anatomy-parts"
+          ],
+          "score": 99,
+          "observation": "颈肩肘腕膝踝顺接，抱书弯指根面概括扣1，无反折。",
+          "action": "按掌向补指根侧面，保持原关节轴与书位置。"
+        },
+        "support": {
+          "label": "承重、重心与肢体接触",
+          "weight": 20,
+          "boards": [
+            "structure",
+            "wrist",
+            "ankle",
+            "lower",
+            "anatomy-parts"
+          ],
+          "score": 100,
+          "observation": "书由下缘手掌弯指及贴躯干共同承托，另一手近脸；前后脚支持胸盆，接触成立。",
+          "action": "保持掌抵书下缘、书靠身体和足落点，不因补装饰令书浮开。"
+        },
+        "fabric": {
+          "label": "衣物层叠、受力与褶向",
+          "weight": 25,
+          "boards": [
+            "top",
+            "bottom",
+            "upper",
+            "lower",
+            "anatomy-parts"
+          ],
+          "score": 95.5,
+          "observation": "R25侧白片宽垂面、自由边入反面及贴裙短影明确，局部布重改善；白袖/前裙仍多长硬槽、肘内短压缩不足，对n1/n3/n5 top1和bottom2/3/5/9扣4.5。",
+          "action": "保留侧层回折，细分肘内短压褶与前裙长垂褶，白片边加薄暗反面。"
+        },
+        "light": {
+          "label": "轮廓收笔、明暗与材质转面",
+          "weight": 15,
+          "boards": [
+            "hair",
+            "top",
+            "bottom",
+            "head",
+            "structure",
+            "anatomy-parts"
+          ],
+          "score": 97,
+          "observation": "黑发/尾毛暗面与布/皮鞋反光略统一，白尾尖以大平滑渐亮为主，毛束转面不足扣3。",
+          "action": "尾先分毛簇遮叠与暗谷，再细毛；布柔回光、皮革窄曲面亮、金属铃锐缘。"
+        }
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "gl25-r-garment",
+      "priority": "P1",
+      "domain": "fidelity",
+      "criterion": "ref-drawing-study-02-garment-parts",
+      "component": "领结马甲与袖边",
+      "location": "前领结/黑腰衣下摆/上臂",
+      "observation": "原领结翼尾、马甲尖摆和上臂黑褶边被简化。",
+      "action": "恢复对应独立裁片轮廓和边层，书遮挡由隔离板确认，不往遮挡里凭空画。",
+      "regression": "上装隔离及原姿态胸腰能追踪领结、马甲尖摆，书手不动。",
+      "evidence": [
+        "ref-standard",
+        "ref-drawing-study-02-garment-parts",
+        "top"
+      ]
+    },
+    {
+      "id": "gl25-r-layer",
+      "priority": "P1",
+      "domain": "fidelity",
+      "criterion": "ref-drawing-study-03-dressing-sequence",
+      "component": "白侧垂层",
+      "location": "腰右白侧片及末端自由边；n1/n3/n5 top1以外的下装比较bottom2/3/5/9",
+      "observation": "R25独立尖角和薄反面已出现，鼓环问题大部闭合；末端仍略规整，原自由边自然错落不足为轻微残余。",
+      "action": "保留新斜面和挂点，只打散末端回折角度与露量，不再画鼓起亮带。",
+      "regression": "逐层/隔离可沿白侧片追到腰根，末端角度自然错落，尾仍在白片外缘之前。",
+      "evidence": [
+        "ref-drawing-study-03-dressing-sequence",
+        "bottom",
+        "revision"
+      ]
+    },
+    {
+      "id": "gl25-r-access",
+      "priority": "P1",
+      "domain": "fidelity",
+      "criterion": "ref-drawing-study-04-accessories",
+      "component": "腰章长带及鞋",
+      "location": "腰Z结章/蓝宝链/长带/足靴",
+      "observation": "结章垂链简、长带黑白分区弱、鞋高帮带层后跟弱。",
+      "action": "补原结带宝石链与长带分区，恢复同版鞋构造，保持书接触。",
+      "regression": "配饰隔离可逐项对应节点，抱书与双足承重仍成立。",
+      "evidence": [
+        "ref-drawing-study-04-accessories",
+        "wrist",
+        "ankle"
+      ]
+    },
+    {
+      "id": "gl25-r-hair",
+      "priority": "P1",
+      "domain": "fidelity",
+      "criterion": "ref-drawing-study-01-hair",
+      "component": "长发宽束",
+      "location": "hair；native-back/front-hair-2、5、11",
+      "observation": "原松弯宽束收成狭直束和细侧片。",
+      "action": "恢复可见宽束松弯，先谷面再细丝，不加同宽硬亮条。",
+      "regression": "发隔离/头与全套同倍率能辨松弯组，耳罩接口不变。",
+      "evidence": [
+        "ref-drawing-study-01-hair",
+        "hair",
+        "head"
+      ]
+    },
+    {
+      "id": "gl25-r-fabric",
+      "priority": "P1",
+      "domain": "humanStructure",
+      "criterion": "fabric",
+      "component": "袖裙受力",
+      "location": "top/bottom/elbow；native-top-1、4、7/bottom-2、3、5、9",
+      "observation": "本轮侧白片薄返面与垂重改善；剩余白袖/前裙长硬槽缺压缩和垂落区分。",
+      "action": "重排宽窄垂褶、肘内短压褶和白薄翻面。",
+      "regression": "五套同倍率看挂点/压褶来源，身体书手落点不变。",
+      "evidence": [
+        "top",
+        "bottom",
+        "elbow"
+      ]
+    }
+  ],
+  "verdict": "needs_repair"
+}

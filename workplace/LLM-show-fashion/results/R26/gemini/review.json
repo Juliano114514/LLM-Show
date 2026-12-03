@@ -1,0 +1,4329 @@
+{
+  "schema": "fashion-regional-review-v2",
+  "rulesVersion": "2026-12-02-regional-v2",
+  "round": 86,
+  "role": "gemini",
+  "inputHash": "3b4ae314afc87dbb50811b6bac1f4659e043467a33e19cf8a053d94c670ae1e7",
+  "seed": "b27ac400f28ca386c86a5a68903b3f038cedc4d0d3b2e102",
+  "planSha256": "b02d023e4bba995ed5834a5b006131ba4f95d4e79dfd96bb0145cf62c7531b55",
+  "sampleSha256": "eb7055382f522706e163ef6a2bc00b757a70417e3c7b4dc4f8d141c99c197cdf",
+  "evidenceSha256": "33392c66ffd353c764e8438f79dbd987894f434aed4eb0773a980e811e431428",
+  "seedSha256": "4a7b1ae1af106747ff8d35078301481aec850413d098ee6a8c83f261692a7963",
+  "transportSchema": "fashion-regional-review-v1",
+  "transportRulesVersion": "2026-12-02-regional-v1",
+  "status": "signed",
+  "judge": "/root/fashion_judge",
+  "signedAt": "2026-12-02T18:25:25.157Z",
+  "capturer": "/root",
+  "reviewedBoards": [
+    {
+      "id": "overall",
+      "sha256": "7e6cb3b72e6522acd5eb7e270b3286dc5a90e7b0e97fe3a93292c24c6e5a1b3e"
+    },
+    {
+      "id": "hair",
+      "sha256": "054d5f6693787893485345bfe3fb13ab1d2970ea1a7fa4a0c80c49f6d7d431c2"
+    },
+    {
+      "id": "top",
+      "sha256": "f81cbcdcccb5ee1e9cf197ad4e4ebbb5271c5d8d9252d2e7573cc7290b81f683"
+    },
+    {
+      "id": "bottom",
+      "sha256": "5cf244b626a25731ea7ef9a7ea1a8d08fc168e8d397a5e31ed2e101dcf26c69e"
+    },
+    {
+      "id": "head",
+      "sha256": "e8d9b307848105995bf57522275708218981005b582376e924cf77c515cccf07"
+    },
+    {
+      "id": "shoulder",
+      "sha256": "afe62be379f37816499b34801188384769cb0f166101fc1fe60d3207615ca5d5"
+    },
+    {
+      "id": "neck",
+      "sha256": "41ea153b3d06b8bc86583973910fa21377d82e01481f46d2cf0fc7d7d55b5c63"
+    },
+    {
+      "id": "elbow",
+      "sha256": "39d248bad98f42d1dfef20e34e3e71f31edf954e7787a3e070b55ebf8fb6acb5"
+    },
+    {
+      "id": "wrist",
+      "sha256": "5cc0d8a48f49a6852e48317ac1b5535c45a7ae5a8756eeda48d7157364c380d3"
+    },
+    {
+      "id": "ankle",
+      "sha256": "3fb434b441dbd6c94d6cd15337d23362f6309ae94121f20894bd62ecd9910407"
+    },
+    {
+      "id": "upper",
+      "sha256": "05ab511c4c7b37e57feeba3392f7572f24f689e05bc4840bb962772e8b275289"
+    },
+    {
+      "id": "lower",
+      "sha256": "9e4d12c77d86ae9ed59fdb7c6cbb71d825285e45f197d62b0551c1c31e394d5b"
+    },
+    {
+      "id": "ref-a-pose",
+      "sha256": "ad72e5f1f5f3ebde70d930a06fca2ccbf298480ac6aa1f28c945a4ed7191a0e7"
+    },
+    {
+      "id": "ref-body-standard",
+      "sha256": "f4e94211460d709741954e18f1762edaafbcaf7b88d28aa2bd373ef50200449c"
+    },
+    {
+      "id": "ref-drawing-study-01-hair",
+      "sha256": "40211c93d260f27f3c5670e7c02f4f2042ad6dcf4a3a694cd10ba0768be6874f"
+    },
+    {
+      "id": "ref-drawing-study-02-garment-parts",
+      "sha256": "eee9dd27a76f9e117fb7435f8a14d2e88e3d22f0bd46042750066446afa65c5f"
+    },
+    {
+      "id": "ref-drawing-study-03-dressing-sequence",
+      "sha256": "74e3278de2a908507f5fd72b79b575e8729f915b91992e0d56e38b0afc9f2d3e"
+    },
+    {
+      "id": "ref-drawing-study-04-accessories",
+      "sha256": "0adb5079ab9d42b12f12c541eb93b1cd9784fc670100e3f156d30a2f37bdc515"
+    },
+    {
+      "id": "ref-standard",
+      "sha256": "a84a340a080f0d58bf936d57109e3a7d99b8bbf7064855a1eb4627e7af4e98bf"
+    },
+    {
+      "id": "structure",
+      "sha256": "c44cf75d96ef20c9516010d1981610f59c6eabafea6391c067361580b24e2c83"
+    },
+    {
+      "id": "anatomy-parts",
+      "sha256": "56886b21d10dcddc16ed6d3c91a1c142e5ae908a6bf73c61ec8a74b65d0499bd"
+    },
+    {
+      "id": "revision",
+      "sha256": "6fb1e092995ca1e4f3c911717448fad209710261a0bababf863fe129f7424807"
+    },
+    {
+      "id": "stage-1x",
+      "sha256": "2515137a05c086c1680f4d327a23401820aa5afb70b9abb3c5fa604928ce3de3"
+    },
+    {
+      "id": "avatar-face",
+      "sha256": "c378a20350d833fe1a6bbee54fb42ba7ee17f05942a1cd075dda55bf72ae17de"
+    },
+    {
+      "id": "avatar-features",
+      "sha256": "da0fe50171f0c5675267e7f67438b9676baf3ca1b8f3ef38399e5c42c047e67d"
+    },
+    {
+      "id": "clothing-fit",
+      "sha256": "fbd0436710ffde92b18328e2ee9c9f47296db6c8fd7391f3e14229ef4d5844a8"
+    }
+  ],
+  "reviewedReferences": [
+    {
+      "id": "ref-a-pose",
+      "source": "ai-reference/gemini/a-pose.png",
+      "sha256": "0d559a6e2cdfd480bb64025297439e01e9f4067049698ef0c683330256e29126"
+    },
+    {
+      "id": "ref-body-standard",
+      "source": "ai-reference/gemini/body-standard.png",
+      "sha256": "71eed2a48dbd401e6b93f561844055afe575c124c962ffe171cd0f186e195606"
+    },
+    {
+      "id": "ref-drawing-study-01-hair",
+      "source": "ai-reference/gemini/drawing-study/01-hair.png",
+      "sha256": "a0f74bca3e462836d98508afad7daf4578800e8d3653af66a86d2546af4b4bad"
+    },
+    {
+      "id": "ref-drawing-study-02-garment-parts",
+      "source": "ai-reference/gemini/drawing-study/02-garment-parts.png",
+      "sha256": "f100ee56fd010cfb377a136913598951a1e58a9f867419667421e3f3d55eaac8"
+    },
+    {
+      "id": "ref-drawing-study-03-dressing-sequence",
+      "source": "ai-reference/gemini/drawing-study/03-dressing-sequence.png",
+      "sha256": "2cd660aafca8638490426f8d25b820430dc5c21de3356f0d4f91590090a67ed7"
+    },
+    {
+      "id": "ref-drawing-study-04-accessories",
+      "source": "ai-reference/gemini/drawing-study/04-accessories.png",
+      "sha256": "4354179b45fd1ecaed597790e5513db9f3d97beeadc7d20db6896b2b5b6e6970"
+    },
+    {
+      "id": "ref-standard",
+      "source": "ai-reference/gemini/standard.jpg",
+      "sha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab"
+    }
+  ],
+  "rules": [
+    {
+      "file": "SCORING.md",
+      "sha256": "02dd80c969d85dddb5d9d4beaf7bbef71e6c86908361b0f78e0b1f62266d86dc",
+      "url": "/review-rounds/round-86/regional/rules/SCORING.md"
+    },
+    {
+      "file": "PROCESS.md",
+      "sha256": "7272a01cc5b0e0d8d51a2529ca7c38f33ad5996b653ab926f5c5cd5c4153fb26",
+      "url": "/review-rounds/round-86/regional/rules/PROCESS.md"
+    },
+    {
+      "file": "ITERATION_RULES.md",
+      "sha256": "1ce053da55999628253fc6f156b24bb97b7605aaa11807cfaa0b3963fc76158f",
+      "url": "/review-rounds/round-86/regional/rules/ITERATION_RULES.md"
+    },
+    {
+      "file": "HUMAN_STRUCTURE.md",
+      "sha256": "391ec4e21f79825b3d11e07aee374688062d8a45440e1610259a50c12f9bc300",
+      "url": "/review-rounds/round-86/regional/rules/HUMAN_STRUCTURE.md"
+    },
+    {
+      "file": "REVIEW_PROTOCOL.md",
+      "sha256": "72cc22ab77622eeb3715e9fec90c76f593b5f7dcc3b5d8fbaa610919f8a078f0",
+      "url": "/review-rounds/round-86/regional/rules/REVIEW_PROTOCOL.md"
+    },
+    {
+      "file": "POSE_INTERFACE.md",
+      "sha256": "106bfc60902ccd291d6e57d325cbeaf4270f7488d72e085abfd3c074995b96a9",
+      "url": "/review-rounds/round-86/regional/rules/POSE_INTERFACE.md"
+    }
+  ],
+  "manualReferences": [
+    {
+      "source": "ai-reference/gemini/fashion-design/accessories.md",
+      "url": "/review-rounds/round-86/regional/reference/gemini/fashion-design/accessories.md",
+      "sha256": "d457fc532006896558e80bcfd04954176c383e2580acb027a6fd65580389d407"
+    },
+    {
+      "source": "ai-reference/gemini/fashion-design/face-hair.md",
+      "url": "/review-rounds/round-86/regional/reference/gemini/fashion-design/face-hair.md",
+      "sha256": "2422ada8d5584ff795186d933bde81215449342b11c61f0339aa73a4e4703f57"
+    },
+    {
+      "source": "ai-reference/gemini/fashion-design/garments.md",
+      "url": "/review-rounds/round-86/regional/reference/gemini/fashion-design/garments.md",
+      "sha256": "3c689b39df542cdd203882b33729c670181d24abc3af73eef1dfa779319a3ea5"
+    },
+    {
+      "source": "ai-reference/gemini/fashion-design/README.md",
+      "url": "/review-rounds/round-86/regional/reference/gemini/fashion-design/README.md",
+      "sha256": "12deacd0cb17832448e0c4b4055ae9cc4188380453b3f10069649391f4df0850"
+    }
+  ],
+  "feedbackSha256": "d002e4203f5388423b4e87699689aa8c28a1c7ab72dd138f91fbb69be2965d34",
+  "draft": {
+    "role": "gemini",
+    "rulesVersion": "2026-12-02-regional-v2",
+    "reviewedBoards": [
+      "overall",
+      "hair",
+      "top",
+      "bottom",
+      "head",
+      "shoulder",
+      "neck",
+      "elbow",
+      "wrist",
+      "ankle",
+      "upper",
+      "lower",
+      "ref-a-pose",
+      "ref-body-standard",
+      "ref-drawing-study-01-hair",
+      "ref-drawing-study-02-garment-parts",
+      "ref-drawing-study-03-dressing-sequence",
+      "ref-drawing-study-04-accessories",
+      "ref-standard",
+      "structure",
+      "anatomy-parts",
+      "revision",
+      "stage-1x",
+      "avatar-face",
+      "avatar-features",
+      "clothing-fit"
+    ],
+    "reviewedReferences": [
+      "ref-a-pose",
+      "ref-body-standard",
+      "ref-drawing-study-01-hair",
+      "ref-drawing-study-02-garment-parts",
+      "ref-drawing-study-03-dressing-sequence",
+      "ref-drawing-study-04-accessories",
+      "ref-standard"
+    ],
+    "criteria": {
+      "integration/overall": {
+        "status": "scored",
+        "score": 100,
+        "observation": "猫耳异瞳、手势、星效、短裙与尾均完整；新后发变宽属本轮实际变化。",
+        "action": "保轮廓与动作。",
+        "evidence": [
+          "overall",
+          "stage-1x",
+          "revision"
+        ],
+        "deductions": []
+      },
+      "integration/hair": {
+        "status": "scored",
+        "score": 92,
+        "observation": "前后发一细丝一平带，原尺寸材质阅读断层。",
+        "action": "统一卷面语言。",
+        "evidence": [
+          "hair",
+          "stage-1x"
+        ],
+        "deductions": [
+          {
+            "finding": "ge26-int-hair",
+            "points": 8
+          }
+        ]
+      },
+      "integration/top": {
+        "status": "scored",
+        "score": 100,
+        "observation": "露肩、独立袖与领/胸连续，卸衣不带掉双手。",
+        "action": "改钟口保手臂出口。",
+        "evidence": [
+          "top",
+          "clothing-fit"
+        ],
+        "deductions": []
+      },
+      "integration/bottom": {
+        "status": "scored",
+        "score": 100,
+        "observation": "短裙在髋下，长片在双腿外，没有透腿或错接尾根。",
+        "action": "恢复形制时保髋根。",
+        "evidence": [
+          "bottom",
+          "clothing-fit"
+        ],
+        "deductions": []
+      },
+      "integration/head": {
+        "status": "scored",
+        "score": 100,
+        "observation": "两槽双向交换后耳发帽部仍完整，没有双眼双口，复原一致。",
+        "action": "保分槽。",
+        "evidence": [
+          "head",
+          "avatar-face",
+          "avatar-features"
+        ],
+        "deductions": []
+      },
+      "integration/shoulder": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+        "action": "保裸肩空隙。；保分离袖。",
+        "evidence": [
+          "shoulder"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "左指旁肩肤与白臂口分开，发/手遮边有止。",
+            "action": "保裸肩空隙。",
+            "evidence": [
+              "shoulder"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "右大露肩到独立袖口可追，不与高领连。",
+            "action": "保分离袖。",
+            "evidence": [
+              "shoulder"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "integration/neck": {
+        "status": "scored",
+        "score": 100,
+        "observation": "深高领包短颈，颏/领不裂，换face仍接。",
+        "action": "保领内颈肤。",
+        "evidence": [
+          "neck",
+          "avatar-face"
+        ],
+        "deductions": []
+      },
+      "integration/elbow": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+        "action": "保袖跟臂轴。；展钟口保屈轴。",
+        "evidence": [
+          "elbow"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "抬指臂弯在长袖内可追，腕从白口出。",
+            "action": "保袖跟臂轴。",
+            "evidence": [
+              "elbow"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "外伸臂在宽袖内连至掌，不生额外肘。",
+            "action": "展钟口保屈轴。",
+            "evidence": [
+              "elbow"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "integration/wrist": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+        "action": "保指口负形。；保掌袖前后。",
+        "evidence": [
+          "wrist"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "食指抬近嘴、其余指回收，白口在腕后。",
+            "action": "保指口负形。",
+            "evidence": [
+              "wrist"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "外伸两指和拇指属于同掌，袖上口不穿掌。",
+            "action": "保掌袖前后。",
+            "evidence": [
+              "wrist"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "integration/ankle": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+        "action": "保足底支撑。；保远足倾角。",
+        "evidence": [
+          "ankle"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "近直腿入套入鞋，彩底在足下。",
+            "action": "保足底支撑。",
+            "evidence": [
+              "ankle"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "屈腿深袜入套、远鞋跟着足倾，未镜像近鞋。",
+            "action": "保远足倾角。",
+            "evidence": [
+              "ankle"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "integration/upper": {
+        "status": "scored",
+        "score": 100,
+        "observation": "星效在背景，身体无物理挂线误连，额发问题归hair。",
+        "action": "保星和手/头间隙。",
+        "evidence": [
+          "upper"
+        ],
+        "deductions": []
+      },
+      "integration/lower": {
+        "status": "scored",
+        "score": 100,
+        "observation": "尾在腿后，裙前挂链和长片末星可定位，细件遗漏归设计。",
+        "action": "补带扣保持所属根。",
+        "evidence": [
+          "lower"
+        ],
+        "deductions": []
+      },
+      "design/ref-a-pose": {
+        "status": "scored",
+        "score": 100,
+        "observation": "三视可核后发容量/双袖/尾和衣层归属，不采用中性站腿和隐藏后扣替代原作。",
+        "action": "保屈腿与两手。",
+        "evidence": [
+          "ref-a-pose"
+        ],
+        "deductions": []
+      },
+      "design/ref-body-standard": {
+        "status": "scored",
+        "score": 100,
+        "observation": "指嘴旁/外伸掌/一腿直一腿屈的意图对应，合理中度适配不扣。",
+        "action": "保支撑近足。",
+        "evidence": [
+          "ref-body-standard",
+          "structure"
+        ],
+        "deductions": []
+      },
+      "design/ref-drawing-study-01-hair": {
+        "status": "scored",
+        "score": 86,
+        "observation": "新容量有改善，但散卷节奏和卷髻立体形仍有差。",
+        "action": "保容量，改卷组与短髻。",
+        "evidence": [
+          "ref-drawing-study-01-hair",
+          "hair",
+          "revision"
+        ],
+        "deductions": [
+          {
+            "finding": "ge26-curls",
+            "points": 9
+          },
+          {
+            "finding": "ge26-buns",
+            "points": 5
+          }
+        ]
+      },
+      "design/ref-drawing-study-02-garment-parts": {
+        "status": "scored",
+        "score": 87,
+        "observation": "高领/白胸/紫交带/袖与短裙可定位，白裙布量和钟口展开不足。",
+        "action": "按两动作修口与白摆。",
+        "evidence": [
+          "ref-drawing-study-02-garment-parts",
+          "top",
+          "bottom"
+        ],
+        "deductions": [
+          {
+            "finding": "ge26-skirt",
+            "points": 8
+          },
+          {
+            "finding": "ge26-sleeves",
+            "points": 5
+          }
+        ]
+      },
+      "design/ref-drawing-study-03-dressing-sequence": {
+        "status": "scored",
+        "score": 88,
+        "observation": "实际叠穿顺序成立；腰后宽紫内披片与细尾片被合并为深羽叶，按这一主层形差扣。",
+        "action": "先分宽片/细尾再分别挂星。",
+        "evidence": [
+          "ref-drawing-study-03-dressing-sequence",
+          "clothing-fit",
+          "bottom"
+        ],
+        "deductions": [
+          {
+            "finding": "ge26-panels",
+            "points": 12
+          }
+        ]
+      },
+      "design/ref-drawing-study-04-accessories": {
+        "status": "scored",
+        "score": 86,
+        "observation": "头/胸/交带/腰链/袖/角星和星效存在；单腿带、鞋扣结、独立耳坠缺项明确。",
+        "action": "按已见挂点补，勿采隐藏背夹和对称远套长链。",
+        "evidence": [
+          "ref-drawing-study-04-accessories",
+          "lower",
+          "ankle",
+          "head"
+        ],
+        "deductions": [
+          {
+            "finding": "ge26-thigh-band",
+            "points": 6
+          },
+          {
+            "finding": "ge26-shoe-hardware",
+            "points": 6
+          },
+          {
+            "finding": "ge26-earring",
+            "points": 2
+          }
+        ]
+      },
+      "design/ref-standard": {
+        "status": "scored",
+        "score": 100,
+        "observation": "猫耳异瞳、抬指和外伸两指、星效、短裙与尾身份仍在；已列发/衣/饰形制差按分解图记录。",
+        "action": "保标准动作。",
+        "evidence": [
+          "ref-standard",
+          "overall"
+        ],
+        "deductions": []
+      },
+      "style/overall": {
+        "status": "scored",
+        "score": 100,
+        "observation": "深衣、白内面、肤和金件可分；后发/衣片/毛尾的表面问题按本区分别计。",
+        "action": "保主次。",
+        "evidence": [
+          "overall",
+          "stage-1x"
+        ],
+        "deductions": []
+      },
+      "style/hair": {
+        "status": "scored",
+        "score": 78,
+        "observation": "前密丝/平髻/带状后卷缺统一转面。",
+        "action": "按主卷建面。",
+        "evidence": [
+          "hair",
+          "head"
+        ],
+        "deductions": [
+          {
+            "finding": "ge26-style-hair",
+            "points": 22
+          }
+        ]
+      },
+      "style/top": {
+        "status": "scored",
+        "score": 92,
+        "observation": "白袖里和胸片长浅楔较硬且齐。",
+        "action": "宽面配短内谷。",
+        "evidence": [
+          "top"
+        ],
+        "deductions": [
+          {
+            "finding": "ge26-style-top",
+            "points": 8
+          }
+        ]
+      },
+      "style/bottom": {
+        "status": "scored",
+        "score": 86,
+        "observation": "深长片的尖亮棱近羽脉。",
+        "action": "按布片重定宽面。",
+        "evidence": [
+          "bottom"
+        ],
+        "deductions": [
+          {
+            "finding": "ge26-style-bottom",
+            "points": 14
+          }
+        ]
+      },
+      "style/head": {
+        "status": "scored",
+        "score": 100,
+        "observation": "粉/金异瞳左右正确，睑线与瞳点不同，闭口短线无大白牙。",
+        "action": "保异瞳与微笑。",
+        "evidence": [
+          "head"
+        ],
+        "deductions": []
+      },
+      "style/shoulder": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+        "action": "保暖肤。；保短接触边。",
+        "evidence": [
+          "shoulder"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "肤面暖与白袖口不同，短暖接影未绕全肩。",
+            "action": "保暖肤。",
+            "evidence": [
+              "shoulder"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "右肤/深袖/白褶各自有边，不多描隐藏后肩。",
+            "action": "保短接触边。",
+            "evidence": [
+              "shoulder"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "style/neck": {
+        "status": "scored",
+        "score": 100,
+        "observation": "深领有V转面，金线到胸边止，颏下短影没有整圈黑。",
+        "action": "保高领厚度。",
+        "evidence": [
+          "neck"
+        ],
+        "deductions": []
+      },
+      "style/elbow": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+        "action": "修面保肘。；保两面。",
+        "evidence": [
+          "elbow"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "袖硬楔在top计，肘内遮边仍可读。",
+            "action": "修面保肘。",
+            "evidence": [
+              "elbow"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "右袖内深面与外白面区分，硬折统一归top。",
+            "action": "保两面。",
+            "evidence": [
+              "elbow"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "style/wrist": {
+        "status": "scored",
+        "score": 100,
+        "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+        "action": "保短指影。；保掌指根。",
+        "evidence": [
+          "wrist"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 100,
+            "observation": "抬指用短暖线，不沿所有指缝画粗黑。",
+            "action": "保短指影。",
+            "evidence": [
+              "wrist"
+            ],
+            "deductions": []
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 100,
+            "observation": "张指掌侧有浅暖面，两长指不靠重复轮廓撑开。",
+            "action": "保掌指根。",
+            "evidence": [
+              "wrist"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "style/ankle": {
+        "status": "scored",
+        "score": 92,
+        "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+        "action": "缩短次谷。；沿屈轴变组。",
+        "evidence": [
+          "ankle"
+        ],
+        "sides": {
+          "screenLeft": {
+            "status": "scored",
+            "score": 92,
+            "observation": "白腿套多组等强月牙谷。",
+            "action": "缩短次谷。",
+            "evidence": [
+              "ankle"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-style-ankle",
+                "points": 8
+              }
+            ]
+          },
+          "screenRight": {
+            "status": "scored",
+            "score": 92,
+            "observation": "远套堆褶也近同强重复，彩底色族本身不扣。",
+            "action": "沿屈轴变组。",
+            "evidence": [
+              "ankle"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-style-ankle",
+                "points": 8
+              }
+            ]
+          }
+        }
+      },
+      "style/upper": {
+        "status": "scored",
+        "score": 100,
+        "observation": "星具短硬金边/四色面，与衣面可分，不将衣折问题再扣上身。",
+        "action": "保星金属短亮。",
+        "evidence": [
+          "upper"
+        ],
+        "deductions": []
+      },
+      "style/lower": {
+        "status": "scored",
+        "score": 94,
+        "observation": "尾毛内部长硬条削弱圆簇体积，裙/腿套问题不重复。",
+        "action": "先毛量再短簇。",
+        "evidence": [
+          "lower"
+        ],
+        "deductions": [
+          {
+            "finding": "ge26-style-tail",
+            "points": 6
+          }
+        ]
+      },
+      "body/proportion": {
+        "status": "scored",
+        "score": 100,
+        "observation": "默认躯干和同轮立腿尺度对照，角色胸腰髋/肢段无可证长度断裂，抬腿透视可解释。",
+        "action": "保原生尺度。",
+        "evidence": [
+          "structure",
+          "anatomy-parts"
+        ],
+        "deductions": []
+      },
+      "body/joints": {
+        "status": "scored",
+        "score": 100,
+        "observation": "独立双臂/手和前后腿的肩肘腕髋膝踝相连，膝短线位于屈点。",
+        "action": "保实际关节轴。",
+        "evidence": [
+          "structure",
+          "anatomy-parts"
+        ],
+        "deductions": []
+      },
+      "body/support": {
+        "status": "scored",
+        "score": 100,
+        "observation": "近直腿承重，远足可离地；抬指/两指掌的各根同属一个腕掌。",
+        "action": "保近足底和掌指根。",
+        "evidence": [
+          "structure",
+          "wrist",
+          "ankle"
+        ],
+        "deductions": []
+      },
+      "body/surface": {
+        "status": "scored",
+        "score": 100,
+        "observation": "肤明暗随臂腿轴，屈肘内短暖影未割断轮廓；没有另证大面积肌理噪声。",
+        "action": "保简洁暖面。",
+        "evidence": [
+          "structure",
+          "anatomy-parts"
+        ],
+        "deductions": []
+      },
+      "body/pose": {
+        "status": "scored",
+        "score": 100,
+        "observation": "头微偏、指唇旁、右掌外伸、远腿后屈均保留，不以木偶角度精确相同为标准。",
+        "action": "保原意。",
+        "evidence": [
+          "ref-body-standard",
+          "structure"
+        ],
+        "deductions": []
+      },
+      "clothed/proportion": {
+        "status": "scored",
+        "score": 100,
+        "observation": "短衣围胸/交带围胸下、短裙在髋、分袖跟臂，卸加不改人体比例。",
+        "action": "修设计形时锁人体。",
+        "evidence": [
+          "clothing-fit",
+          "top",
+          "bottom"
+        ],
+        "deductions": []
+      },
+      "clothed/joints": {
+        "status": "scored",
+        "score": 100,
+        "observation": "两裸肩/独立臂口、腕与腿套鞋口都对实际肢段，未见多肘断腕。",
+        "action": "保袖独立和脚轴。",
+        "evidence": [
+          "clothing-fit",
+          "shoulder",
+          "elbow",
+          "wrist",
+          "ankle"
+        ],
+        "deductions": []
+      },
+      "clothed/support": {
+        "status": "scored",
+        "score": 100,
+        "observation": "袖尖从臂根垂、腰链两弧有根、星接各片尖，近鞋支持直腿。",
+        "action": "修挂饰仍保受重点。",
+        "evidence": [
+          "clothing-fit",
+          "lower",
+          "ankle"
+        ],
+        "deductions": []
+      },
+      "clothed/fabric": {
+        "status": "scored",
+        "score": 100,
+        "observation": "当前袖/裙/长片各有可追挂根；长片形制不足在设计、羽脉表面在style，未另证拓扑自相交。",
+        "action": "保根部遮挡后修宽片。",
+        "evidence": [
+          "clothing-fit",
+          "bottom",
+          "top"
+        ],
+        "deductions": []
+      },
+      "clothed/light": {
+        "status": "scored",
+        "score": 100,
+        "observation": "身体前后与衣面受光没有另造成反关节或体块倒折；已列硬楔不机械再扣。",
+        "action": "保几何再改材质。",
+        "evidence": [
+          "top",
+          "bottom",
+          "lower"
+        ],
+        "deductions": []
+      }
+    },
+    "checks": {
+      "nativeCalibration": {
+        "status": "complete",
+        "evidence": [
+          "stage-1x",
+          "overall"
+        ],
+        "observation": "正式N1–N5固定组顺序/搭配完整。",
+        "action": "保持同组。"
+      },
+      "faceOnAI": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face"
+        ],
+        "observation": "角色换N1face后脸颊/耳轮变化而异瞳微笑保留，发领锁定，复原原脸。",
+        "action": "保分槽。"
+      },
+      "faceOnNative": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face"
+        ],
+        "observation": "N1换角色face，发/原生眼口未变，首末恢复原生脸。",
+        "action": "保同姿态。"
+      },
+      "expressionOnAI": {
+        "status": "complete",
+        "evidence": [
+          "avatar-features"
+        ],
+        "observation": "换N1features后异瞳确变原生深瞳笑口，脸外轮和耳/发不动，复原异瞳闭口。",
+        "action": "保表情锚。"
+      },
+      "expressionOnNative": {
+        "status": "complete",
+        "evidence": [
+          "avatar-features"
+        ],
+        "observation": "N1换入粉金异瞳闭口，原脸轮/发保留并复原。",
+        "action": "保双向分件。"
+      },
+      "restoration": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face",
+          "avatar-features"
+        ],
+        "observation": "四组首末目视一致，0/2与3/5真实层列表相同。",
+        "action": "保图与层复核。"
+      },
+      "layering": {
+        "status": "complete",
+        "evidence": [
+          "clothing-fit"
+        ],
+        "observation": "卸上装留下双手/裸肩和下装，卸下装露身体腿，复原各衣；卸饰件耳尾/星消失但发髻仍在。",
+        "action": "保衣/发/饰语义槽。"
+      },
+      "bodyComparators": {
+        "status": "complete",
+        "evidence": [
+          "structure",
+          "anatomy-parts",
+          "ref-body-standard"
+        ],
+        "observation": "默认校胸腰髋，N4屈腿足/原生屈臂与独立臂腿层校投影，不能由裙挡根段虚构缺陷。",
+        "action": "保自然适配。"
+      }
+    },
+    "components": [
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.1",
+        "component": "画面右大头星",
+        "side": "右髻前",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "大四角头星分面压髻/耳根，金边内色独立。",
+        "action": "保四尖和遮根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.2",
+        "component": "头星下小菱坠",
+        "side": "头星下",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "细挂菱在发侧有根，不从耳垂出。",
+        "action": "保其独立起点。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.3",
+        "component": "耳侧小星耳坠",
+        "side": "右耳下",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "ref-standard"
+        ],
+        "observation": "另一个更内低的小耳坠未独立辨出。",
+        "action": "只补原露小段。",
+        "finding": "ge26-earring"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.4",
+        "component": "胸口四角星",
+        "side": "胸",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "胸星在白片前可辨，不在深领后。",
+        "action": "保星尖与白面。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.5",
+        "component": "交叉腰带星扣",
+        "side": "交带",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "中央小扣/下彩星分上下，腹在后。",
+        "action": "保扣压带。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.6",
+        "component": "画面左袖星",
+        "side": "左腕",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "彩星贴白口/深袖交界且手在前。",
+        "action": "保挂位。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.7",
+        "component": "画面右袖小金星",
+        "side": "右上袖",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "较小金星线索在深袖上，非左大彩星镜像。",
+        "action": "保大小不同。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.8",
+        "component": "腰链三挂点与弧垂",
+        "side": "腰链",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "三挂点与两弧链可追，背链不补。",
+        "action": "保根与高低。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.8.1",
+        "component": "画面左腰挂点",
+        "side": "左腰点",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "左点在腰围边，链向左垂。",
+        "action": "不移至裙尖。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.8.2",
+        "component": "腰前中挂点",
+        "side": "腰中点",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "中小星接两弧，压深围片。",
+        "action": "保中点。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.8.3",
+        "component": "画面右腰挂点",
+        "side": "右腰点",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右挂点邻白裙，接右星。",
+        "action": "保环/星叠接。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.9",
+        "component": "画面左腰大星坠",
+        "side": "左腰星",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "左较低小星落深片前，链有起点。",
+        "action": "保较右低。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.10",
+        "component": "画面右腰大星坠",
+        "side": "右腰星",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右大星在白裙上方前景，未接长片末。",
+        "action": "保独立腰根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.11",
+        "component": "画面左披片末端双坠",
+        "side": "左片末",
+        "status": "defect",
+        "evidence": [
+          "bottom",
+          "ref-standard"
+        ],
+        "observation": "末大星在片外，但宽片/细尾归属尚不足。",
+        "action": "先分两类片再归坠。",
+        "finding": "ge26-panels"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.11.1",
+        "component": "左披片上小菱",
+        "side": "左小连接",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "片尖下小连接件可见，不补发后隐藏节点。",
+        "action": "保比星小。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.11.2",
+        "component": "左披片下大星",
+        "side": "左下星",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "下星周围透底，色面不连片。",
+        "action": "保背景缝。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.12",
+        "component": "画面右披片末端双坠",
+        "side": "右片末",
+        "status": "defect",
+        "evidence": [
+          "bottom",
+          "ref-standard"
+        ],
+        "observation": "末星在腿外低处，但现长片合并为羽叶。",
+        "action": "先分片再接真实末端。",
+        "finding": "ge26-panels"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.12.1",
+        "component": "右披片上小菱",
+        "side": "右小连接",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "小金环/菱线索在片尖后起。",
+        "action": "保细连接。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.12.2",
+        "component": "右披片下大星",
+        "side": "右下星",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "下大星比腰星低，未接鞋。",
+        "action": "保各自根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.13",
+        "component": "画面左大腿带与垂饰",
+        "side": "左大腿",
+        "status": "defect",
+        "evidence": [
+          "lower",
+          "ref-standard"
+        ],
+        "observation": "细串存在，但带和前星未落实。",
+        "action": "补单侧横带/前星。",
+        "finding": "ge26-thigh-band"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.13.1",
+        "component": "单侧大腿带本体",
+        "side": "腿带",
+        "status": "defect",
+        "evidence": [
+          "lower"
+        ],
+        "observation": "缺可读深紫横带绕腿。",
+        "action": "按腿曲面加已见段。",
+        "finding": "ge26-thigh-band"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.13.2",
+        "component": "腿带下菱串",
+        "side": "腿菱串",
+        "status": "defect",
+        "evidence": [
+          "lower"
+        ],
+        "observation": "细菱可见却缺前星/带根。",
+        "action": "接到前星下。",
+        "finding": "ge26-thigh-band"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.14",
+        "component": "画面左腿套星链",
+        "side": "左腿套",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "套口小星与短下坠可定位，非鞋袢。",
+        "action": "保根在套口。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.15",
+        "component": "画面右腿套星饰",
+        "side": "右腿套",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右小星压窄在斜套口，未强补完整对称长链。",
+        "action": "保遮段。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.16",
+        "component": "画面左鞋外侧结与扣",
+        "side": "近鞋件",
+        "status": "defect",
+        "evidence": [
+          "ankle",
+          "ref-standard"
+        ],
+        "observation": "横袢扣和侧后结存在感不足。",
+        "action": "补原露扣结。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.16.1",
+        "component": "左鞋袢扣",
+        "side": "近鞋扣",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "小金扣未与鞋壳分明。",
+        "action": "落实短横袢与金框。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.16.2",
+        "component": "左鞋侧后结",
+        "side": "近鞋结",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "套边小深片不足表明鞋后短结翼尾。",
+        "action": "补有鞋根的露结。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.17",
+        "component": "画面右鞋侧扣与结",
+        "side": "远鞋件",
+        "status": "defect",
+        "evidence": [
+          "ankle",
+          "ref-standard"
+        ],
+        "observation": "原长金侧扣与被遮结尾未充分对应。",
+        "action": "按实际远足投影补。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.17.1",
+        "component": "右鞋外侧袢扣",
+        "side": "远长扣",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "侧壁主要整蓝暗面，长扣不显。",
+        "action": "补顺鞋侧的长环暗孔。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.17.2",
+        "component": "右鞋侧后结",
+        "side": "远后结",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "原少量结尾不够明确，不要求完整隐藏翼。",
+        "action": "只补原露尾。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.18",
+        "component": "悬浮四角星光",
+        "side": "外星效",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "左右两颗漂浮星无挂线，与头手留隙。",
+        "action": "保效果层。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.1",
+        "component": "脸底与下颌",
+        "side": "脸颏",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "暖脸圆颊/小颏被蓝发包围，颈共边连。",
+        "action": "保微侧转。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.2",
+        "component": "眉毛",
+        "side": "眉",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "露短浅眉未跨发缝连成八字。",
+        "action": "保只见段。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.3",
+        "component": "画面左粉色眼",
+        "side": "左眼",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "粉瞳正确，有眼白与深顶。",
+        "action": "不互换。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.4",
+        "component": "画面右金色眼",
+        "side": "右眼",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "暖金瞳正确，略高与视线相容。",
+        "action": "保金瞳。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.5",
+        "component": "鼻颊与小嘴",
+        "side": "鼻口",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "淡鼻、小闭笑与抬指留空，无白牙。",
+        "action": "保轻微笑。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.6",
+        "component": "颈与露肩",
+        "side": "颈肩",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "高领含颈、双裸肩与独立臂口各分开。",
+        "action": "保露肤。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.7",
+        "component": "画面左手",
+        "side": "左手",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "食指抬至口旁，其他指回收。",
+        "action": "保腕指根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.8",
+        "component": "画面右手",
+        "side": "右手",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "两长指和拇指外展，掌面同腕。",
+        "action": "保非同手镜像。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.9",
+        "component": "双腿露肤",
+        "side": "双腿",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "近直远屈，袜段仅远侧露，无双侧无据高袜。",
+        "action": "保投影。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.10",
+        "component": "头顶发帽与呆毛",
+        "side": "冠呆毛",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "一根回钩呆毛有冠根，非孤立月牙。",
+        "action": "保短束。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.11",
+        "component": "中央尖刘海",
+        "side": "额发",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair"
+        ],
+        "observation": "中央尖片不等长、两眼仍露，细丝过密属画风。",
+        "action": "减长丝保主尖。",
+        "finding": "ge26-style-hair"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.12",
+        "component": "画面左发髻",
+        "side": "左髻",
+        "status": "defect",
+        "evidence": [
+          "head"
+        ],
+        "observation": "左较小但平圆刻纹像徽章。",
+        "action": "短卷相叠。",
+        "finding": "ge26-buns"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.13",
+        "component": "画面右发髻",
+        "side": "右髻",
+        "status": "defect",
+        "evidence": [
+          "head"
+        ],
+        "observation": "右较大受星遮，但卷团变圆盘。",
+        "action": "保遮根重建翻梢。",
+        "finding": "ge26-buns"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.14",
+        "component": "框脸鬓束",
+        "side": "鬓",
+        "status": "defect",
+        "evidence": [
+          "upper",
+          "hair"
+        ],
+        "observation": "右长鬓至腹旁，左受抬手遮，亮丝偏长。",
+        "action": "保长度减细丝。",
+        "finding": "ge26-style-hair"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.15",
+        "component": "后发大容量",
+        "side": "后发",
+        "status": "defect",
+        "evidence": [
+          "revision",
+          "hair"
+        ],
+        "observation": "容量扩大是真的，仍以平带主组替代多散卷。",
+        "action": "保新宽度改非对称分组。",
+        "finding": "ge26-curls"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.16",
+        "component": "散发回卷",
+        "side": "外回卷",
+        "status": "defect",
+        "evidence": [
+          "hair",
+          "ref-standard"
+        ],
+        "observation": "大孔增加但少数组环过规则。",
+        "action": "大小/方向错开。",
+        "finding": "ge26-curls"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.17",
+        "component": "猫耳双外壳与内毛",
+        "side": "猫耳",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "两耳高于冠，粉内面与浅毛片可分，根在发后。",
+        "action": "保不长在髻上。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.17.1",
+        "component": "画面左猫耳",
+        "side": "左耳",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "左外倾较低，髻在后下。",
+        "action": "保倾角。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.17.2",
+        "component": "画面右猫耳",
+        "side": "右耳",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右较高，根受头星遮，未补完整根线。",
+        "action": "保遮根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.18",
+        "component": "蓝紫毛尾",
+        "side": "毛尾",
+        "status": "defect",
+        "evidence": [
+          "lower"
+        ],
+        "observation": "尾从裙后向左腿后回弯，毛尖有但面偏硬长条。",
+        "action": "先圆毛量再短簇。",
+        "finding": "ge26-style-tail"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.1",
+        "component": "深紫立领",
+        "side": "领",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "深高领中V有金边，发遮两边。",
+        "action": "不补背扣。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.2",
+        "component": "白色胸前嵌片",
+        "side": "白胸",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "白尖片在深衣中，胸星在前，不当肤窗。",
+        "action": "保白/肤差。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.3",
+        "component": "深色短上衣",
+        "side": "短衣",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "深胸衣贴体留双肩，腰下腹肤可见。",
+        "action": "保短衣边。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.4",
+        "component": "紫色交叉腰带",
+        "side": "交带",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "紫带交于胸下，中央星扣压交点。",
+        "action": "保两层绕侧。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.5",
+        "component": "露腹边与腰间肤面",
+        "side": "露腹",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "腹肤在衣下裙上，肚脐不当金链根。",
+        "action": "保负形。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.6",
+        "component": "画面左白上臂袖口",
+        "side": "左臂口",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "白短口随抬臂斜，小褶独立于腕口。",
+        "action": "保独立套。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.7",
+        "component": "画面右白上臂袖口",
+        "side": "右臂口",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右白褶口在肩下、发后，裸肩未被盖。",
+        "action": "保斜口。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.8",
+        "component": "画面左深色喇叭袖",
+        "side": "左钟袖",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "ref-standard"
+        ],
+        "observation": "白内面偏窄叶形，展开量不足。",
+        "action": "展腕后宽钟口。",
+        "finding": "ge26-sleeves"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.9",
+        "component": "画面右深色喇叭袖",
+        "side": "右钟袖",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "ref-standard"
+        ],
+        "observation": "当前近收袋形，原宽口展开弱。",
+        "action": "保掌外伸改口形。",
+        "finding": "ge26-sleeves"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.10",
+        "component": "白色袖内衬与腕褶",
+        "side": "白里腕褶",
+        "status": "defect",
+        "evidence": [
+          "wrist",
+          "top"
+        ],
+        "observation": "大白里与小腕褶两层在，但钟口量不足。",
+        "action": "白里在深面内返。",
+        "finding": "ge26-sleeves"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.11",
+        "component": "白色短层裙",
+        "side": "短白裙",
+        "status": "defect",
+        "evidence": [
+          "bottom",
+          "ref-standard"
+        ],
+        "observation": "露布量小，缩为圆瓣小边。",
+        "action": "补原右侧宽层。",
+        "finding": "ge26-skirt"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.12",
+        "component": "深色前围片",
+        "side": "前围片",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "深尖片压白裙，双金边与偏侧尖可辨。",
+        "action": "保不完全对称。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.13",
+        "component": "画面左后垂披片",
+        "side": "左后片",
+        "status": "defect",
+        "evidence": [
+          "bottom"
+        ],
+        "observation": "深羽叶代替宽片/紫内面与细尾区分。",
+        "action": "先分两类。",
+        "finding": "ge26-panels"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.14",
+        "component": "画面右后垂披片",
+        "side": "右后片",
+        "status": "defect",
+        "evidence": [
+          "bottom"
+        ],
+        "observation": "原更宽紫内转面不足，细尾与宽片未分足。",
+        "action": "恢复宽内面和旁尾。",
+        "finding": "ge26-panels"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.15",
+        "component": "画面左白腿套",
+        "side": "左腿套",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "包小腿压鞋口，重复月牙谷偏齐。",
+        "action": "分主次堆褶。",
+        "finding": "ge26-style-ankle"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.16",
+        "component": "画面右袜段与白腿套",
+        "side": "右套深袜",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "深袜在右白套内且只该侧露，套随屈足倾。",
+        "action": "保袜套不同件。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.17",
+        "component": "画面左厚底鞋",
+        "side": "近鞋",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "厚彩底在足下，外侧扣结不足归配件。",
+        "action": "保底厚再补件。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.18",
+        "component": "画面右厚底鞋",
+        "side": "远鞋",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "远足斜向与厚彩侧底可读，未复制近鞋正面。",
+        "action": "保倾角与后跟。"
+      }
+    ],
+    "caps": {},
+    "findings": [
+      {
+        "id": "ge26-curls",
+        "domain": "design",
+        "criterion": "ref-drawing-study-01-hair",
+        "points": 9,
+        "component": "长后发散卷",
+        "location": "双侧腰至大腿外",
+        "layer": "back-hair",
+        "side": "双侧",
+        "source": "standard；2.15/2.16；01-05/06",
+        "observation": "本轮后发确已扩大，外环也增加；现稿仍以近对称的少数宽S带/封闭椭圆环为主，原作右侧更外扩、大小不等的多组外抛回钩和分叉尾不足。细丝数可减，但主散卷节奏不能统一成等规回环。",
+        "action": "保新容量，重分左右不对称的大卷组、长回钩和少量分叉，先负形后表面。",
+        "regression": "1×散卷有大小和方向变化，4×每条回卷有根且被袖遮处断。",
+        "evidence": [
+          "revision",
+          "hair",
+          "ref-standard",
+          "ref-drawing-study-01-hair"
+        ]
+      },
+      {
+        "id": "ge26-buns",
+        "domain": "design",
+        "criterion": "ref-drawing-study-01-hair",
+        "points": 5,
+        "component": "双侧卷髻",
+        "location": "猫耳后下",
+        "layer": "front-hair",
+        "side": "双侧",
+        "source": "standard；2.12/2.13；01-04",
+        "observation": "当前髻主要是圆盘内画同心多边螺纹，原作较小左翘髻与右外翻卷团的发束体积被徽章般圆盘读法替代。",
+        "action": "以互叠短卷面和翻出的梢建髻，保左小右大且右星遮根，不在平圆内刻螺纹。",
+        "regression": "1×看出卷发团非圆徽章，4×短遮边止下一束。",
+        "evidence": [
+          "head",
+          "hair",
+          "ref-standard",
+          "ref-drawing-study-01-hair"
+        ]
+      },
+      {
+        "id": "ge26-skirt",
+        "domain": "design",
+        "criterion": "ref-drawing-study-02-garment-parts",
+        "points": 8,
+        "component": "白短层裙",
+        "location": "前围片后、右大腿前",
+        "layer": "bottom",
+        "side": "下摆",
+        "source": "standard；3.11；02白裙/摆口",
+        "observation": "现白裙大多缩为紧贴深围片的一圈小圆瓣和窄边，原作右腿前有更宽的短层白布和大起伏层边，主要可见布量不足。",
+        "action": "保深围片压前，展开原右侧白布量与不等高宽褶，不机械凑生成层数。",
+        "regression": "1×围片后有独立白短裙，4×各层前后成立不成贴花。",
+        "evidence": [
+          "bottom",
+          "lower",
+          "ref-standard",
+          "ref-drawing-study-02-garment-parts"
+        ]
+      },
+      {
+        "id": "ge26-sleeves",
+        "domain": "design",
+        "criterion": "ref-drawing-study-02-garment-parts",
+        "points": 5,
+        "component": "喇叭袖口白内面",
+        "location": "两腕后下方",
+        "layer": "top",
+        "side": "双侧",
+        "source": "standard；3.8/3.9/3.10；02袖口",
+        "observation": "左袖内面现偏长窄叶形、右袖更近收拢袋形，原作的较宽三角钟口与白里翻面展开不足；手自然倾角差不扣。",
+        "action": "按两臂不同姿势分别展钟口，白里在深袖内返，不改手势。",
+        "regression": "1×宽钟口有开敞感，4×腕出口与袖尖不串成一条线。",
+        "evidence": [
+          "top",
+          "wrist",
+          "ref-standard",
+          "ref-drawing-study-02-garment-parts"
+        ]
+      },
+      {
+        "id": "ge26-panels",
+        "domain": "design",
+        "criterion": "ref-drawing-study-03-dressing-sequence",
+        "points": 12,
+        "component": "腰后宽披片与细尾片",
+        "location": "双髋外至膝旁",
+        "layer": "bottom",
+        "side": "双侧",
+        "source": "standard；3.13/3.14；02长片与03第4步",
+        "observation": "现稿两侧多为黑紫尖长羽叶，宽披片内的大紫面/金边与旁侧细长尾片没有充分分成原作的两类轮廓；不能把所有长角和星坠接在同一羽叶上。",
+        "action": "先分腰后宽披布的深外/紫内面，再独立旁侧细尾片；各尖端分别接已见星坠。",
+        "regression": "1×宽片与细尾两类可辨，4×每个星根可追到自己的片，隐藏背扣不补。",
+        "evidence": [
+          "bottom",
+          "lower",
+          "ref-standard",
+          "ref-drawing-study-03-dressing-sequence"
+        ]
+      },
+      {
+        "id": "ge26-thigh-band",
+        "domain": "design",
+        "criterion": "ref-drawing-study-04-accessories",
+        "points": 6,
+        "component": "单侧大腿带",
+        "location": "画左大腿上段",
+        "layer": "accessories",
+        "side": "画左",
+        "source": "standard；4.13及子项；04腿带",
+        "observation": "仅有细垂菱线索，原作围左大腿的深紫横带和前彩星未读成独立绑带；细串不能替代带体。",
+        "action": "补可见横带弧/前星并接原菱串，另一腿不加。",
+        "regression": "1×是绕腿带而非裙上垂线，4×侧边随腿曲面止。",
+        "evidence": [
+          "lower",
+          "ref-standard",
+          "ref-drawing-study-04-accessories"
+        ]
+      },
+      {
+        "id": "ge26-shoe-hardware",
+        "domain": "design",
+        "criterion": "ref-drawing-study-04-accessories",
+        "points": 6,
+        "component": "鞋外侧袢扣和结",
+        "location": "两鞋侧后",
+        "layer": "shoes",
+        "side": "双侧",
+        "source": "standard；4.16/4.17与子项；04鞋拆",
+        "observation": "当前两鞋多是深鞋壳加整段彩底，近鞋横袢小扣/外后结和远鞋较长金侧扣均不足；腿套外一小深片不是全部鞋结扣。",
+        "action": "分别按原已见侧补近横袢小扣/结尾与远长侧扣，隐藏结翼不展开。",
+        "regression": "1×扣件同款异透视，4×根接鞋侧、不接白腿套。",
+        "evidence": [
+          "ankle",
+          "ref-standard",
+          "ref-drawing-study-04-accessories"
+        ]
+      },
+      {
+        "id": "ge26-earring",
+        "domain": "design",
+        "criterion": "ref-drawing-study-04-accessories",
+        "points": 2,
+        "component": "独立耳侧小坠",
+        "location": "右耳下发侧",
+        "layer": "accessories",
+        "side": "画右",
+        "source": "standard；4.3；04缺独立耳坠须回原作",
+        "observation": "当前头星下细菱可见，耳垂旁另一个更内更低的小蓝灰坠未单独辨出；不以辅助星串证明耳坠已经存在。",
+        "action": "据原作仅补露出的内侧小坠与耳侧根，勿重复挂到头星。",
+        "regression": "4×两小件不同起点，1×不成密链。",
+        "evidence": [
+          "head",
+          "ref-standard",
+          "ref-drawing-study-04-accessories"
+        ]
+      },
+      {
+        "id": "ge26-int-hair",
+        "domain": "integration",
+        "criterion": "hair",
+        "points": 8,
+        "component": "新后发与前发的材料断层",
+        "location": "两侧大后卷",
+        "layer": "back-hair",
+        "side": "双侧",
+        "source": "N4发10；1014731-402",
+        "observation": "1×前发细密亮丝与后发大片等宽蓝紫色带像两种不同材料，后卷更像硬绸环；同轮原生卷发的主面/暗孔分工更一致。",
+        "action": "让前后发共享宽主面与短亮终止，保已增容量。",
+        "regression": "1×整组先读同一种发料，轮廓孔不被色带封。",
+        "evidence": [
+          "stage-1x",
+          "hair",
+          "head"
+        ]
+      },
+      {
+        "id": "ge26-style-hair",
+        "domain": "style",
+        "criterion": "hair",
+        "points": 22,
+        "component": "发组表面组织",
+        "location": "额发、圆髻和大后卷",
+        "layer": "front-hair/back-hair",
+        "side": "双侧",
+        "source": "N4卷发与1014731-482/402",
+        "observation": "额发密长亮丝，髻为平圆刻纹，新后卷为等宽平涂带：三者都未以卷腹/内返暗芯/短高光统一建体。原生即使简化也有变宽转面和局部停亮。",
+        "action": "大组各定外腹、内返面和短亮，额丝减密，髻用短交叠，新后卷色面不贯穿全长等宽。",
+        "regression": "4×各亮面随转折止，1×后发不读为平板带。",
+        "evidence": [
+          "hair",
+          "head",
+          "revision"
+        ]
+      },
+      {
+        "id": "ge26-style-top",
+        "domain": "style",
+        "criterion": "top",
+        "points": 8,
+        "component": "袖白里与胸白面",
+        "location": "双袖内面和胸片",
+        "layer": "top",
+        "side": "双侧",
+        "source": "N1 top1白面、1043298-421软袖",
+        "observation": "多条长尖浅灰楔近似刻在白面上，局部窄亮与暗同强，白布中间宽面不足。",
+        "action": "保胸袖体积，宽浅主面配少量内弯短谷。",
+        "regression": "1×白布有柔软宽面，4×折谷不贯穿袖片。",
+        "evidence": [
+          "top",
+          "upper"
+        ]
+      },
+      {
+        "id": "ge26-style-bottom",
+        "domain": "style",
+        "criterion": "bottom",
+        "points": 14,
+        "component": "深长片折纹",
+        "location": "双侧羽叶状长片",
+        "layer": "bottom",
+        "side": "双侧",
+        "source": "N3/N5深布面、1017384-430",
+        "observation": "长片多条平行尖楔/亮棱堆成叶脉，局部更像羽毛或硬壳，原生深布宽明暗加局部短压影的节奏不足。",
+        "action": "在设计恢复宽片后按腰后垂重做宽主面，细尾只留少量短回光。",
+        "regression": "1×读布片而非羽片，4×每谷可追来源。",
+        "evidence": [
+          "bottom",
+          "lower"
+        ]
+      },
+      {
+        "id": "ge26-style-ankle",
+        "domain": "style",
+        "criterion": "ankle",
+        "points": 8,
+        "component": "白腿套堆褶与彩底",
+        "location": "两小腿套",
+        "layer": "shoes",
+        "side": "双侧",
+        "source": "N5 shoes15皮面/N1白布、1017290-421",
+        "observation": "腿套以等强横斜月牙谷重复，局部白亮面像规则折纸；同轮原生布面宽窄/虚实变化更大。彩底配色本身不扣。",
+        "action": "按膝踝挤压分堆褶主组，缩短次谷并留宽亮面。",
+        "regression": "1×白套松软，4×堆褶高低不同不整圈贯穿。",
+        "evidence": [
+          "ankle",
+          "lower"
+        ]
+      },
+      {
+        "id": "ge26-style-tail",
+        "domain": "style",
+        "criterion": "lower",
+        "points": 6,
+        "component": "毛尾面",
+        "location": "画左腿后弧尾",
+        "layer": "accessories",
+        "side": "画左下",
+        "source": "standard2.18；N4发料分束",
+        "observation": "粗尾外有毛尖但内部主要长硬浅条贯弧，圆毛量与簇的转向较弱，发料/毛料未充分区别。",
+        "action": "先圆柱转面再分少量短簇，亮到内弯前停，不添密毛刺。",
+        "regression": "1×尾圆蓬，4×毛簇有根且不同长。",
+        "evidence": [
+          "lower",
+          "ref-standard"
+        ]
+      }
+    ]
+  },
+  "evaluation": {
+    "scores": {
+      "integration": {
+        "arithmetic": 99.2,
+        "total": 99.2,
+        "threshold": 98,
+        "cap": null,
+        "status": "passed",
+        "items": {
+          "overall": {
+            "id": "overall",
+            "label": "五套原生与全套",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "猫耳异瞳、手势、星效、短裙与尾均完整；新后发变宽属本轮实际变化。",
+            "action": "保轮廓与动作。",
+            "evidence": [
+              "overall",
+              "stage-1x",
+              "revision"
+            ],
+            "deductions": []
+          },
+          "hair": {
+            "id": "hair",
+            "label": "发型单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 92,
+            "observation": "前后发一细丝一平带，原尺寸材质阅读断层。",
+            "action": "统一卷面语言。",
+            "evidence": [
+              "hair",
+              "stage-1x"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-int-hair",
+                "points": 8
+              }
+            ]
+          },
+          "top": {
+            "id": "top",
+            "label": "上装单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "露肩、独立袖与领/胸连续，卸衣不带掉双手。",
+            "action": "改钟口保手臂出口。",
+            "evidence": [
+              "top",
+              "clothing-fit"
+            ],
+            "deductions": []
+          },
+          "bottom": {
+            "id": "bottom",
+            "label": "下装单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "短裙在髋下，长片在双腿外，没有透腿或错接尾根。",
+            "action": "恢复形制时保髋根。",
+            "evidence": [
+              "bottom",
+              "clothing-fit"
+            ],
+            "deductions": []
+          },
+          "head": {
+            "id": "head",
+            "label": "头",
+            "weight": 8,
+            "status": "scored",
+            "score": 100,
+            "observation": "两槽双向交换后耳发帽部仍完整，没有双眼双口，复原一致。",
+            "action": "保分槽。",
+            "evidence": [
+              "head",
+              "avatar-face",
+              "avatar-features"
+            ],
+            "deductions": []
+          },
+          "shoulder": {
+            "id": "shoulder",
+            "label": "肩",
+            "weight": 7,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+            "action": "保裸肩空隙。；保分离袖。",
+            "evidence": [
+              "shoulder"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "左指旁肩肤与白臂口分开，发/手遮边有止。",
+                "action": "保裸肩空隙。",
+                "evidence": [
+                  "shoulder"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "右大露肩到独立袖口可追，不与高领连。",
+                "action": "保分离袖。",
+                "evidence": [
+                  "shoulder"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "neck": {
+            "id": "neck",
+            "label": "颈",
+            "weight": 6,
+            "status": "scored",
+            "score": 100,
+            "observation": "深高领包短颈，颏/领不裂，换face仍接。",
+            "action": "保领内颈肤。",
+            "evidence": [
+              "neck",
+              "avatar-face"
+            ],
+            "deductions": []
+          },
+          "elbow": {
+            "id": "elbow",
+            "label": "肘",
+            "weight": 7,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+            "action": "保袖跟臂轴。；展钟口保屈轴。",
+            "evidence": [
+              "elbow"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "抬指臂弯在长袖内可追，腕从白口出。",
+                "action": "保袖跟臂轴。",
+                "evidence": [
+                  "elbow"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "外伸臂在宽袖内连至掌，不生额外肘。",
+                "action": "展钟口保屈轴。",
+                "evidence": [
+                  "elbow"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "wrist": {
+            "id": "wrist",
+            "label": "手腕",
+            "weight": 8,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+            "action": "保指口负形。；保掌袖前后。",
+            "evidence": [
+              "wrist"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "食指抬近嘴、其余指回收，白口在腕后。",
+                "action": "保指口负形。",
+                "evidence": [
+                  "wrist"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "外伸两指和拇指属于同掌，袖上口不穿掌。",
+                "action": "保掌袖前后。",
+                "evidence": [
+                  "wrist"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "ankle": {
+            "id": "ankle",
+            "label": "脚踝",
+            "weight": 6,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+            "action": "保足底支撑。；保远足倾角。",
+            "evidence": [
+              "ankle"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "近直腿入套入鞋，彩底在足下。",
+                "action": "保足底支撑。",
+                "evidence": [
+                  "ankle"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "屈腿深袜入套、远鞋跟着足倾，未镜像近鞋。",
+                "action": "保远足倾角。",
+                "evidence": [
+                  "ankle"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "upper": {
+            "id": "upper",
+            "label": "上半身",
+            "weight": 9,
+            "status": "scored",
+            "score": 100,
+            "observation": "星效在背景，身体无物理挂线误连，额发问题归hair。",
+            "action": "保星和手/头间隙。",
+            "evidence": [
+              "upper"
+            ],
+            "deductions": []
+          },
+          "lower": {
+            "id": "lower",
+            "label": "下半身",
+            "weight": 9,
+            "status": "scored",
+            "score": 100,
+            "observation": "尾在腿后，裙前挂链和长片末星可定位，细件遗漏归设计。",
+            "action": "补带扣保持所属根。",
+            "evidence": [
+              "lower"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "design": {
+        "arithmetic": 91.43,
+        "total": 91.43,
+        "threshold": 95,
+        "cap": null,
+        "status": "needs_repair",
+        "items": {
+          "ref-a-pose": {
+            "id": "ref-a-pose",
+            "label": "A-Pose 三视图",
+            "group": "turnaround",
+            "source": "ai-reference/gemini/a-pose.png",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "三视可核后发容量/双袖/尾和衣层归属，不采用中性站腿和隐藏后扣替代原作。",
+            "action": "保屈腿与两手。",
+            "evidence": [
+              "ref-a-pose"
+            ],
+            "deductions": []
+          },
+          "ref-body-standard": {
+            "id": "ref-body-standard",
+            "label": "标准人体参考",
+            "group": "bodyReference",
+            "source": "ai-reference/gemini/body-standard.png",
+            "weight": 5,
+            "status": "scored",
+            "score": 100,
+            "observation": "指嘴旁/外伸掌/一腿直一腿屈的意图对应，合理中度适配不扣。",
+            "action": "保支撑近足。",
+            "evidence": [
+              "ref-body-standard",
+              "structure"
+            ],
+            "deductions": []
+          },
+          "ref-drawing-study-01-hair": {
+            "id": "ref-drawing-study-01-hair",
+            "label": "发型分解",
+            "group": "studyHair",
+            "source": "ai-reference/gemini/drawing-study/01-hair.png",
+            "weight": 15,
+            "status": "scored",
+            "score": 86,
+            "observation": "新容量有改善，但散卷节奏和卷髻立体形仍有差。",
+            "action": "保容量，改卷组与短髻。",
+            "evidence": [
+              "ref-drawing-study-01-hair",
+              "hair",
+              "revision"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-curls",
+                "points": 9
+              },
+              {
+                "finding": "ge26-buns",
+                "points": 5
+              }
+            ]
+          },
+          "ref-drawing-study-02-garment-parts": {
+            "id": "ref-drawing-study-02-garment-parts",
+            "label": "服装单件与节点",
+            "group": "studyGarment",
+            "source": "ai-reference/gemini/drawing-study/02-garment-parts.png",
+            "weight": 17,
+            "status": "scored",
+            "score": 87,
+            "observation": "高领/白胸/紫交带/袖与短裙可定位，白裙布量和钟口展开不足。",
+            "action": "按两动作修口与白摆。",
+            "evidence": [
+              "ref-drawing-study-02-garment-parts",
+              "top",
+              "bottom"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-skirt",
+                "points": 8
+              },
+              {
+                "finding": "ge26-sleeves",
+                "points": 5
+              }
+            ]
+          },
+          "ref-drawing-study-03-dressing-sequence": {
+            "id": "ref-drawing-study-03-dressing-sequence",
+            "label": "逐层叠穿",
+            "group": "studyLayers",
+            "source": "ai-reference/gemini/drawing-study/03-dressing-sequence.png",
+            "weight": 18,
+            "status": "scored",
+            "score": 88,
+            "observation": "实际叠穿顺序成立；腰后宽紫内披片与细尾片被合并为深羽叶，按这一主层形差扣。",
+            "action": "先分宽片/细尾再分别挂星。",
+            "evidence": [
+              "ref-drawing-study-03-dressing-sequence",
+              "clothing-fit",
+              "bottom"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-panels",
+                "points": 12
+              }
+            ]
+          },
+          "ref-drawing-study-04-accessories": {
+            "id": "ref-drawing-study-04-accessories",
+            "label": "配饰细节",
+            "group": "studyAccessories",
+            "source": "ai-reference/gemini/drawing-study/04-accessories.png",
+            "weight": 15,
+            "status": "scored",
+            "score": 86,
+            "observation": "头/胸/交带/腰链/袖/角星和星效存在；单腿带、鞋扣结、独立耳坠缺项明确。",
+            "action": "按已见挂点补，勿采隐藏背夹和对称远套长链。",
+            "evidence": [
+              "ref-drawing-study-04-accessories",
+              "lower",
+              "ankle",
+              "head"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-thigh-band",
+                "points": 6
+              },
+              {
+                "finding": "ge26-shoe-hardware",
+                "points": 6
+              },
+              {
+                "finding": "ge26-earring",
+                "points": 2
+              }
+            ]
+          },
+          "ref-standard": {
+            "id": "ref-standard",
+            "label": "标准立绘",
+            "group": "portrait",
+            "source": "ai-reference/gemini/standard.jpg",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "猫耳异瞳、抬指和外伸两指、星效、短裙与尾身份仍在；已列发/衣/饰形制差按分解图记录。",
+            "action": "保标准动作。",
+            "evidence": [
+              "ref-standard",
+              "overall"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "style": {
+        "arithmetic": 94.58,
+        "total": 94.58,
+        "threshold": 95,
+        "cap": null,
+        "status": "needs_repair",
+        "items": {
+          "overall": {
+            "id": "overall",
+            "label": "五套原生与全套",
+            "weight": 10,
+            "status": "scored",
+            "score": 100,
+            "observation": "深衣、白内面、肤和金件可分；后发/衣片/毛尾的表面问题按本区分别计。",
+            "action": "保主次。",
+            "evidence": [
+              "overall",
+              "stage-1x"
+            ],
+            "deductions": []
+          },
+          "hair": {
+            "id": "hair",
+            "label": "发型单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 78,
+            "observation": "前密丝/平髻/带状后卷缺统一转面。",
+            "action": "按主卷建面。",
+            "evidence": [
+              "hair",
+              "head"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-style-hair",
+                "points": 22
+              }
+            ]
+          },
+          "top": {
+            "id": "top",
+            "label": "上装单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 92,
+            "observation": "白袖里和胸片长浅楔较硬且齐。",
+            "action": "宽面配短内谷。",
+            "evidence": [
+              "top"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-style-top",
+                "points": 8
+              }
+            ]
+          },
+          "bottom": {
+            "id": "bottom",
+            "label": "下装单件",
+            "weight": 10,
+            "status": "scored",
+            "score": 86,
+            "observation": "深长片的尖亮棱近羽脉。",
+            "action": "按布片重定宽面。",
+            "evidence": [
+              "bottom"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-style-bottom",
+                "points": 14
+              }
+            ]
+          },
+          "head": {
+            "id": "head",
+            "label": "头",
+            "weight": 8,
+            "status": "scored",
+            "score": 100,
+            "observation": "粉/金异瞳左右正确，睑线与瞳点不同，闭口短线无大白牙。",
+            "action": "保异瞳与微笑。",
+            "evidence": [
+              "head"
+            ],
+            "deductions": []
+          },
+          "shoulder": {
+            "id": "shoulder",
+            "label": "肩",
+            "weight": 7,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+            "action": "保暖肤。；保短接触边。",
+            "evidence": [
+              "shoulder"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "肤面暖与白袖口不同，短暖接影未绕全肩。",
+                "action": "保暖肤。",
+                "evidence": [
+                  "shoulder"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "右肤/深袖/白褶各自有边，不多描隐藏后肩。",
+                "action": "保短接触边。",
+                "evidence": [
+                  "shoulder"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "neck": {
+            "id": "neck",
+            "label": "颈",
+            "weight": 6,
+            "status": "scored",
+            "score": 100,
+            "observation": "深领有V转面，金线到胸边止，颏下短影没有整圈黑。",
+            "action": "保高领厚度。",
+            "evidence": [
+              "neck"
+            ],
+            "deductions": []
+          },
+          "elbow": {
+            "id": "elbow",
+            "label": "肘",
+            "weight": 7,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+            "action": "修面保肘。；保两面。",
+            "evidence": [
+              "elbow"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "袖硬楔在top计，肘内遮边仍可读。",
+                "action": "修面保肘。",
+                "evidence": [
+                  "elbow"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "右袖内深面与外白面区分，硬折统一归top。",
+                "action": "保两面。",
+                "evidence": [
+                  "elbow"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "wrist": {
+            "id": "wrist",
+            "label": "手腕",
+            "weight": 8,
+            "status": "scored",
+            "score": 100,
+            "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+            "action": "保短指影。；保掌指根。",
+            "evidence": [
+              "wrist"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 100,
+                "observation": "抬指用短暖线，不沿所有指缝画粗黑。",
+                "action": "保短指影。",
+                "evidence": [
+                  "wrist"
+                ],
+                "deductions": []
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 100,
+                "observation": "张指掌侧有浅暖面，两长指不靠重复轮廓撑开。",
+                "action": "保掌指根。",
+                "evidence": [
+                  "wrist"
+                ],
+                "deductions": []
+              }
+            }
+          },
+          "ankle": {
+            "id": "ankle",
+            "label": "脚踝",
+            "weight": 6,
+            "status": "scored",
+            "score": 92,
+            "observation": "左右同位逐侧记录并取较低侧，具体证据见两侧行。",
+            "action": "缩短次谷。；沿屈轴变组。",
+            "evidence": [
+              "ankle"
+            ],
+            "sides": {
+              "screenLeft": {
+                "status": "scored",
+                "score": 92,
+                "observation": "白腿套多组等强月牙谷。",
+                "action": "缩短次谷。",
+                "evidence": [
+                  "ankle"
+                ],
+                "deductions": [
+                  {
+                    "finding": "ge26-style-ankle",
+                    "points": 8
+                  }
+                ]
+              },
+              "screenRight": {
+                "status": "scored",
+                "score": 92,
+                "observation": "远套堆褶也近同强重复，彩底色族本身不扣。",
+                "action": "沿屈轴变组。",
+                "evidence": [
+                  "ankle"
+                ],
+                "deductions": [
+                  {
+                    "finding": "ge26-style-ankle",
+                    "points": 8
+                  }
+                ]
+              }
+            }
+          },
+          "upper": {
+            "id": "upper",
+            "label": "上半身",
+            "weight": 9,
+            "status": "scored",
+            "score": 100,
+            "observation": "星具短硬金边/四色面，与衣面可分，不将衣折问题再扣上身。",
+            "action": "保星金属短亮。",
+            "evidence": [
+              "upper"
+            ],
+            "deductions": []
+          },
+          "lower": {
+            "id": "lower",
+            "label": "下半身",
+            "weight": 9,
+            "status": "scored",
+            "score": 94,
+            "observation": "尾毛内部长硬条削弱圆簇体积，裙/腿套问题不重复。",
+            "action": "先毛量再短簇。",
+            "evidence": [
+              "lower"
+            ],
+            "deductions": [
+              {
+                "finding": "ge26-style-tail",
+                "points": 6
+              }
+            ]
+          }
+        }
+      },
+      "body": {
+        "arithmetic": 100,
+        "total": 100,
+        "threshold": 95,
+        "cap": null,
+        "status": "passed",
+        "items": {
+          "proportion": {
+            "id": "proportion",
+            "label": "原生比例与几何体面",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "默认躯干和同轮立腿尺度对照，角色胸腰髋/肢段无可证长度断裂，抬腿透视可解释。",
+            "action": "保原生尺度。",
+            "evidence": [
+              "structure",
+              "anatomy-parts"
+            ],
+            "deductions": []
+          },
+          "joints": {
+            "id": "joints",
+            "label": "双侧关节与肢段连续",
+            "weight": 25,
+            "status": "scored",
+            "score": 100,
+            "observation": "独立双臂/手和前后腿的肩肘腕髋膝踝相连，膝短线位于屈点。",
+            "action": "保实际关节轴。",
+            "evidence": [
+              "structure",
+              "anatomy-parts"
+            ],
+            "deductions": []
+          },
+          "support": {
+            "id": "support",
+            "label": "重心、动作自然度与接触",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "近直腿承重，远足可离地；抬指/两指掌的各根同属一个腕掌。",
+            "action": "保近足底和掌指根。",
+            "evidence": [
+              "structure",
+              "wrist",
+              "ankle"
+            ],
+            "deductions": []
+          },
+          "surface": {
+            "id": "surface",
+            "label": "原生轮廓、线条和肤面",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "肤明暗随臂腿轴，屈肘内短暖影未割断轮廓；没有另证大面积肌理噪声。",
+            "action": "保简洁暖面。",
+            "evidence": [
+              "structure",
+              "anatomy-parts"
+            ],
+            "deductions": []
+          },
+          "pose": {
+            "id": "pose",
+            "label": "标准立绘姿态还原",
+            "weight": 15,
+            "status": "scored",
+            "score": 100,
+            "observation": "头微偏、指唇旁、右掌外伸、远腿后屈均保留，不以木偶角度精确相同为标准。",
+            "action": "保原意。",
+            "evidence": [
+              "ref-body-standard",
+              "structure"
+            ],
+            "deductions": []
+          }
+        }
+      },
+      "clothed": {
+        "arithmetic": 100,
+        "total": 100,
+        "threshold": 95,
+        "cap": null,
+        "status": "passed",
+        "items": {
+          "proportion": {
+            "id": "proportion",
+            "label": "轮廓、比例与几何体面",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "短衣围胸/交带围胸下、短裙在髋、分袖跟臂，卸加不改人体比例。",
+            "action": "修设计形时锁人体。",
+            "evidence": [
+              "clothing-fit",
+              "top",
+              "bottom"
+            ],
+            "deductions": []
+          },
+          "joints": {
+            "id": "joints",
+            "label": "关节层次与转折",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "两裸肩/独立臂口、腕与腿套鞋口都对实际肢段，未见多肘断腕。",
+            "action": "保袖独立和脚轴。",
+            "evidence": [
+              "clothing-fit",
+              "shoulder",
+              "elbow",
+              "wrist",
+              "ankle"
+            ],
+            "deductions": []
+          },
+          "support": {
+            "id": "support",
+            "label": "承重、重心与肢体接触",
+            "weight": 20,
+            "status": "scored",
+            "score": 100,
+            "observation": "袖尖从臂根垂、腰链两弧有根、星接各片尖，近鞋支持直腿。",
+            "action": "修挂饰仍保受重点。",
+            "evidence": [
+              "clothing-fit",
+              "lower",
+              "ankle"
+            ],
+            "deductions": []
+          },
+          "fabric": {
+            "id": "fabric",
+            "label": "衣物层叠、受力与褶向",
+            "weight": 25,
+            "status": "scored",
+            "score": 100,
+            "observation": "当前袖/裙/长片各有可追挂根；长片形制不足在设计、羽脉表面在style，未另证拓扑自相交。",
+            "action": "保根部遮挡后修宽片。",
+            "evidence": [
+              "clothing-fit",
+              "bottom",
+              "top"
+            ],
+            "deductions": []
+          },
+          "light": {
+            "id": "light",
+            "label": "轮廓收笔、明暗与材质转面",
+            "weight": 15,
+            "status": "scored",
+            "score": 100,
+            "observation": "身体前后与衣面受光没有另造成反关节或体块倒折；已列硬楔不机械再扣。",
+            "action": "保几何再改材质。",
+            "evidence": [
+              "top",
+              "bottom",
+              "lower"
+            ],
+            "deductions": []
+          }
+        }
+      }
+    },
+    "fidelity": 91.43,
+    "humanStructure": 100,
+    "checks": {
+      "nativeCalibration": {
+        "status": "complete",
+        "evidence": [
+          "stage-1x",
+          "overall"
+        ],
+        "observation": "正式N1–N5固定组顺序/搭配完整。",
+        "action": "保持同组。"
+      },
+      "faceOnAI": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face"
+        ],
+        "observation": "角色换N1face后脸颊/耳轮变化而异瞳微笑保留，发领锁定，复原原脸。",
+        "action": "保分槽。"
+      },
+      "faceOnNative": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face"
+        ],
+        "observation": "N1换角色face，发/原生眼口未变，首末恢复原生脸。",
+        "action": "保同姿态。"
+      },
+      "expressionOnAI": {
+        "status": "complete",
+        "evidence": [
+          "avatar-features"
+        ],
+        "observation": "换N1features后异瞳确变原生深瞳笑口，脸外轮和耳/发不动，复原异瞳闭口。",
+        "action": "保表情锚。"
+      },
+      "expressionOnNative": {
+        "status": "complete",
+        "evidence": [
+          "avatar-features"
+        ],
+        "observation": "N1换入粉金异瞳闭口，原脸轮/发保留并复原。",
+        "action": "保双向分件。"
+      },
+      "restoration": {
+        "status": "complete",
+        "evidence": [
+          "avatar-face",
+          "avatar-features"
+        ],
+        "observation": "四组首末目视一致，0/2与3/5真实层列表相同。",
+        "action": "保图与层复核。"
+      },
+      "layering": {
+        "status": "complete",
+        "evidence": [
+          "clothing-fit"
+        ],
+        "observation": "卸上装留下双手/裸肩和下装，卸下装露身体腿，复原各衣；卸饰件耳尾/星消失但发髻仍在。",
+        "action": "保衣/发/饰语义槽。"
+      },
+      "bodyComparators": {
+        "status": "complete",
+        "evidence": [
+          "structure",
+          "anatomy-parts",
+          "ref-body-standard"
+        ],
+        "observation": "默认校胸腰髋，N4屈腿足/原生屈臂与独立臂腿层校投影，不能由裙挡根段虚构缺陷。",
+        "action": "保自然适配。"
+      }
+    },
+    "components": [
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.1",
+        "component": "画面右大头星",
+        "side": "右髻前",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "大四角头星分面压髻/耳根，金边内色独立。",
+        "action": "保四尖和遮根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.2",
+        "component": "头星下小菱坠",
+        "side": "头星下",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "细挂菱在发侧有根，不从耳垂出。",
+        "action": "保其独立起点。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.3",
+        "component": "耳侧小星耳坠",
+        "side": "右耳下",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "ref-standard"
+        ],
+        "observation": "另一个更内低的小耳坠未独立辨出。",
+        "action": "只补原露小段。",
+        "finding": "ge26-earring"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.4",
+        "component": "胸口四角星",
+        "side": "胸",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "胸星在白片前可辨，不在深领后。",
+        "action": "保星尖与白面。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.5",
+        "component": "交叉腰带星扣",
+        "side": "交带",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "中央小扣/下彩星分上下，腹在后。",
+        "action": "保扣压带。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.6",
+        "component": "画面左袖星",
+        "side": "左腕",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "彩星贴白口/深袖交界且手在前。",
+        "action": "保挂位。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.7",
+        "component": "画面右袖小金星",
+        "side": "右上袖",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "较小金星线索在深袖上，非左大彩星镜像。",
+        "action": "保大小不同。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.8",
+        "component": "腰链三挂点与弧垂",
+        "side": "腰链",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "三挂点与两弧链可追，背链不补。",
+        "action": "保根与高低。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.8.1",
+        "component": "画面左腰挂点",
+        "side": "左腰点",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "左点在腰围边，链向左垂。",
+        "action": "不移至裙尖。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.8.2",
+        "component": "腰前中挂点",
+        "side": "腰中点",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "中小星接两弧，压深围片。",
+        "action": "保中点。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.8.3",
+        "component": "画面右腰挂点",
+        "side": "右腰点",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右挂点邻白裙，接右星。",
+        "action": "保环/星叠接。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.9",
+        "component": "画面左腰大星坠",
+        "side": "左腰星",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "左较低小星落深片前，链有起点。",
+        "action": "保较右低。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.10",
+        "component": "画面右腰大星坠",
+        "side": "右腰星",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右大星在白裙上方前景，未接长片末。",
+        "action": "保独立腰根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.11",
+        "component": "画面左披片末端双坠",
+        "side": "左片末",
+        "status": "defect",
+        "evidence": [
+          "bottom",
+          "ref-standard"
+        ],
+        "observation": "末大星在片外，但宽片/细尾归属尚不足。",
+        "action": "先分两类片再归坠。",
+        "finding": "ge26-panels"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.11.1",
+        "component": "左披片上小菱",
+        "side": "左小连接",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "片尖下小连接件可见，不补发后隐藏节点。",
+        "action": "保比星小。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.11.2",
+        "component": "左披片下大星",
+        "side": "左下星",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "下星周围透底，色面不连片。",
+        "action": "保背景缝。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.12",
+        "component": "画面右披片末端双坠",
+        "side": "右片末",
+        "status": "defect",
+        "evidence": [
+          "bottom",
+          "ref-standard"
+        ],
+        "observation": "末星在腿外低处，但现长片合并为羽叶。",
+        "action": "先分片再接真实末端。",
+        "finding": "ge26-panels"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.12.1",
+        "component": "右披片上小菱",
+        "side": "右小连接",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "小金环/菱线索在片尖后起。",
+        "action": "保细连接。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.12.2",
+        "component": "右披片下大星",
+        "side": "右下星",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "下大星比腰星低，未接鞋。",
+        "action": "保各自根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.13",
+        "component": "画面左大腿带与垂饰",
+        "side": "左大腿",
+        "status": "defect",
+        "evidence": [
+          "lower",
+          "ref-standard"
+        ],
+        "observation": "细串存在，但带和前星未落实。",
+        "action": "补单侧横带/前星。",
+        "finding": "ge26-thigh-band"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.13.1",
+        "component": "单侧大腿带本体",
+        "side": "腿带",
+        "status": "defect",
+        "evidence": [
+          "lower"
+        ],
+        "observation": "缺可读深紫横带绕腿。",
+        "action": "按腿曲面加已见段。",
+        "finding": "ge26-thigh-band"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.13.2",
+        "component": "腿带下菱串",
+        "side": "腿菱串",
+        "status": "defect",
+        "evidence": [
+          "lower"
+        ],
+        "observation": "细菱可见却缺前星/带根。",
+        "action": "接到前星下。",
+        "finding": "ge26-thigh-band"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.14",
+        "component": "画面左腿套星链",
+        "side": "左腿套",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "套口小星与短下坠可定位，非鞋袢。",
+        "action": "保根在套口。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.15",
+        "component": "画面右腿套星饰",
+        "side": "右腿套",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右小星压窄在斜套口，未强补完整对称长链。",
+        "action": "保遮段。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.16",
+        "component": "画面左鞋外侧结与扣",
+        "side": "近鞋件",
+        "status": "defect",
+        "evidence": [
+          "ankle",
+          "ref-standard"
+        ],
+        "observation": "横袢扣和侧后结存在感不足。",
+        "action": "补原露扣结。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.16.1",
+        "component": "左鞋袢扣",
+        "side": "近鞋扣",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "小金扣未与鞋壳分明。",
+        "action": "落实短横袢与金框。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.16.2",
+        "component": "左鞋侧后结",
+        "side": "近鞋结",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "套边小深片不足表明鞋后短结翼尾。",
+        "action": "补有鞋根的露结。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.17",
+        "component": "画面右鞋侧扣与结",
+        "side": "远鞋件",
+        "status": "defect",
+        "evidence": [
+          "ankle",
+          "ref-standard"
+        ],
+        "observation": "原长金侧扣与被遮结尾未充分对应。",
+        "action": "按实际远足投影补。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.17.1",
+        "component": "右鞋外侧袢扣",
+        "side": "远长扣",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "侧壁主要整蓝暗面，长扣不显。",
+        "action": "补顺鞋侧的长环暗孔。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.17.2",
+        "component": "右鞋侧后结",
+        "side": "远后结",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "原少量结尾不够明确，不要求完整隐藏翼。",
+        "action": "只补原露尾。",
+        "finding": "ge26-shoe-hardware"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/accessories.md",
+        "section": "4.18",
+        "component": "悬浮四角星光",
+        "side": "外星效",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "左右两颗漂浮星无挂线，与头手留隙。",
+        "action": "保效果层。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.1",
+        "component": "脸底与下颌",
+        "side": "脸颏",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "暖脸圆颊/小颏被蓝发包围，颈共边连。",
+        "action": "保微侧转。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.2",
+        "component": "眉毛",
+        "side": "眉",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "露短浅眉未跨发缝连成八字。",
+        "action": "保只见段。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.3",
+        "component": "画面左粉色眼",
+        "side": "左眼",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "粉瞳正确，有眼白与深顶。",
+        "action": "不互换。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.4",
+        "component": "画面右金色眼",
+        "side": "右眼",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "暖金瞳正确，略高与视线相容。",
+        "action": "保金瞳。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.5",
+        "component": "鼻颊与小嘴",
+        "side": "鼻口",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "淡鼻、小闭笑与抬指留空，无白牙。",
+        "action": "保轻微笑。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.6",
+        "component": "颈与露肩",
+        "side": "颈肩",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "高领含颈、双裸肩与独立臂口各分开。",
+        "action": "保露肤。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.7",
+        "component": "画面左手",
+        "side": "左手",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "食指抬至口旁，其他指回收。",
+        "action": "保腕指根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.8",
+        "component": "画面右手",
+        "side": "右手",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "两长指和拇指外展，掌面同腕。",
+        "action": "保非同手镜像。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.9",
+        "component": "双腿露肤",
+        "side": "双腿",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "近直远屈，袜段仅远侧露，无双侧无据高袜。",
+        "action": "保投影。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.10",
+        "component": "头顶发帽与呆毛",
+        "side": "冠呆毛",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "一根回钩呆毛有冠根，非孤立月牙。",
+        "action": "保短束。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.11",
+        "component": "中央尖刘海",
+        "side": "额发",
+        "status": "defect",
+        "evidence": [
+          "head",
+          "hair"
+        ],
+        "observation": "中央尖片不等长、两眼仍露，细丝过密属画风。",
+        "action": "减长丝保主尖。",
+        "finding": "ge26-style-hair"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.12",
+        "component": "画面左发髻",
+        "side": "左髻",
+        "status": "defect",
+        "evidence": [
+          "head"
+        ],
+        "observation": "左较小但平圆刻纹像徽章。",
+        "action": "短卷相叠。",
+        "finding": "ge26-buns"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.13",
+        "component": "画面右发髻",
+        "side": "右髻",
+        "status": "defect",
+        "evidence": [
+          "head"
+        ],
+        "observation": "右较大受星遮，但卷团变圆盘。",
+        "action": "保遮根重建翻梢。",
+        "finding": "ge26-buns"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.14",
+        "component": "框脸鬓束",
+        "side": "鬓",
+        "status": "defect",
+        "evidence": [
+          "upper",
+          "hair"
+        ],
+        "observation": "右长鬓至腹旁，左受抬手遮，亮丝偏长。",
+        "action": "保长度减细丝。",
+        "finding": "ge26-style-hair"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.15",
+        "component": "后发大容量",
+        "side": "后发",
+        "status": "defect",
+        "evidence": [
+          "revision",
+          "hair"
+        ],
+        "observation": "容量扩大是真的，仍以平带主组替代多散卷。",
+        "action": "保新宽度改非对称分组。",
+        "finding": "ge26-curls"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.16",
+        "component": "散发回卷",
+        "side": "外回卷",
+        "status": "defect",
+        "evidence": [
+          "hair",
+          "ref-standard"
+        ],
+        "observation": "大孔增加但少数组环过规则。",
+        "action": "大小/方向错开。",
+        "finding": "ge26-curls"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.17",
+        "component": "猫耳双外壳与内毛",
+        "side": "猫耳",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "两耳高于冠，粉内面与浅毛片可分，根在发后。",
+        "action": "保不长在髻上。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.17.1",
+        "component": "画面左猫耳",
+        "side": "左耳",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "左外倾较低，髻在后下。",
+        "action": "保倾角。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.17.2",
+        "component": "画面右猫耳",
+        "side": "右耳",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右较高，根受头星遮，未补完整根线。",
+        "action": "保遮根。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/face-hair.md",
+        "section": "2.18",
+        "component": "蓝紫毛尾",
+        "side": "毛尾",
+        "status": "defect",
+        "evidence": [
+          "lower"
+        ],
+        "observation": "尾从裙后向左腿后回弯，毛尖有但面偏硬长条。",
+        "action": "先圆毛量再短簇。",
+        "finding": "ge26-style-tail"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.1",
+        "component": "深紫立领",
+        "side": "领",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "深高领中V有金边，发遮两边。",
+        "action": "不补背扣。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.2",
+        "component": "白色胸前嵌片",
+        "side": "白胸",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "白尖片在深衣中，胸星在前，不当肤窗。",
+        "action": "保白/肤差。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.3",
+        "component": "深色短上衣",
+        "side": "短衣",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "深胸衣贴体留双肩，腰下腹肤可见。",
+        "action": "保短衣边。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.4",
+        "component": "紫色交叉腰带",
+        "side": "交带",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "紫带交于胸下，中央星扣压交点。",
+        "action": "保两层绕侧。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.5",
+        "component": "露腹边与腰间肤面",
+        "side": "露腹",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "腹肤在衣下裙上，肚脐不当金链根。",
+        "action": "保负形。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.6",
+        "component": "画面左白上臂袖口",
+        "side": "左臂口",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "白短口随抬臂斜，小褶独立于腕口。",
+        "action": "保独立套。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.7",
+        "component": "画面右白上臂袖口",
+        "side": "右臂口",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "右白褶口在肩下、发后，裸肩未被盖。",
+        "action": "保斜口。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.8",
+        "component": "画面左深色喇叭袖",
+        "side": "左钟袖",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "ref-standard"
+        ],
+        "observation": "白内面偏窄叶形，展开量不足。",
+        "action": "展腕后宽钟口。",
+        "finding": "ge26-sleeves"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.9",
+        "component": "画面右深色喇叭袖",
+        "side": "右钟袖",
+        "status": "defect",
+        "evidence": [
+          "top",
+          "ref-standard"
+        ],
+        "observation": "当前近收袋形，原宽口展开弱。",
+        "action": "保掌外伸改口形。",
+        "finding": "ge26-sleeves"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.10",
+        "component": "白色袖内衬与腕褶",
+        "side": "白里腕褶",
+        "status": "defect",
+        "evidence": [
+          "wrist",
+          "top"
+        ],
+        "observation": "大白里与小腕褶两层在，但钟口量不足。",
+        "action": "白里在深面内返。",
+        "finding": "ge26-sleeves"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.11",
+        "component": "白色短层裙",
+        "side": "短白裙",
+        "status": "defect",
+        "evidence": [
+          "bottom",
+          "ref-standard"
+        ],
+        "observation": "露布量小，缩为圆瓣小边。",
+        "action": "补原右侧宽层。",
+        "finding": "ge26-skirt"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.12",
+        "component": "深色前围片",
+        "side": "前围片",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "深尖片压白裙，双金边与偏侧尖可辨。",
+        "action": "保不完全对称。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.13",
+        "component": "画面左后垂披片",
+        "side": "左后片",
+        "status": "defect",
+        "evidence": [
+          "bottom"
+        ],
+        "observation": "深羽叶代替宽片/紫内面与细尾区分。",
+        "action": "先分两类。",
+        "finding": "ge26-panels"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.14",
+        "component": "画面右后垂披片",
+        "side": "右后片",
+        "status": "defect",
+        "evidence": [
+          "bottom"
+        ],
+        "observation": "原更宽紫内转面不足，细尾与宽片未分足。",
+        "action": "恢复宽内面和旁尾。",
+        "finding": "ge26-panels"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.15",
+        "component": "画面左白腿套",
+        "side": "左腿套",
+        "status": "defect",
+        "evidence": [
+          "ankle"
+        ],
+        "observation": "包小腿压鞋口，重复月牙谷偏齐。",
+        "action": "分主次堆褶。",
+        "finding": "ge26-style-ankle"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.16",
+        "component": "画面右袜段与白腿套",
+        "side": "右套深袜",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "深袜在右白套内且只该侧露，套随屈足倾。",
+        "action": "保袜套不同件。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.17",
+        "component": "画面左厚底鞋",
+        "side": "近鞋",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "厚彩底在足下，外侧扣结不足归配件。",
+        "action": "保底厚再补件。"
+      },
+      {
+        "source": "ai-reference/gemini/fashion-design/garments.md",
+        "section": "3.18",
+        "component": "画面右厚底鞋",
+        "side": "远鞋",
+        "status": "fits",
+        "evidence": [
+          "ref-standard",
+          "clothing-fit"
+        ],
+        "observation": "远足斜向与厚彩侧底可读，未复制近鞋正面。",
+        "action": "保倾角与后跟。"
+      }
+    ],
+    "findings": [
+      {
+        "id": "ge26-curls",
+        "domain": "design",
+        "criterion": "ref-drawing-study-01-hair",
+        "points": 9,
+        "component": "长后发散卷",
+        "location": "双侧腰至大腿外",
+        "layer": "back-hair",
+        "side": "双侧",
+        "source": "standard；2.15/2.16；01-05/06",
+        "observation": "本轮后发确已扩大，外环也增加；现稿仍以近对称的少数宽S带/封闭椭圆环为主，原作右侧更外扩、大小不等的多组外抛回钩和分叉尾不足。细丝数可减，但主散卷节奏不能统一成等规回环。",
+        "action": "保新容量，重分左右不对称的大卷组、长回钩和少量分叉，先负形后表面。",
+        "regression": "1×散卷有大小和方向变化，4×每条回卷有根且被袖遮处断。",
+        "evidence": [
+          "revision",
+          "hair",
+          "ref-standard",
+          "ref-drawing-study-01-hair"
+        ]
+      },
+      {
+        "id": "ge26-buns",
+        "domain": "design",
+        "criterion": "ref-drawing-study-01-hair",
+        "points": 5,
+        "component": "双侧卷髻",
+        "location": "猫耳后下",
+        "layer": "front-hair",
+        "side": "双侧",
+        "source": "standard；2.12/2.13；01-04",
+        "observation": "当前髻主要是圆盘内画同心多边螺纹，原作较小左翘髻与右外翻卷团的发束体积被徽章般圆盘读法替代。",
+        "action": "以互叠短卷面和翻出的梢建髻，保左小右大且右星遮根，不在平圆内刻螺纹。",
+        "regression": "1×看出卷发团非圆徽章，4×短遮边止下一束。",
+        "evidence": [
+          "head",
+          "hair",
+          "ref-standard",
+          "ref-drawing-study-01-hair"
+        ]
+      },
+      {
+        "id": "ge26-skirt",
+        "domain": "design",
+        "criterion": "ref-drawing-study-02-garment-parts",
+        "points": 8,
+        "component": "白短层裙",
+        "location": "前围片后、右大腿前",
+        "layer": "bottom",
+        "side": "下摆",
+        "source": "standard；3.11；02白裙/摆口",
+        "observation": "现白裙大多缩为紧贴深围片的一圈小圆瓣和窄边，原作右腿前有更宽的短层白布和大起伏层边，主要可见布量不足。",
+        "action": "保深围片压前，展开原右侧白布量与不等高宽褶，不机械凑生成层数。",
+        "regression": "1×围片后有独立白短裙，4×各层前后成立不成贴花。",
+        "evidence": [
+          "bottom",
+          "lower",
+          "ref-standard",
+          "ref-drawing-study-02-garment-parts"
+        ]
+      },
+      {
+        "id": "ge26-sleeves",
+        "domain": "design",
+        "criterion": "ref-drawing-study-02-garment-parts",
+        "points": 5,
+        "component": "喇叭袖口白内面",
+        "location": "两腕后下方",
+        "layer": "top",
+        "side": "双侧",
+        "source": "standard；3.8/3.9/3.10；02袖口",
+        "observation": "左袖内面现偏长窄叶形、右袖更近收拢袋形，原作的较宽三角钟口与白里翻面展开不足；手自然倾角差不扣。",
+        "action": "按两臂不同姿势分别展钟口，白里在深袖内返，不改手势。",
+        "regression": "1×宽钟口有开敞感，4×腕出口与袖尖不串成一条线。",
+        "evidence": [
+          "top",
+          "wrist",
+          "ref-standard",
+          "ref-drawing-study-02-garment-parts"
+        ]
+      },
+      {
+        "id": "ge26-panels",
+        "domain": "design",
+        "criterion": "ref-drawing-study-03-dressing-sequence",
+        "points": 12,
+        "component": "腰后宽披片与细尾片",
+        "location": "双髋外至膝旁",
+        "layer": "bottom",
+        "side": "双侧",
+        "source": "standard；3.13/3.14；02长片与03第4步",
+        "observation": "现稿两侧多为黑紫尖长羽叶，宽披片内的大紫面/金边与旁侧细长尾片没有充分分成原作的两类轮廓；不能把所有长角和星坠接在同一羽叶上。",
+        "action": "先分腰后宽披布的深外/紫内面，再独立旁侧细尾片；各尖端分别接已见星坠。",
+        "regression": "1×宽片与细尾两类可辨，4×每个星根可追到自己的片，隐藏背扣不补。",
+        "evidence": [
+          "bottom",
+          "lower",
+          "ref-standard",
+          "ref-drawing-study-03-dressing-sequence"
+        ]
+      },
+      {
+        "id": "ge26-thigh-band",
+        "domain": "design",
+        "criterion": "ref-drawing-study-04-accessories",
+        "points": 6,
+        "component": "单侧大腿带",
+        "location": "画左大腿上段",
+        "layer": "accessories",
+        "side": "画左",
+        "source": "standard；4.13及子项；04腿带",
+        "observation": "仅有细垂菱线索，原作围左大腿的深紫横带和前彩星未读成独立绑带；细串不能替代带体。",
+        "action": "补可见横带弧/前星并接原菱串，另一腿不加。",
+        "regression": "1×是绕腿带而非裙上垂线，4×侧边随腿曲面止。",
+        "evidence": [
+          "lower",
+          "ref-standard",
+          "ref-drawing-study-04-accessories"
+        ]
+      },
+      {
+        "id": "ge26-shoe-hardware",
+        "domain": "design",
+        "criterion": "ref-drawing-study-04-accessories",
+        "points": 6,
+        "component": "鞋外侧袢扣和结",
+        "location": "两鞋侧后",
+        "layer": "shoes",
+        "side": "双侧",
+        "source": "standard；4.16/4.17与子项；04鞋拆",
+        "observation": "当前两鞋多是深鞋壳加整段彩底，近鞋横袢小扣/外后结和远鞋较长金侧扣均不足；腿套外一小深片不是全部鞋结扣。",
+        "action": "分别按原已见侧补近横袢小扣/结尾与远长侧扣，隐藏结翼不展开。",
+        "regression": "1×扣件同款异透视，4×根接鞋侧、不接白腿套。",
+        "evidence": [
+          "ankle",
+          "ref-standard",
+          "ref-drawing-study-04-accessories"
+        ]
+      },
+      {
+        "id": "ge26-earring",
+        "domain": "design",
+        "criterion": "ref-drawing-study-04-accessories",
+        "points": 2,
+        "component": "独立耳侧小坠",
+        "location": "右耳下发侧",
+        "layer": "accessories",
+        "side": "画右",
+        "source": "standard；4.3；04缺独立耳坠须回原作",
+        "observation": "当前头星下细菱可见，耳垂旁另一个更内更低的小蓝灰坠未单独辨出；不以辅助星串证明耳坠已经存在。",
+        "action": "据原作仅补露出的内侧小坠与耳侧根，勿重复挂到头星。",
+        "regression": "4×两小件不同起点，1×不成密链。",
+        "evidence": [
+          "head",
+          "ref-standard",
+          "ref-drawing-study-04-accessories"
+        ]
+      },
+      {
+        "id": "ge26-int-hair",
+        "domain": "integration",
+        "criterion": "hair",
+        "points": 8,
+        "component": "新后发与前发的材料断层",
+        "location": "两侧大后卷",
+        "layer": "back-hair",
+        "side": "双侧",
+        "source": "N4发10；1014731-402",
+        "observation": "1×前发细密亮丝与后发大片等宽蓝紫色带像两种不同材料，后卷更像硬绸环；同轮原生卷发的主面/暗孔分工更一致。",
+        "action": "让前后发共享宽主面与短亮终止，保已增容量。",
+        "regression": "1×整组先读同一种发料，轮廓孔不被色带封。",
+        "evidence": [
+          "stage-1x",
+          "hair",
+          "head"
+        ]
+      },
+      {
+        "id": "ge26-style-hair",
+        "domain": "style",
+        "criterion": "hair",
+        "points": 22,
+        "component": "发组表面组织",
+        "location": "额发、圆髻和大后卷",
+        "layer": "front-hair/back-hair",
+        "side": "双侧",
+        "source": "N4卷发与1014731-482/402",
+        "observation": "额发密长亮丝，髻为平圆刻纹，新后卷为等宽平涂带：三者都未以卷腹/内返暗芯/短高光统一建体。原生即使简化也有变宽转面和局部停亮。",
+        "action": "大组各定外腹、内返面和短亮，额丝减密，髻用短交叠，新后卷色面不贯穿全长等宽。",
+        "regression": "4×各亮面随转折止，1×后发不读为平板带。",
+        "evidence": [
+          "hair",
+          "head",
+          "revision"
+        ]
+      },
+      {
+        "id": "ge26-style-top",
+        "domain": "style",
+        "criterion": "top",
+        "points": 8,
+        "component": "袖白里与胸白面",
+        "location": "双袖内面和胸片",
+        "layer": "top",
+        "side": "双侧",
+        "source": "N1 top1白面、1043298-421软袖",
+        "observation": "多条长尖浅灰楔近似刻在白面上，局部窄亮与暗同强，白布中间宽面不足。",
+        "action": "保胸袖体积，宽浅主面配少量内弯短谷。",
+        "regression": "1×白布有柔软宽面，4×折谷不贯穿袖片。",
+        "evidence": [
+          "top",
+          "upper"
+        ]
+      },
+      {
+        "id": "ge26-style-bottom",
+        "domain": "style",
+        "criterion": "bottom",
+        "points": 14,
+        "component": "深长片折纹",
+        "location": "双侧羽叶状长片",
+        "layer": "bottom",
+        "side": "双侧",
+        "source": "N3/N5深布面、1017384-430",
+        "observation": "长片多条平行尖楔/亮棱堆成叶脉，局部更像羽毛或硬壳，原生深布宽明暗加局部短压影的节奏不足。",
+        "action": "在设计恢复宽片后按腰后垂重做宽主面，细尾只留少量短回光。",
+        "regression": "1×读布片而非羽片，4×每谷可追来源。",
+        "evidence": [
+          "bottom",
+          "lower"
+        ]
+      },
+      {
+        "id": "ge26-style-ankle",
+        "domain": "style",
+        "criterion": "ankle",
+        "points": 8,
+        "component": "白腿套堆褶与彩底",
+        "location": "两小腿套",
+        "layer": "shoes",
+        "side": "双侧",
+        "source": "N5 shoes15皮面/N1白布、1017290-421",
+        "observation": "腿套以等强横斜月牙谷重复，局部白亮面像规则折纸；同轮原生布面宽窄/虚实变化更大。彩底配色本身不扣。",
+        "action": "按膝踝挤压分堆褶主组，缩短次谷并留宽亮面。",
+        "regression": "1×白套松软，4×堆褶高低不同不整圈贯穿。",
+        "evidence": [
+          "ankle",
+          "lower"
+        ]
+      },
+      {
+        "id": "ge26-style-tail",
+        "domain": "style",
+        "criterion": "lower",
+        "points": 6,
+        "component": "毛尾面",
+        "location": "画左腿后弧尾",
+        "layer": "accessories",
+        "side": "画左下",
+        "source": "standard2.18；N4发料分束",
+        "observation": "粗尾外有毛尖但内部主要长硬浅条贯弧，圆毛量与簇的转向较弱，发料/毛料未充分区别。",
+        "action": "先圆柱转面再分少量短簇，亮到内弯前停，不添密毛刺。",
+        "regression": "1×尾圆蓬，4×毛簇有根且不同长。",
+        "evidence": [
+          "lower",
+          "ref-standard"
+        ]
+      }
+    ],
+    "verdict": "needs_repair"
+  }
+}
