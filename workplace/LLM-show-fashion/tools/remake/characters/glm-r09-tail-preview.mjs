@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import {createRequire} from 'node:module';
+import {order,wrap,strip,namespace} from '../../fashion-character.mjs';
+import {glmTailLayers} from './glm-r6-tail.mjs';
+const sharp=createRequire(new URL('../../../../LLM-show-classic/tools/.deps/package.json',import.meta.url))('sharp');
+const out=new URL('../../../ai-workspace/workspace/glm/r09/',import.meta.url),parts=new URL('../parts/',out),newTail=glmTailLayers();
+const layers=[];
+for(const key of order)layers.push(namespace(newTail[key]??strip(await fs.readFile(new URL(key+'.svg',parts),'utf8')),'glm-r09-current-'+key));
+const svg=wrap(layers.join(''));
+await fs.writeFile(new URL('current-surface-check.svg',out),svg);
+await sharp(Buffer.from(svg),{density:216}).png().toFile(new URL('current-surface-check.png',out).pathname.slice(1));
+await sharp(Buffer.from(svg),{density:432}).extract({left:570,top:750,width:270,height:546}).png().toFile(new URL('current-tail-check.png',out).pathname.slice(1));

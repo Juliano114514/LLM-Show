@@ -1,0 +1,32 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
+const repo=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../../../..'),root=path.join(repo,'workplace/LLM-show-fashion'),work=path.join(root,'ai-workspace/workspace/deepseek'),frozen=path.join(root,'ai-workspace/runtime/ai/deepseek/v-e6ca106c11d0f972'),out=path.join(root,'results/R23/deepseek/author');
+const sharp=createRequire(path.join(repo,'workplace/LLM-show-classic/tools/.deps/package.json'))('sharp'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+function group(text,name){let start=text.indexOf(`<g data-component="${name}"`);if(start<0)throw new Error('Missing '+name);let depth=0;for(const m of text.slice(start).matchAll(/<\/?g\b[^>]*>/g)){depth+=m[0].startsWith('</')?-1:m[0].endsWith('/>')?0:1;if(!depth)return text.slice(start,start+m.index+m[0].length);}throw new Error('Unclosed '+name);}
+let stable=0;const changed=[];
+for(const prefix of ['parts','anatomy-parts',...Array.from({length:12},(_,i)=>`compatibility/native-body-${i+1}/parts`),...Array.from({length:12},(_,i)=>`compatibility/native-body-${i+1}/anatomy`)])for(const file of await fs.readdir(path.join(frozen,prefix))){
+ if(!file.endsWith('.svg'))continue;const relative=prefix+'/'+file,a=sha(await fs.readFile(path.join(frozen,relative))),b=sha(await fs.readFile(path.join(work,relative)));
+ if(a===b)stable++;else{if(file!=='back-hair.svg')throw new Error('Changed adjacent layer '+relative);changed.push({path:relative,before:a,after:b});}
+}
+const a=await fs.readFile(path.join(frozen,'parts/back-hair.svg'),'utf8'),b=await fs.readFile(path.join(work,'parts/back-hair.svg'),'utf8');
+const retained=[];
+for(const name of ['deepseek-r11-outer-lower','deepseek-r15-inner-rear-curl-volume','deepseek-r14-right-long-turning-bundles','deepseek-r12-upper-outward-return']){const old=sha(group(a,name)),current=sha(group(b,name));if(old!==current)throw new Error('Changed protected bundle '+name);retained.push({name,sha256:old});}
+const baseManifest=JSON.parse(await fs.readFile(path.join(frozen,'compatibility/manifest.json'))),manifest=JSON.parse(await fs.readFile(path.join(work,'compatibility/manifest.json'))),normal=JSON.parse(JSON.stringify(manifest));
+normal.standardLayerHashes['back-hair']=baseManifest.standardLayerHashes['back-hair'];for(const [id,pose] of Object.entries(normal.poses))pose.hashes['back-hair']=baseManifest.poses[id].hashes['back-hair'];if(JSON.stringify(normal)!==JSON.stringify(baseManifest))throw new Error('Changed compatibility contract');
+const catalog=JSON.parse(await fs.readFile(path.join(root,'ai-workspace/runtime/review-rounds/round-82/catalog.json'))),nativeBodies=catalog.slots.find(s=>s.id==='body').native;for(const [id,pose] of Object.entries(manifest.poses))if(pose.targetGeometryHash!==nativeBodies.find(n=>n.id===id).geometryHash)throw new Error('Native target mismatch '+id);
+if(sha(await fs.readFile(path.join(frozen,'mannequin.svg')))!==sha(await fs.readFile(path.join(work,'mannequin.svg'))))throw new Error('Standard body changed');
+const pixelA=await sharp(await fs.readFile(path.join(frozen,'character.svg')),{density:432}).ensureAlpha().raw().toBuffer(),pixelB=await sharp(await fs.readFile(path.join(work,'character.svg')),{density:432}).ensureAlpha().raw().toBuffer();let pixels=0,outsideRearLeft=0;const bounds=[Infinity,Infinity,-Infinity,-Infinity];
+for(let i=0;i<pixelA.length;i+=4)if(pixelA[i]!==pixelB[i]||pixelA[i+1]!==pixelB[i+1]||pixelA[i+2]!==pixelB[i+2]||pixelA[i+3]!==pixelB[i+3]){let n=i/4,x=n%840,y=Math.floor(n/840);pixels++;for(const [k,v] of [[0,x],[1,y]])bounds[k]=Math.min(bounds[k],v);bounds[2]=Math.max(bounds[2],x);bounds[3]=Math.max(bounds[3],y);if(!(x<66*6&&x>=0&&y>=35*6&&y<140*6))outsideRearLeft++;}
+if(outsideRearLeft)throw new Error('Changed full-stage pixels outside rear-left area');
+const native='qq-show-fashion/fashion/extracted/1014731-482.swf/frames/1.svg';
+const cells=[['native curl: same 6x',path.join(repo,native),[49,43,30,38],6],['original long-wave source',path.join(repo,'ai-reference/deepseek/standard.jpg'),[42,480,440,650],1],['R22 isolated rear / 6x',path.join(frozen,'parts/back-hair.svg'),[8,65,42,62],6],['R23 isolated rear / 6x',path.join(work,'parts/back-hair.svg'),[8,65,42,62],6]];
+const layers=[];
+for(let i=0;i<cells.length;i++){const [title,file,r,scale]=cells[i];let img=await sharp(await fs.readFile(file),file.endsWith('.svg')?{density:432}:{}).extract({left:r[0]*scale,top:r[1]*scale,width:r[2]*scale,height:r[3]*scale}).png().toBuffer();if(scale===1)img=await sharp(img).resize(252,372,{fit:'contain',background:'#edf0f5'}).png().toBuffer();const metadata=await sharp(img).metadata();layers.push({input:Buffer.from(`<svg width="252" height="28"><text x="4" y="18" font-size="12" fill="#27334b">${title}</text></svg>`),left:i*252,top:0});layers.push({input:img,left:i*252+Math.floor((252-metadata.width)/2),top:30});}
+await sharp({create:{width:1008,height:404,channels:4,background:'#edf0f5'}}).composite(layers).png().toFile(path.join(out,'rear-native-source-local.png'));
+const poses=[];for(const [i,n] of [1,8,9].entries()){poses.push({input:Buffer.from(`<svg width="152" height="25"><text x="5" y="18" font-size="12" fill="#27334b">R23 native-body-${n}</text></svg>`),left:i*152,top:0});poses.push({input:await sharp(await fs.readFile(path.join(work,`compatibility/native-body-${n}/full-compatible.svg`))).png().toBuffer(),left:i*152+6,top:28});}
+await sharp({create:{width:456,height:256,channels:4,background:'#edf0f5'}}).composite(poses).png().toFile(path.join(out,'compatible-1x.png'));
+const sourceReferences=[];for(const relative of [native,'ai-reference/deepseek/standard.jpg','ai-reference/deepseek/drawing-study/01-hair.png'])sourceReferences.push({path:relative,sha256:sha(await fs.readFile(path.join(repo,relative)))});
+await fs.writeFile(path.join(out,'integrity.json'),JSON.stringify({baseline:'v-e6ca106c11d0f972',stableSvgCount:stable,changedSvgLayers:changed,retainedComponents:retained,compatibilityPoseCount:Object.keys(manifest.poses).length,geometryAndBindingUnchanged:true,mannequinUnchanged:true,fullStagePixelDiff:{scale:6,pixels,outsideRearLeft,bounds:bounds.map(x=>x/6)},sourceReferences},null,2)+'\n');console.log(JSON.stringify({stable,changedLayers:changed.length,geometryAndBindingUnchanged:true,pixels,outsideRearLeft}));

@@ -1,0 +1,52 @@
+// Retain already-rendered, independently reviewed artwork. No new art scores.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
+const publicRoot=path.join(root,'ai-workspace/runtime');
+const sharp=createRequire(path.join(path.dirname(root),'LLM-show-classic/tools/.deps/package.json'))('sharp');
+const hash=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
+const readJson=async file=>JSON.parse(await fs.readFile(file,'utf8'));
+const index=await readJson(path.join(publicRoot,'review-rounds/index.json'));
+const latest=new Map();
+for(const round of [...index].sort((a,b)=>b.round-a.round))for(const item of round.reviewedCharacters||[])if(!latest.has(item.id))latest.set(item.id,item);
+const ids=['gpt','deepseek','claude','grok','qwen','gemini','glm'];
+if(ids.some(id=>!latest.has(id)))throw new Error('Seven formal role reviews are required');
+const maxRound=Math.max(...ids.map(id=>latest.get(id).round));
+const destination=path.join(root,'results/archived/rounds',`standard-milestone-through-round-${maxRound}`);
+await fs.mkdir(destination); // A retained snapshot is never overwritten.
+const panels=[],records=[];
+let nativeHash;
+for(const id of ids){
+ const item=latest.get(id),roundRoot=path.join(root,'results/archived/rounds',id,'round-'+item.round);
+ const reportPath=path.join(root,'ai-workspace/workspace/reviews',`${id}-standard-body-round-${item.round}.json`);
+ const reportBytes=await fs.readFile(reportPath),report=JSON.parse(reportBytes.toString('utf8'));
+ const studyPath=path.join(roundRoot,'standard-study/study.json'),studyBytes=await fs.readFile(studyPath),study=JSON.parse(studyBytes.toString('utf8'));
+ if(report.protocol!=='fashion-standard-body-98-v1'||report.character!==id||report.round!==item.round||report.inputHash!==item.inputHash||report.renderModelHash!==item.renderModelHash||report.studyManifestSha256!==hash(studyBytes)||report.pass!==true||report.integrationScore<98||report.poseConsistent!==true)throw new Error('Formal standard-body evidence mismatch '+id);
+ if(study.inputHash!==report.inputHash||study.nativeHash!==report.nativeHash||study.renderModelHash!==report.renderModelHash||study.files.length!==7||study.references.length!==20||new Set(report.reviewedViews).size!==7||new Set(report.reviewedReferenceIds).size!==20)throw new Error('Incomplete standard-body coverage '+id);
+ nativeHash??=report.nativeHash;if(report.nativeHash!==nativeHash)throw new Error('Native pools differ');
+ const source=path.join(roundRoot,'standard-study/standard-mannequin.png'),png=await fs.readFile(source);
+ if(hash(png)!==study.files.find(file=>file.file==='standard-mannequin.png')?.sha256)throw new Error('Changed mannequin PNG '+id);
+ const file=`${id}-round-${item.round}.png`;await fs.writeFile(path.join(destination,file),png);
+ panels.push({title:`${id.toUpperCase()} / R${item.round}`,subtitle:`BODY ${report.integrationScore} / POSE RESEMBLANCE PASSED`,png});
+ records.push({id,round:item.round,inputHash:report.inputHash,renderModelHash:report.renderModelHash,standardBodyScore:report.integrationScore,standardBodyPass:true,overallAccepted:item.accepted===true,mixedMinimum:item.integrationScore,identityScore:item.identityScore,reviewedCases:item.scoredCaseCount,plannedCases:item.plannedCaseCount,source,sourcePngSha256:hash(png),retainedPng:file,report:reportPath,reportSha256:hash(reportBytes),study:studyPath,studySha256:hash(studyBytes)});
+}
+const nativeRecord=records.find(record=>record.round===maxRound);
+const nativeStudy=await readJson(nativeRecord.study),nativeSource=path.join(path.dirname(nativeRecord.study),'native-body-1.png');
+const nativePng=await fs.readFile(nativeSource);
+if(hash(nativePng)!==nativeStudy.nativeContexts[0].pngSha256)throw new Error('Changed native calibration PNG');
+await fs.writeFile(path.join(destination,'native-calibration.png'),nativePng);
+panels.unshift({title:`ORIGINAL / R${maxRound} N1`,subtitle:'100 / USER-DEFINED NATIVE CALIBRATION',png:nativePng});
+const escape=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;');
+const text=(title,subtitle)=>Buffer.from(`<svg width="320" height="60"><text x="160" y="21" text-anchor="middle" font-family="Arial" font-size="15" fill="#44364d">${escape(title)}</text><text x="160" y="43" text-anchor="middle" font-family="Arial" font-size="10" fill="#65596d">${escape(subtitle)}</text></svg>`);
+const layers=[];
+panels.forEach((panel,i)=>{const x=i%4*320,y=Math.floor(i/4)*530;layers.push({input:text(panel.title,panel.subtitle),left:x,top:y},{input:panel.png,left:x+20,top:y+60});});
+const acceptedCount=records.filter(record=>record.overallAccepted).length;
+layers.push({input:Buffer.from(`<svg width="1280" height="50"><text x="640" y="25" text-anchor="middle" font-family="Arial" font-size="13" fill="#6b4961">STANDARD BODY SUBITEM ONLY / COMPLETE OUTFITS ACCEPTED ${acceptedCount} OF 7 / NO AUTOMATIC ART GRADING</text></svg>`),left:0,top:1060});
+const overview=await sharp({create:{width:1280,height:1110,channels:4,background:'#eeebf2'}}).composite(layers).png().toBuffer();
+await fs.writeFile(path.join(destination,'standard-bodies.png'),overview);
+await fs.writeFile(path.join(destination,'manifest.json'),JSON.stringify({scope:'Immutable comparison of seven already-rendered, independently scored standard-pose bodies. Scores are copied from formal reviews; no new aesthetic judgment or mathematical perceptual-error guarantee. Bra/shorts are original study undergarments. Body acceptance does not imply complete outfit acceptance; see each explicit overallAccepted field.',nativeHash,nativeCalibration:{round:maxRound,context:1,score:100,definition:'User-defined native calibration',source:nativeSource,pngSha256:hash(nativePng)},overviewSha256:hash(overview),characters:records},null,2)+'\n');
+await fs.writeFile(path.join(destination,'README.md'),`# 标准素体子项阶段对照\n\n七位最近正式独立评审的标准姿态素体，按同一140×226舞台、两倍尺寸并排；原生100为用户定义。各素体达到98、动作神似，分别已审7视图和20原SWF。原生研究内衣/短裤保留，不推断遮挡的裸体解剖。\n\n这只是标准素体子项里程碑；当前成装通过 ${acceptedCount}/7，见manifest逐角色整体状态。分数从正式报告复制，没有自动评分或数学感知误差保证。manifest保存每位原图/报告/study路径及SHA、轮次、输入、模型、mixed分与已审覆盖。本目录不得覆盖。\n`);
+console.log(JSON.stringify({destination,characters:records.map(({id,round,standardBodyScore,overallAccepted})=>({id,round,standardBodyScore,overallAccepted})),automaticScores:false}));

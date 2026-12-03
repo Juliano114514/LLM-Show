@@ -1,0 +1,15 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const rules=path.join(root,'rating-rules');
+const escape=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const files=(await fs.readdir(rules)).filter(name=>name.endsWith('.md')&&!/^(README|STATE|CURRENT_STATE|CHECKPOINT)/.test(name)).sort();
+const render=async names=>(await Promise.all(names.map(async name=>`<details><summary>${escape(name.slice(0,-3))}</summary><p><a href="${name}">Markdown 原文</a></p><pre style="white-space:pre-wrap;font:15px/1.8 system-ui">${escape(await fs.readFile(path.join(rules,name),'utf8'))}</pre></details>`))).join('');
+const isHistory=name=>/^(?:ROUND\d+_CLOSEOUT|COMPARISON_HOSTS|STANDARD_BODY_REVIEW|R15_R20_REVIEW)\.md$/.test(name);
+const current=files.filter(name=>!isHistory(name));
+const history=files.filter(isHistory);
+const sections=await render(current),historicalSections=await render(history);
+const title=path.basename(root).replace('LLM-show-','')+' · 打分细则';
+await fs.writeFile(path.join(rules,'index.html'),`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><link rel="stylesheet" href="../../frontend/portal.css"></head><body><main><h1>${title}</h1><p><a href="README.md">下次评分入口</a> · <a href="PROCESS.md">流程与报告模板</a> · <a href="../results/index.html">结果与评分</a></p><h2>现行规则</h2>${sections}${history.length?'<h2>历史说明</h2><p>历史轮次和停止计划不作为新评分的自动通过依据或永久轮次门槛。</p>'+historicalSections:''}</main></body></html>`);
+console.log('Updated '+path.join(rules,'index.html'));

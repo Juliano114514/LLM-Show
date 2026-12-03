@@ -1,0 +1,53 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
+import {strip,namespace,wrap} from '../../fashion-character.mjs';
+
+// Same-input visual regression exports, not tests or aesthetic scoring.
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../../..'),repo=path.dirname(root);
+const dir=path.join(root,'ai-workspace/workspace/grok'),out=path.join(dir,'round3'),runtime=path.join(root,'ai-workspace/runtime'),frozen=path.join(root,'results/archived/rounds/grok/round-28');
+const sharp=createRequire(path.join(repo,'LLM-show-classic/tools/.deps/package.json'))('sharp'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const pb=await fs.readFile(path.join(frozen,'cases.json')),packet=JSON.parse(pb),mb=await fs.readFile(path.join(dir,'compatibility/manifest.json')),manifest=JSON.parse(mb);
+if(packet.nativeHash!==manifest.nativeHash)throw Error('R28 native pool changed; cannot replay the same inputs.');
+await fs.mkdir(out,{recursive:true});
+const caption=(s,w=280)=>Buffer.from(`<svg width="${w}" height="34"><text x="${w/2}" y="23" text-anchor="middle" font-family="Arial" font-size="12" fill="#59445f">${s}</text></svg>`);
+async function render(item,{native=false,replace=false}={}){
+ let inner='';const sources=[];
+ for(const [i,l]of (native?item.nativeLayers:item.layers).entries()){
+  const file=replace&&l.origin==='ai'?path.join(dir,'compatibility',manifest.poses[item.selection.__pose].layers[l.key]):path.join(runtime,l.src.replace(/^\//,''));
+  const bytes=await fs.readFile(file);if((native||l.origin==='native'||!replace)&&sha(bytes)!==l.sha256)throw Error('Frozen source changed '+l.src);
+  let art=namespace(strip(bytes.toString()),'grok-r28-proof-'+i);if(l.transform)art=`<g transform="${l.transform}">${art}</g>`;inner+=art;
+  sources.push({key:l.key,origin:l.origin,file:path.relative(root,file).replaceAll('\\','/'),sha256:sha(bytes)});
+ }
+ return {svg:wrap(inner),sources};
+}
+const groups=[{name:'prop',matches:c=>c.kind==='single'&&c.slot==='prop'},{name:'hands-prop',matches:c=>c.kind==='pair'&&c.slot==='hands + prop'},{name:'prop-fingers',matches:c=>c.kind==='pair'&&c.slot==='prop + fingers'}];
+const records=[],renders=new Map();
+for(const group of groups){
+ const panels=[];
+ for(const [i,item]of packet.cases.filter(group.matches).entries()){
+  const result=await render(item,{replace:true}),name=group.name+'-context-'+(i+1),svgPath=path.join(out,name+'.svg');
+  await fs.writeFile(svgPath,result.svg);await sharp(Buffer.from(result.svg),{density:216}).png().toFile(path.join(out,name+'.png'));
+  renders.set(group.name+'-'+i,result.svg);
+  const row=Math.floor(i/2),col=i%2,left=col*840,top=row*500,inputs=[path.join(frozen,item.nativePng),path.join(frozen,item.png),path.join(out,name+'.png')];
+  for(let j=0;j<3;j++)panels.push({input:caption(`N${i+1} / ${['NATIVE 100','R28 FAILED','NEW SOURCE GESTURE'][j]}`),left:left+j*280,top:top+2},{input:await sharp(inputs[j]).resize(280,452).png().toBuffer(),left:left+j*280,top:top+38});
+  records.push({originalCaseId:item.id,selection:item.selection,sources:result.sources,newSvgSha256:sha(result.svg),newPngSha256:sha(await fs.readFile(path.join(out,name+'.png')))});
+ }
+ await sharp({create:{width:1680,height:1500,channels:4,background:'#eee9f2'}}).composite(panels).png().toFile(path.join(out,'five-context-'+group.name+'.png'));
+}
+const zooms=[];
+for(const [row,context]of [0,2].entries()){
+ const item=packet.cases.find(c=>c.kind==='single'&&c.slot==='prop'&&c.context===context),native=await render(item,{native:true});
+ for(const [col,svg]of [native.svg,...groups.map(group=>renders.get(group.name+'-'+context))].entries())zooms.push({input:caption(`N${context+1} / ${['NATIVE','PROP ONLY','HANDS + PROP','PROP + FINGERS'][col]}`,250),left:col*250,top:row*250+3},{input:await sharp(Buffer.from(svg),{density:432}).extract({left:45*6,top:108*6,width:25*6,height:30*6}).png().toBuffer(),left:col*250+45,top:row*250+42});
+}
+await sharp({create:{width:1000,height:500,channels:4,background:'#eee9f2'}}).composite(zooms).png().toFile(path.join(out,'hand-native-prop-handsprop-propfingers.png'));
+const standard=await fs.readFile(path.join(dir,'character.svg')),mannequin=await fs.readFile(path.join(dir,'mannequin.svg'));
+const stdPanels=[],stdInputs=[await sharp(path.join(root,'ai-workspace/resources/references/grok.jpg')).resize(280,452,{fit:'contain',background:'#fff'}).png().toBuffer(),await sharp(path.join(frozen,'standard-study/standard-mannequin.png')).resize(280,452).png().toBuffer(),await sharp(mannequin,{density:144}).png().toBuffer(),await sharp(standard,{density:144}).png().toBuffer()];
+for(let i=0;i<4;i++)stdPanels.push({input:caption(['STANDARD REFERENCE','R28 MANNEQUIN','NEW MANNEQUIN','NEW COSTUME'][i],300),left:i*300,top:2},{input:stdInputs[i],left:i*300+10,top:42});
+await sharp({create:{width:1200,height:510,channels:4,background:'#eee9f2'}}).composite(stdPanels).png().toFile(path.join(out,'standard-body-and-costume.png'));
+await sharp(mannequin,{density:432}).extract({left:18*6,top:54*6,width:45*6,height:55*6}).png().toFile(path.join(out,'standard-left-arm-grip-6x.png'));
+await sharp(standard,{density:432}).extract({left:103*6,top:103*6,width:26*6,height:25*6}).png().toFile(path.join(out,'standard-right-pinch-6x.png'));
+await fs.writeFile(path.join(out,'evidence.json'),JSON.stringify({character:'grok',purpose:'R28 same-native-input visual regression for three separately selected combinations; NOT a new randomized round, score or 246-case acceptance',frozenPacketSha256:sha(pb),nativeHash:packet.nativeHash,compatibilityManifestSha256:sha(mb),standardSvgSha256:sha(standard),mannequinSvgSha256:sha(mannequin),records},null,2)+'\n');
+console.log('Grok R28 same-input fifteen cases and standard body exported; frozen R28 unchanged.');

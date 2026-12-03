@@ -1,0 +1,135 @@
+{
+  "canvas": [140, 226],
+  "coordinateConvention": "Top-left origin; screen_left/screen_right ALWAYS mean the viewer's left/right, never anatomical left/right. Angles are clockwise degrees from the downward vertical unless otherwise noted.",
+  "method": "Visual annotation of the seven supplied full-resolution standard reference images, retargeted to fashion head/body proportions. These are design anchors rather than automatically measured body joints. Hidden joints are explicitly estimates. Preserve the original fashion face size and its local geometry; do not reuse the default standing arms when the described gesture differs.",
+  "fixedHead": {"crown": [70,20], "eyeLineCentre": [70,39], "chin": [70,51], "neck": [70,56]},
+  "proportionGuide": {"shoulderSpan": 26, "upperArmLengthRange": [27,36], "forearmLengthRange": [23,32], "waistY": 96, "hipY": 115, "kneeYRange": [155,170], "supportSoleY": 218, "note": "Foreshortened forearms can be shorter in screen space. Do not stretch the head to fill the illustrated pose."},
+  "viewedFashionPoseSources": [
+    {"swf": "qq-show-fashion/fashion/raw/1000017-448.swf", "svg": "qq-show-fashion/fashion/extracted/1000017-448.swf/frames/1.svg", "viewedPng": "qq-show-fashion/fashion/previews/1000017-448.swf/1.png", "use": "Default F_1_0 arms: narrow warm-orange contour, broad light skin plane, tiny finger joints. Establishes the material and arm-length baseline, not a mandatory shared gesture."},
+    {"swf": "qq-show-fashion/fashion/raw/1023350-421.swf", "svg": "qq-show-fashion/fashion/extracted/1023350-421.swf/frames/1.svg", "viewedPng": "qq-show-fashion/fashion/previews/1023350-421.swf/1.png", "use": "Screen-left elbow out and palm up, opposite arm extended down/out, hips offset and knees brought together. Confirms that fashion permits substantial independent arm articulation and contrapposto."},
+    {"swf": "qq-show-fashion/fashion/raw/1023351-421.swf", "svg": "qq-show-fashion/fashion/extracted/1023351-421.swf/frames/1.svg", "viewedPng": "qq-show-fashion/fashion/previews/1023351-421.swf/1.png", "use": "Screen-left arm drawn back toward the hip; screen-right hand holds a book/clutch; crossed lower legs. Borrow the dress-to-arm occlusion and book contact rather than mirroring a default hand sticker."},
+    {"swf": "qq-show-fashion/fashion/raw/1023352-421.swf", "svg": "qq-show-fashion/fashion/extracted/1023352-421.swf/frames/1.svg", "viewedPng": "qq-show-fashion/fashion/previews/1023352-421.swf/1.png", "use": "One long relaxed arm and one sharply bent arm with the hand near the face, narrow knees and ankles. Useful for GPT/Gemini/GLM face-adjacent gestures."},
+    {"swf": "qq-show-fashion/fashion/raw/1016674-421.swf", "svg": "qq-show-fashion/fashion/extracted/1016674-421.swf/frames/1.svg", "viewedPng": "qq-show-fashion/fashion/previews/1016674-421.swf/1.png", "use": "Open diagonal leg line and asymmetrical boot height/weight distribution. Shows a second leg family beyond the default; Gemini still requires its own bent and lifted screen-right leg."}
+  ],
+  "characters": {
+    "gpt": {
+      "reference": "LLM-show-fashion/references/gpt.jpg",
+      "gesture": "Screen-left hand gathers the collar near the chest; screen-left elbow points down/out. Screen-right elbow drops away from the shoulder, then forearm rises outward into an open palm supporting the floating cloud. Gown slit reveals a long near-straight leg; the other foot stays slightly behind.",
+      "shoulderLine": "Nearly level, screen-right shoulder a little higher; the raised palm does not lift the shoulder up to the ear.",
+      "torso": {"chest": [70,77], "waist": [70,96], "pelvis": [73,115], "direction": "Mild S curve, pelvis slightly screen-right of the chest."},
+      "landmarks": {
+        "screen_left_shoulder": {"point": [57,63], "status": "visible"}, "screen_right_shoulder": {"point": [82,61], "status": "visible"},
+        "screen_left_elbow": {"point": [45,91], "status": "visible"}, "screen_left_wrist": {"point": [58,66], "status": "visible"}, "screen_left_palm": {"point": [61,63], "status": "visible"}, "screen_left_index_tip": {"point": [66,62], "status": "visible"},
+        "screen_right_elbow": {"point": [93,89], "status": "partly_occluded"}, "screen_right_wrist": {"point": [111,69], "status": "visible"}, "screen_right_palm": {"point": [117,65], "status": "visible"}, "screen_right_fingertips": {"point": [125,60], "status": "visible"},
+        "screen_left_hip": {"point": [64,115], "status": "estimated"}, "screen_left_knee": {"point": [66,164], "status": "partly_occluded"}, "screen_left_ankle": {"point": [69,207], "status": "visible"}, "screen_left_toe": {"point": [69,218], "status": "visible"},
+        "screen_right_hip": {"point": [79,115], "status": "estimated"}, "screen_right_knee": {"point": [83,166], "status": "occluded_estimate"}, "screen_right_ankle": {"point": [84,205], "status": "partly_occluded"}, "screen_right_toe": {"point": [79,213], "status": "visible"}
+      },
+      "props": {"cloudCentre": [121,52], "contact": "Cloud floats above the open screen-right palm; no direct finger contact."},
+      "occlusion": ["Collar-gathering fingers in front of chest fabric; forearm emerging from its cuff must remain a continuous elbow-to-wrist chain.", "Wide right sleeve hangs below the raised forearm, never over the open palm.", "Gown covers the far knee; the slit reveals the screen-left leg and its ankle."],
+      "uncertainty": ["Hip and hidden knee are inferred under the gown; the cloud-to-palm gap and collar-touch gesture are clearly visible."],
+      "criticalChange": "Both hands must become different bent gestures; current screen-left dangling hand is incompatible with the standard illustration."
+    },
+    "deepseek": {
+      "reference": "LLM-show-fashion/references/deepseek.jpg",
+      "gesture": "Screen-left arm drops outward and the hand lightly gathers the skirt at hip level. Screen-right elbow bends down/out with forearm rising to an open presenting palm. The two feet are close rather than a wide A stance.",
+      "shoulderLine": "Nearly horizontal with a small screen-right drop; keep the open presenting wrist far enough from the head.",
+      "torso": {"chest": [71,77], "waist": [71,96], "pelvis": [72,116], "direction": "Soft near-vertical chest-to-hip line; skirt lift makes the hem asymmetrical."},
+      "landmarks": {
+        "screen_left_shoulder": {"point": [57,62], "status": "visible"}, "screen_right_shoulder": {"point": [83,64], "status": "visible"},
+        "screen_left_elbow": {"point": [45,91], "status": "partly_occluded"}, "screen_left_wrist": {"point": [39,111], "status": "visible"}, "screen_left_palm": {"point": [35,113], "status": "visible"}, "screen_left_fingertips": {"point": [31,117], "status": "visible"},
+        "screen_right_elbow": {"point": [95,94], "status": "visible"}, "screen_right_wrist": {"point": [112,76], "status": "visible"}, "screen_right_palm": {"point": [117,70], "status": "visible"}, "screen_right_fingertips": {"point": [125,64], "status": "visible"},
+        "screen_left_hip": {"point": [64,115], "status": "occluded_estimate"}, "screen_left_knee": {"point": [65,167], "status": "occluded_estimate"}, "screen_left_ankle": {"point": [62,207], "status": "visible"}, "screen_left_toe": {"point": [64,216], "status": "visible"},
+        "screen_right_hip": {"point": [79,115], "status": "occluded_estimate"}, "screen_right_knee": {"point": [80,168], "status": "occluded_estimate"}, "screen_right_ankle": {"point": [81,209], "status": "visible"}, "screen_right_toe": {"point": [84,218], "status": "visible"}
+      },
+      "props": {"riceBowlOptionalCentre": [118,66], "contact": "Standard art has an open palm. If preserving the project-specific rice bowl, place it on that outward palm, not back beside the cheek."},
+      "occlusion": ["Screen-left fingertips must meet the lifted outer skirt edge; sleeve cuff and skirt overlap must not erase the hand.", "Right sleeve remains below elbow/wrist; bowl, if used, rests above palm with fingertips wrapping its lower edge.", "Apron remains in front of skirt but behind the lifted side panel."],
+      "uncertainty": ["Both knees are covered by the skirt; leg joints are inferred. Palm-up direction and skirt-gathering contact are visible."],
+      "criticalChange": "Retain left-down/right-up family but widen the gesture: left hand grips the side hem; right wrist and bowl move outward by roughly 15–20 px."
+    },
+    "claude": {
+      "reference": "LLM-show-fashion/references/claude.jpg",
+      "gesture": "Screen-left forearm bends up to hold a closed upright book against the chest. Screen-right arm hangs relaxed down the side, with a soft wrist and separated fingers. Feet overlap slightly under the long skirt.",
+      "shoulderLine": "Screen-left shoulder slightly higher; calm lowered shoulders, no raised empty hand.",
+      "torso": {"chest": [70,77], "waist": [71,96], "pelvis": [73,116], "direction": "Very small hip shift screen-right; book shoulder is gently turned toward viewer."},
+      "landmarks": {
+        "screen_left_shoulder": {"point": [57,63], "status": "partly_occluded"}, "screen_right_shoulder": {"point": [82,66], "status": "visible"},
+        "screen_left_elbow": {"point": [45,94], "status": "partly_occluded"}, "screen_left_wrist": {"point": [47,77], "status": "visible"}, "screen_left_palm": {"point": [47,73], "status": "visible"}, "screen_left_fingertips": {"point": [52,68], "status": "visible"},
+        "screen_right_elbow": {"point": [93,96], "status": "partly_occluded"}, "screen_right_wrist": {"point": [98,118], "status": "visible"}, "screen_right_palm": {"point": [99,122], "status": "visible"}, "screen_right_fingertips": {"point": [103,129], "status": "visible"},
+        "screen_left_hip": {"point": [65,115], "status": "occluded_estimate"}, "screen_left_knee": {"point": [69,167], "status": "occluded_estimate"}, "screen_left_ankle": {"point": [69,208], "status": "visible"}, "screen_left_toe": {"point": [65,218], "status": "visible"},
+        "screen_right_hip": {"point": [80,116], "status": "occluded_estimate"}, "screen_right_knee": {"point": [82,167], "status": "occluded_estimate"}, "screen_right_ankle": {"point": [84,204], "status": "visible"}, "screen_right_toe": {"point": [84,212], "status": "visible"}
+      },
+      "props": {"bookCentre": [45,80], "bookSize": [23,35], "bookRotationDegrees": -14, "contact": "Book held at chest on screen-left; fingers spread over the front cover rather than merely pinching a dangling lower edge."},
+      "occlusion": ["Book covers part of left chest and inside forearm; palm/fingers sit on the cover.", "Right sleeve hangs downward and ends at the low relaxed wrist; no phantom raised cuff.", "Long skirt hides both knees; far shoe partly behind the near shoe."],
+      "uncertainty": ["Exact left elbow is obscured by the puffed sleeve and book; the upward forearm, chest-height book and relaxed opposite hand are unambiguous."],
+      "criticalChange": "Move the book from left hip to left chest and lower the entire screen-right arm."
+    },
+    "grok": {
+      "reference": "LLM-show-fashion/references/grok.jpg",
+      "gesture": "Screen-left forearm reaches outward across the waist to grip a near-vertical poleaxe. Screen-right arm opens down/out and the hand gathers the high side of the skirt. One leg is visible through the asymmetrical front opening, the other is concealed.",
+      "shoulderLine": "Nearly level and confidently open; slight chest turn toward the poleaxe.",
+      "torso": {"chest": [71,77], "waist": [72,96], "pelvis": [75,116], "direction": "Hip shift screen-right; visible skirt slit and skirt-lifting hand reinforce that direction."},
+      "landmarks": {
+        "screen_left_shoulder": {"point": [57,64], "status": "visible"}, "screen_right_shoulder": {"point": [83,63], "status": "visible"},
+        "screen_left_elbow": {"point": [53,97], "status": "partly_occluded"}, "screen_left_wrist": {"point": [31,93], "status": "visible"}, "screen_left_palm": {"point": [29,92], "status": "visible"}, "screen_left_grip": {"point": [28,92], "status": "visible"},
+        "screen_right_elbow": {"point": [97,94], "status": "partly_occluded"}, "screen_right_wrist": {"point": [112,103], "status": "visible"}, "screen_right_palm": {"point": [115,107], "status": "visible"}, "screen_right_fingertips": {"point": [117,114], "status": "visible"},
+        "screen_left_hip": {"point": [67,115], "status": "occluded_estimate"}, "screen_left_knee": {"point": [60,166], "status": "occluded_estimate"}, "screen_left_ankle": {"point": [55,207], "status": "occluded_estimate"}, "screen_left_toe": {"point": [52,217], "status": "occluded_estimate"},
+        "screen_right_hip": {"point": [82,115], "status": "occluded_estimate"}, "screen_right_knee": {"point": [84,162], "status": "partly_occluded"}, "screen_right_ankle": {"point": [76,207], "status": "visible"}, "screen_right_toe": {"point": [70,218], "status": "visible"}
+      },
+      "props": {"axeGrip": [28,92], "axeHeadCentre": [24,49], "axeHeadSize": [38,63], "shaftTop": [26,34], "shaftBottom": [35,216], "contact": "Fist wraps the shaft at waist/chest-lower level on screen-left; axe stays beside the face, not across it."},
+      "occlusion": ["Axe shaft runs behind curled fingers and in front of the screen-left forearm.", "Screen-right fingers contact a raised skirt edge; hand is not an empty shoulder-height gesture.", "Raised skirt exposes the near thigh/stocking and hides the far knee."],
+      "uncertainty": ["Left elbow and far leg are hidden by sleeve/skirt. The grip position, vertical axe, right skirt-gathering hand and asymmetrical slit are clear."],
+      "criticalChange": "Move gripping forearm and axe outward toward screen-left; replace the raised empty right hand with a lowered outward skirt-lift."
+    },
+    "qwen": {
+      "reference": "LLM-show-fashion/references/qwen.jpg",
+      "gesture": "Screen-LEFT arm bends up to hold an open fan beside the chest. Screen-RIGHT arm descends softly outward and carries the hanging bag. Legs form a narrow crossed stance. Current fan/bag sides must be swapped to match the standard.",
+      "shoulderLine": "Screen-left shoulder slightly higher; right shoulder relaxed downward under the loose shawl.",
+      "torso": {"chest": [70,77], "waist": [71,96], "pelvis": [74,116], "direction": "Subtle S curve, pelvis shifted screen-right, front ankle returns screen-left."},
+      "landmarks": {
+        "screen_left_shoulder": {"point": [57,62], "status": "visible"}, "screen_right_shoulder": {"point": [82,65], "status": "visible"},
+        "screen_left_elbow": {"point": [51,94], "status": "partly_occluded"}, "screen_left_wrist": {"point": [40,77], "status": "visible"}, "screen_left_palm": {"point": [37,73], "status": "visible"}, "screen_left_fan_grip": {"point": [36,71], "status": "visible"},
+        "screen_right_elbow": {"point": [94,96], "status": "partly_occluded"}, "screen_right_wrist": {"point": [101,117], "status": "visible"}, "screen_right_palm": {"point": [102,121], "status": "visible"}, "screen_right_bag_grip": {"point": [103,124], "status": "visible"},
+        "screen_left_hip": {"point": [66,115], "status": "occluded_estimate"}, "screen_left_knee": {"point": [75,166], "status": "occluded_estimate"}, "screen_left_ankle": {"point": [65,209], "status": "visible"}, "screen_left_toe": {"point": [59,218], "status": "visible"},
+        "screen_right_hip": {"point": [81,116], "status": "occluded_estimate"}, "screen_right_knee": {"point": [75,163], "status": "occluded_estimate"}, "screen_right_ankle": {"point": [80,202], "status": "visible"}, "screen_right_toe": {"point": [77,210], "status": "visible"}
+      },
+      "props": {"fanPivot": [36,71], "fanOpenCentre": [33,57], "fanRadius": 22, "fanTasselEnd": [35,121], "bagHandleGrip": [103,124], "bagCentre": [103,151], "bagSize": [21,25], "contact": "Left fingers pinch the fan pivot; right fingers curl over chain/handle. Bag hangs vertically below the right wrist."},
+      "occlusion": ["Fan remains screen-left of the chest and in front of its left hand; tassel hangs below that pivot.", "Right bag handle passes through curled fingers. Bag stays outside the right skirt silhouette.", "Loose right shawl flows below elbow but does not hide the bag grip; feet cross with front shoe below/left of back shoe."],
+      "uncertainty": ["Both knees and elbow centres are hidden by fabric; fan hand side, fan spread direction, bag side and crossed shoe positions are clearly visible."],
+      "criticalChange": "Swap fan and bag sides, redraw both sleeves, and narrow/cross the lower legs. Do not merely mirror the two old prop SVGs."
+    },
+    "gemini": {
+      "reference": "LLM-show-fashion/references/gemini.jpg",
+      "gesture": "Screen-left index touches the lower cheek with elbow bent down/out. Screen-right arm opens outward into a playful pointing/finger-gun gesture. Screen-left leg supports the body; screen-right leg bends inward at the knee, then swings the ankle outward and lifts the shoe above the floor.",
+      "shoulderLine": "Screen-right shoulder slightly lower; relaxed playful twist with the exposed midriff following the torso rather than remaining square.",
+      "torso": {"chest": [71,77], "waist": [70,96], "pelvis": [69,116], "direction": "Small counter-curve between shoulders and hips, anchored over the screen-left supporting foot."},
+      "landmarks": {
+        "screen_left_shoulder": {"point": [57,62], "status": "visible"}, "screen_right_shoulder": {"point": [83,65], "status": "visible"},
+        "screen_left_elbow": {"point": [43,91], "status": "partly_occluded"}, "screen_left_wrist": {"point": [54,64], "status": "visible"}, "screen_left_palm": {"point": [58,59], "status": "visible"}, "screen_left_index_tip": {"point": [65,51], "status": "visible"},
+        "screen_right_elbow": {"point": [97,97], "status": "partly_occluded"}, "screen_right_wrist": {"point": [115,83], "status": "visible"}, "screen_right_palm": {"point": [120,79], "status": "visible"}, "screen_right_index_tip": {"point": [131,80], "status": "visible"}, "screen_right_thumb_tip": {"point": [125,72], "status": "visible"},
+        "screen_left_hip": {"point": [63,116], "status": "visible"}, "screen_left_knee": {"point": [60,165], "status": "visible"}, "screen_left_ankle": {"point": [65,207], "status": "visible"}, "screen_left_toe": {"point": [72,218], "status": "visible"},
+        "screen_right_hip": {"point": [78,116], "status": "visible"}, "screen_right_knee": {"point": [70,155], "status": "visible"}, "screen_right_ankle": {"point": [86,187], "status": "visible"}, "screen_right_toe": {"point": [84,201], "status": "visible"}
+      },
+      "props": {"contact": "No held prop. Sparkles remain separate from the pointing fingers and face-touch gesture."},
+      "occlusion": ["Cheek-touch fingertip may overlap only the outer lower cheek, never the eye or mouth.", "Wide sleeves hang beneath the bent forearms; the right cuff is at x115/y83 and the pointer stays fully visible.", "Bent screen-right thigh crosses inward in front of its own calf line; white leg-warmer follows the angled ankle/shin, not the original straight default leg.", "Near supporting shoe reaches y218, raised shoe ends near y201. Do not move both shoes back onto one horizontal floor."],
+      "uncertainty": ["Most relevant joints are visible. Precise hidden elbow centres under the wide sleeves are estimates; bent knee and lifted shoe are directly visible."],
+      "criticalChange": "Change both arms and redraw the full bent/lifted screen-right leg; this is the most distinctive silhouette change among the seven."
+    },
+    "glm": {
+      "reference": "LLM-show-fashion/references/glm.jpg",
+      "gesture": "Screen-left hand lightly touches the chin while its elbow bends down beside the waist. Screen-right arm bends inward: elbow points down/right and the forearm crosses horizontally in front of the abdomen to cradle a book against the lower chest. Feet form a narrow, slightly crossed stance.",
+      "shoulderLine": "Screen-right shoulder slightly lower, head mildly inclined toward the chin-touching hand; keep head size and face geometry fixed while adapting the neck/collar around it.",
+      "torso": {"chest": [71,77], "waist": [72,96], "pelvis": [73,116], "direction": "A quiet lean toward the chin-touching hand, balanced by the crossed lower legs."},
+      "landmarks": {
+        "screen_left_shoulder": {"point": [57,63], "status": "partly_occluded"}, "screen_right_shoulder": {"point": [83,66], "status": "visible"},
+        "screen_left_elbow": {"point": [46,92], "status": "partly_occluded"}, "screen_left_wrist": {"point": [59,64], "status": "visible"}, "screen_left_palm": {"point": [63,59], "status": "visible"}, "screen_left_index_tip": {"point": [68,53], "status": "visible"},
+        "screen_right_elbow": {"point": [94,97], "status": "partly_occluded"}, "screen_right_wrist": {"point": [62,104], "status": "visible"}, "screen_right_palm": {"point": [57,103], "status": "visible"}, "screen_right_fingertips": {"point": [53,99], "status": "visible"},
+        "screen_left_hip": {"point": [65,115], "status": "occluded_estimate"}, "screen_left_knee": {"point": [72,167], "status": "occluded_estimate"}, "screen_left_ankle": {"point": [65,208], "status": "visible"}, "screen_left_toe": {"point": [58,218], "status": "visible"},
+        "screen_right_hip": {"point": [80,116], "status": "occluded_estimate"}, "screen_right_knee": {"point": [76,166], "status": "occluded_estimate"}, "screen_right_ankle": {"point": [80,202], "status": "visible"}, "screen_right_toe": {"point": [78,212], "status": "visible"}
+      },
+      "props": {"bookCentre": [61,91], "bookSize": [26,34], "bookRotationDegrees": 10, "contact": "Book leans against the lower chest, cradled by the crossing screen-right forearm; visible fingers grip its lower screen-left corner. The screen-left hand remains free at the chin."},
+      "occlusion": ["Book is in front of blouse/waist and behind the cradling forearm/fingers.", "Crossing right forearm must visibly connect the right elbow to the lower-left book corner; do not leave a lower right cuff after moving only the hand.", "Chin-touching index is in front of the collar and at the chin border, not laid over the mouth.", "Skirt covers both knees; front boot is lower/left of the back boot."],
+      "uncertainty": ["Left elbow, hips and knees are fabric-covered estimates. Chin contact, crossing forearm and chest-height book are explicit in the standard image."],
+      "criticalChange": "Replace left dangling book/right raised empty hand with left chin-touch/right crossing book cradle."
+    }
+  }
+}
